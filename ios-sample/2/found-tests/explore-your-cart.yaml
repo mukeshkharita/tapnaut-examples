@@ -1,0 +1,8 @@
+# Found by `tapnaut explore` on 2026-12-24 12:49:58: reaches the screen "Your cart".
+# Review before committing: the check is the first text only this screen showed.
+name: explore-your-cart
+app: dev.tapnaut.sampleshop
+steps:
+- tap: Cart
+- check: BackButton
+  timeout: 15

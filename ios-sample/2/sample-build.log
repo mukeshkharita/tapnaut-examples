@@ -1,0 +1,347 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild build -project ios/sample-shop/SampleShop.xcodeproj -scheme SampleShop -configuration Debug -sdk iphonesimulator -destination id=9EC8EA8F-DDE0-4B8E-B8D5-60C8B5D89448 -derivedDataPath /tmp/ss-build COMPILER_INDEX_STORE_ENABLE=NO CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    COMPILER_INDEX_STORE_ENABLE = NO
+    SDKROOT = iphonesimulator26.2
+
+2026-12-24 12:41:25.941 xcodebuild[38224:96426] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'SampleShop' in project 'SampleShop' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: f1508ce4ccfc9f0e1f0885f26c0bde1d
+Build description path: /tmp/ss-build/Build/Intermediates.noindex/XCBuildData/f1508ce4ccfc9f0e1f0885f26c0bde1d.xcbuilddata
+CreateBuildDirectory /tmp/ss-build/Build/Products
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop/SampleShop.xcodeproj
+    builtin-create-build-directory /tmp/ss-build/Build/Products
+
+CreateBuildDirectory /tmp/ss-build/Build/Intermediates.noindex
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop/SampleShop.xcodeproj
+    builtin-create-build-directory /tmp/ss-build/Build/Intermediates.noindex
+
+ClangStatCache /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk /tmp/ss-build/SDKStatCaches.noindex/iphonesimulator26.2-23C57-e244bd9a5feaf902f95f61bf06266e52.sdkstatcache
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop/SampleShop.xcodeproj
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -o /tmp/ss-build/SDKStatCaches.noindex/iphonesimulator26.2-23C57-e244bd9a5feaf902f95f61bf06266e52.sdkstatcache
+
+CreateBuildDirectory /tmp/ss-build/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop/SampleShop.xcodeproj
+    builtin-create-build-directory /tmp/ss-build/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /tmp/ss-build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop/SampleShop.xcodeproj
+    builtin-create-build-directory /tmp/ss-build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+WriteAuxiliaryFile /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop-82405421a033da9b0e6c1350ceca44e0-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop/SampleShop.xcodeproj
+    write-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop-82405421a033da9b0e6c1350ceca44e0-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /tmp/ss-build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop/SampleShop.xcodeproj
+    builtin-create-build-directory /tmp/ss-build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /tmp/ss-build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop/SampleShop.xcodeproj
+    builtin-create-build-directory /tmp/ss-build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/empty-SampleShop.plist (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    write-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/empty-SampleShop.plist
+
+WriteAuxiliaryFile /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop.hmap (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    write-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop.hmap
+
+WriteAuxiliaryFile /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop.DependencyStaticMetadataFileList (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    write-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop.DependencyMetadataFileList (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    write-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop.DependencyMetadataFileList
+
+WriteAuxiliaryFile /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-project-headers.hmap (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    write-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-project-headers.hmap
+
+WriteAuxiliaryFile /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-own-target-headers.hmap (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    write-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-own-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-generated-files.hmap (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    write-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-generated-files.hmap
+
+WriteAuxiliaryFile /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-all-target-headers.hmap (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    write-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-all-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-all-non-framework-target-headers.hmap (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    write-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-DebugDylibPath-normal-x86_64.txt (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    write-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-DebugDylibInstallName-normal-x86_64.txt (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    write-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop_const_extract_protocols.json (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    write-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop_const_extract_protocols.json
+
+WriteAuxiliaryFile /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.SwiftFileList (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    write-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.SwiftFileList
+
+WriteAuxiliaryFile /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.SwiftConstValuesFileList (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    write-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.LinkFileList (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    write-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.LinkFileList
+
+WriteAuxiliaryFile /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop-OutputFileMap.json (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    write-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop-OutputFileMap.json
+
+MkDir /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    /bin/mkdir -p /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app
+
+ProcessInfoPlistFile /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/Info.plist /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/empty-SampleShop.plist (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    builtin-infoPlistUtility /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/empty-SampleShop.plist -producttype com.apple.product-type.application -genpkginfo /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -o /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/Info.plist
+
+Ld /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/__preview.dylib normal (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/tmp/ss-build/Build/Products/Debug-iphonesimulator -F/tmp/ss-build/Build/Products/Debug-iphonesimulator -install_name @rpath/SampleShop.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop_dependency_info.dat -o /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/__preview.dylib
+
+SwiftDriver SampleShop normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name SampleShop -Onone -enforce-exclusivity\=checked @/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /tmp/ss-build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/ss-build/Build/Products/Debug-iphonesimulator -F /tmp/ss-build/Build/Products/Debug-iphonesimulator -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/ss-build/SDKStatCaches.noindex/iphonesimulator26.2-23C57-e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/ss-build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/ss-build/ModuleCache.noindex -sdk-module-cache-path /tmp/ss-build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/ss-build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-generated-files.hmap -Xcc -I/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-own-target-headers.hmap -Xcc -I/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-project-headers.hmap -Xcc -I/tmp/ss-build/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/DerivedSources/x86_64 -Xcc -I/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop-Swift.h -working-directory /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/_Builtin_stdarg-2A7ZKFQBYJCNY8S64OJW67XHS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/DeveloperToolsSupport-1BT9F9PWHQ183LJY14137G2QD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/_Builtin_stddef-BYFBIVJEV41VSG5IOXB046O81.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/ptrcheck-6DP06Q7FZJP19D7DKVWDA0ZGC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/_Builtin_float-1FMBJ24HLN3KLTK7WY7WX6MV0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/_Builtin_stdbool-BGHO3UVLKHTNYV1JUY2KL3UYY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/_AvailabilityInternal-691ZU1WJUZ516QG35RYSN74IH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/ptrauth-2Y0ZNXMK097P3JYNUA7H6XRD1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/SwiftShims-1CS6ZB4M5KBUB44GGE11VOF0L.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/_SwiftConcurrencyShims-91YD7K6K8R82D84XCGOHDRT3Z.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/_DarwinFoundation1-6RIOUD726V92H6T6SMPR06DZG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/_DarwinFoundation2-3KA759Y96RFDHQVNVWNZW0S2R.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/_Builtin_limits-EZA24CZS9KCRFN0Z95S5Z1MN8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/_Builtin_stdint-EL61GN3XJLRKUTXIXI7KO9UJ7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/sys_types-EF2LMV6E7Q0F6A10WFZ05WXIC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/_Builtin_tgmath-6DSTH3LPT24FDOS4N3XBEUSSJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/_DarwinFoundation3-BJ1E3ZXSGG03XD76FA5Q3F8C6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/_Builtin_stdatomic-2TXX7KMUIZ4S3GP4DT5WBJZTF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/_Builtin_intrinsics-2MVIMDYBH4PW8MYO6537ERB9V.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/_Builtin_inttypes-4R3GHXC29CFH2KAMP2L5MTXN4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/Darwin-C3YTA6ME22OWOR6N4IWVOIQYR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/MachO-BGE6AQFRPSGLO87OHI0V6MSFE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/ObjectiveC-3IL4FFYIK0960UDPJB950V1IL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/os_object-4QRI9R6M8297E8QYERH86TB1Z.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/os_workgroup-990GMMDCHYC7AP9E80BMW25Q1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/Dispatch-5FMBY8A7NNYBABVK4SODIL442.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/XPC-6065CTT3V4BJ0J6YEFYGV4J1Z.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/CoreFoundation-2HOAAQ8WATO3E2EPCRGSIKBPJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/os-72ZOLK281Y984T7MUT2WKJES8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/simd-6AS6NTC2O6UK4D7L7U6THBEN7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/Security-18HKC8S5LL2Q809JKLSG0XZSE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/CFNetwork-5XTVQ4HXC7VCR20JESZWBLLHD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/CoreGraphics-DZ2OLW0EENIFWKJK62WPQQC0R.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/Foundation-BCESKXNCJ7R03C41V67HOK6U.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/ImageIO-72XMQ9QMP75HLHJA9KFUNBR57.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/CoreText-7MKB60XAOL4E9TQMHYBHKDVNT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/UserNotifications-2RMQXNCAZCKHNQ8WWBYD0VFU0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/OSLog-1JNN9WBQMMFFP1Y3C76RQ50AM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/OpenGLES-55OE7VR3ISO9300XO8YGXXEZ8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/CoreTransferable-1MX7JDOGDPA52WE4VWTO4FBZT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/UIUtilities-CUZZJL61JF2W4G2Y8XQWVWLSO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/Symbols-BAHTECYTZYZ9GTRYEKVV3Y1KK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/IOSurface-47FXYFW4GIL2H0HB2LCXSSRIQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/Accessibility-5VX2DWI4X6YV2TPW1J5VVKXPG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/FileProvider-ADIEIBGHFQV4NZ53ENFV5BM10.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/UniformTypeIdentifiers-DX1UQBCRPJISQ3QARQGCIGV07.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/Metal-EOAA0LSE484OL55F2639IQPJ9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/DataDetection-1LF8O7A3LEMEMZW40060AS25F.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/CoreData-AH2XWGFB2UWXALDB5TLGC478K.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/Spatial-EX1P0T9PEZWZ2UL6TTW017VSI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/CoreVideo-DEHDE9X3RZIA3FMU65R0W5LS4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/QuartzCore-8TOBY48G995TRL4TZHCGHV36H.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/CoreImage-987YEVVV3FO2V2K79CPQET2U5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/SwiftUICore-CH3GY265ZKXJ5S0FZ6NN9SIYF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/UIKit-5M7TTUYNIT3B59W8C3SH17JDE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/ss-build/ModuleCache.noindex/SwiftUI-2XBQGNEFSUFKBJTJHO4C72MW1.pcm
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ SampleShop (in target 'SampleShop' from project 'SampleShop')
+
+SwiftCompile normal x86_64 /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop/SampleShop/SampleShopApp.swift (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    
+
+SwiftCompile normal x86_64 Compiling\ SampleShopApp.swift /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop/SampleShop/SampleShopApp.swift (in target 'SampleShop' from project 'SampleShop')
+SwiftCompile normal x86_64 /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop/SampleShop/SampleShopApp.swift (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for SampleShop (in target 'SampleShop' from project 'SampleShop')
+
+SwiftDriver\ Compilation\ Requirements SampleShop normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name SampleShop -Onone -enforce-exclusivity\=checked @/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /tmp/ss-build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/ss-build/Build/Products/Debug-iphonesimulator -F /tmp/ss-build/Build/Products/Debug-iphonesimulator -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/ss-build/SDKStatCaches.noindex/iphonesimulator26.2-23C57-e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/ss-build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/ss-build/ModuleCache.noindex -sdk-module-cache-path /tmp/ss-build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/ss-build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-generated-files.hmap -Xcc -I/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-own-target-headers.hmap -Xcc -I/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-project-headers.hmap -Xcc -I/tmp/ss-build/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/DerivedSources/x86_64 -Xcc -I/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop-Swift.h -working-directory /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop -experimental-emit-module-separately -disable-cmo
+
+SwiftMergeGeneratedHeaders /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/DerivedSources/SampleShop-Swift.h /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop-Swift.h (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    builtin-swiftHeaderTool -arch x86_64 /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop-Swift.h -o /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/DerivedSources/SampleShop-Swift.h
+
+Copy /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.swiftmodule (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.swiftmodule /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.swiftdoc (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.swiftdoc /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.swiftmodule/x86_64-apple-ios-simulator.abi.json /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.abi.json (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.abi.json /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.swiftsourceinfo (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.swiftsourceinfo /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling SampleShopApp.swift (in target 'SampleShop' from project 'SampleShop')
+
+SwiftDriver\ Compilation SampleShop normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name SampleShop -Onone -enforce-exclusivity\=checked @/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /tmp/ss-build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/ss-build/Build/Products/Debug-iphonesimulator -F /tmp/ss-build/Build/Products/Debug-iphonesimulator -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/ss-build/SDKStatCaches.noindex/iphonesimulator26.2-23C57-e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/ss-build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/ss-build/ModuleCache.noindex -sdk-module-cache-path /tmp/ss-build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/ss-build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-generated-files.hmap -Xcc -I/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-own-target-headers.hmap -Xcc -I/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-project-headers.hmap -Xcc -I/tmp/ss-build/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/DerivedSources/x86_64 -Xcc -I/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop-Swift.h -working-directory /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop -experimental-emit-module-separately -disable-cmo
+
+Ld /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/SampleShop.debug.dylib normal (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/tmp/ss-build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/ss-build/Build/Products/Debug-iphonesimulator -F/tmp/ss-build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/ss-build/Build/Products/Debug-iphonesimulator -filelist /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.LinkFileList -install_name @rpath/SampleShop.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.swiftmodule @/tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/SampleShop.debug.dylib
+
+ConstructStubExecutorLinkFileList /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-ExecutorLinkFileList-normal-x86_64.txt (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    construct-stub-executor-link-file-list /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/SampleShop.debug.dylib /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'SampleShop' from project 'SampleShop')
+
+Ld /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/SampleShop normal (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.0-simulator -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/tmp/ss-build/Build/Products/Debug-iphonesimulator -F/tmp/ss-build/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop-ExecutorLinkFileList-normal-x86_64.txt /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/SampleShop.debug.dylib -o /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/SampleShop
+
+CopySwiftLibs /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/SampleShop.debug.dylib --scan-folder /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/Frameworks --scan-folder /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/PlugIns --scan-folder /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/SystemExtensions --scan-folder /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/Extensions --platform iphonesimulator --toolchain /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name SampleShop --sdk-root /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk --xcode-version 17C529 --platform-family iOS --deployment-target 17.0 --bundle-identifier dev.tapnaut.sampleshop --output /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app --target-triple x86_64-apple-ios17.0-simulator --binary-file /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/SampleShop --dependency-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop_dependency_info.dat --stringsdata-file /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.SwiftFileList --metadata-file-list /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop.DependencyMetadataFileList --static-metadata-file-list /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/Objects-normal/x86_64/SampleShop.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-24 12:42:04.721 appintentsmetadataprocessor[40285:101121] Starting appintentsmetadataprocessor export
+2026-12-24 12:42:04.737 appintentsmetadataprocessor[40285:101121] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/Info.plist --temp-dir-path /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/ssu --bundle-id dev.tapnaut.sampleshop --product-path /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app --extracted-metadata-path /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app/Metadata.appintents --metadata-file-list /tmp/ss-build/Build/Intermediates.noindex/SampleShop.build/Debug-iphonesimulator/SampleShop.build/SampleShop.DependencyMetadataFileList --archive-ssu-assets
+2026-12-24 12:42:04.823 appintentsnltrainingprocessor[40291:101136] Parsing options for appintentsnltrainingprocessor
+2026-12-24 12:42:04.826 appintentsnltrainingprocessor[40291:101136] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    builtin-RegisterExecutionPolicyException /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app
+
+Validate /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    builtin-validationUtility /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app (in target 'SampleShop' from project 'SampleShop')
+    cd /Users/runner/work/tapnaut-examples/tapnaut-examples/ios/sample-shop
+    /usr/bin/touch -c /tmp/ss-build/Build/Products/Debug-iphonesimulator/SampleShop.app
+
+** BUILD SUCCEEDED **
+
