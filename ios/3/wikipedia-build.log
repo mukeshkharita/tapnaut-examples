@@ -1,0 +1,206 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild build -project /tmp/wikipedia-ios/Wikipedia.xcodeproj -scheme Wikipedia -configuration Debug -sdk iphonesimulator -destination id=9EC8EA8F-DDE0-4B8E-B8D5-60C8B5D89448 -derivedDataPath /tmp/wp-build -onlyUsePackageVersionsFromResolvedFile CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    SDKROOT = iphonesimulator26.2
+
+Resolve Package Graph
+
+Fetching from https://github.com/hCaptcha/HCaptcha-ios-sdk
+
+Fetching from https://github.com/apple/swift-log
+
+Fetching from https://github.com/CocoaLumberjack/CocoaLumberjack.git
+
+Fetching from https://github.com/SDWebImage/SDWebImage.git
+
+Fetching from https://github.com/ReactiveX/RxSwift
+
+Fetching from https://github.com/rive-app/rive-ios.git
+
+Creating working copy of package ‘swift-log’
+
+Creating working copy of package ‘HCaptcha-ios-sdk’
+
+Creating working copy of package ‘SDWebImage’
+
+Checking out 1.6.4 of package ‘swift-log’
+
+Checking out 2.13.0 of package ‘HCaptcha-ios-sdk’
+
+Checking out 5.21.3 of package ‘SDWebImage’
+
+Creating working copy of package ‘RxSwift’
+
+Checking out 6.10.2 of package ‘RxSwift’
+
+Creating working copy of package ‘rive-ios’
+
+Creating working copy of package ‘CocoaLumberjack’
+
+Checking out 6.29.0 of package ‘rive-ios’
+
+Checking out 3.9.0 of package ‘CocoaLumberjack’
+
+
+Resolved source packages:
+  CocoaLumberjack: https://github.com/CocoaLumberjack/CocoaLumberjack.git @ 3.9.0
+  WMFComponents: /tmp/wikipedia-ios/WMFComponents
+  WMFData: /tmp/wikipedia-ios/WMFData
+  HCaptcha: https://github.com/hCaptcha/HCaptcha-ios-sdk @ 2.13.0
+  RiveRuntime: https://github.com/rive-app/rive-ios.git @ 6.29.0
+  WMFLocalizations: /tmp/wikipedia-ios/WMFLocalizations
+  RxSwift: https://github.com/ReactiveX/RxSwift @ 6.10.2
+  swift-log: https://github.com/apple/swift-log @ 1.6.4
+  SDWebImage: https://github.com/SDWebImage/SDWebImage.git @ 5.21.3
+  WMFTestKitchen: /tmp/wikipedia-ios/WMFTestKitchen
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (32 targets)
+    Target 'Wikipedia' in project 'Wikipedia'
+        ➜ Explicit dependency on target 'WMF' in project 'Wikipedia'
+        ➜ Explicit dependency on target 'ContinueReadingWidget' in project 'Wikipedia'
+        ➜ Explicit dependency on target 'Wikipedia Stickers' in project 'Wikipedia'
+        ➜ Explicit dependency on target 'WidgetsExtension' in project 'Wikipedia'
+        ➜ Explicit dependency on target 'NotificationServiceExtension' in project 'Wikipedia'
+        ➜ Explicit dependency on target 'RiveRuntime' in project 'RiveRuntime'
+        ➜ Explicit dependency on target 'HCaptcha' in project 'HCaptcha'
+    Target 'HCaptcha' in project 'HCaptcha'
+        ➜ Explicit dependency on target 'HCaptcha' in project 'HCaptcha'
+        ➜ Explicit dependency on target 'HCaptcha_HCaptcha' in project 'HCaptcha'
+    Target 'HCaptcha' in project 'HCaptcha'
+        ➜ Explicit dependency on target 'HCaptcha_HCaptcha' in project 'HCaptcha'
+    Target 'HCaptcha_HCaptcha' in project 'HCaptcha' (no dependencies)
+    Target 'NotificationServiceExtension' in project 'Wikipedia'
+        ➜ Explicit dependency on target 'WMF' in project 'Wikipedia'
+    Target 'WidgetsExtension' in project 'Wikipedia'
+        ➜ Explicit dependency on target 'WMF' in project 'Wikipedia'
+    Target 'Wikipedia Stickers' in project 'Wikipedia' (no dependencies)
+    Target 'ContinueReadingWidget' in project 'Wikipedia'
+        ➜ Implicit dependency on target 'WMF' in project 'Wikipedia' via file 'WMF.framework' in build phase 'Link Binary'
+    Target 'WMF' in project 'Wikipedia'
+        ➜ Explicit dependency on target 'WMFComponents' in project 'WMFComponents'
+        ➜ Explicit dependency on target 'CocoaLumberjackSwift' in project 'CocoaLumberjack'
+    Target 'CocoaLumberjackSwift' in project 'CocoaLumberjack'
+        ➜ Explicit dependency on target 'CocoaLumberjackSwift' in project 'CocoaLumberjack'
+        ➜ Explicit dependency on target 'CocoaLumberjack' in project 'CocoaLumberjack'
+        ➜ Explicit dependency on target 'CocoaLumberjackSwiftSupport' in project 'CocoaLumberjack'
+    Target 'CocoaLumberjackSwift' in project 'CocoaLumberjack'
+        ➜ Explicit dependency on target 'CocoaLumberjack' in project 'CocoaLumberjack'
+        ➜ Explicit dependency on target 'CocoaLumberjackSwiftSupport' in project 'CocoaLumberjack'
+    Target 'CocoaLumberjackSwiftSupport' in project 'CocoaLumberjack'
+        ➜ Explicit dependency on target 'CocoaLumberjack' in project 'CocoaLumberjack'
+    Target 'CocoaLumberjack' in project 'CocoaLumberjack'
+        ➜ Explicit dependency on target 'CocoaLumberjack_CocoaLumberjack' in project 'CocoaLumberjack'
+    Target 'CocoaLumberjack_CocoaLumberjack' in project 'CocoaLumberjack' (no dependencies)
+    Target 'WMFComponents' in project 'WMFComponents'
+        ➜ Explicit dependency on target 'WMFComponents' in project 'WMFComponents'
+        ➜ Explicit dependency on target 'WMFComponents_WMFComponents' in project 'WMFComponents'
+        ➜ Explicit dependency on target 'WMFData' in project 'WMFData'
+        ➜ Explicit dependency on target 'WMFDataMocks' in project 'WMFData'
+        ➜ Explicit dependency on target 'SDWebImage' in project 'SDWebImage'
+        ➜ Explicit dependency on target 'RiveRuntime' in project 'RiveRuntime'
+        ➜ Explicit dependency on target 'WMFNativeLocalizations' in project 'WMFLocalizations'
+    Target 'WMFComponents' in project 'WMFComponents'
+        ➜ Explicit dependency on target 'WMFComponents_WMFComponents' in project 'WMFComponents'
+        ➜ Explicit dependency on target 'WMFData' in project 'WMFData'
+        ➜ Explicit dependency on target 'WMFDataMocks' in project 'WMFData'
+        ➜ Explicit dependency on target 'SDWebImage' in project 'SDWebImage'
+        ➜ Explicit dependency on target 'RiveRuntime' in project 'RiveRuntime'
+        ➜ Explicit dependency on target 'WMFNativeLocalizations' in project 'WMFLocalizations'
+    Target 'WMFNativeLocalizations' in project 'WMFLocalizations'
+        ➜ Explicit dependency on target 'WMFNativeLocalizations' in project 'WMFLocalizations'
+        ➜ Explicit dependency on target 'WMFLocalizations_WMFNativeLocalizations' in project 'WMFLocalizations'
+    Target 'WMFNativeLocalizations' in project 'WMFLocalizations'
+        ➜ Explicit dependency on target 'WMFLocalizations_WMFNativeLocalizations' in project 'WMFLocalizations'
+    Target 'WMFLocalizations_WMFNativeLocalizations' in project 'WMFLocalizations' (no dependencies)
+    Target 'RiveRuntime' in project 'RiveRuntime' (no dependencies)
+    Target 'SDWebImage' in project 'SDWebImage'
+        ➜ Explicit dependency on target 'SDWebImage' in project 'SDWebImage'
+        ➜ Explicit dependency on target 'SDWebImage_SDWebImage' in project 'SDWebImage'
+    Target 'SDWebImage' in project 'SDWebImage'
+        ➜ Explicit dependency on target 'SDWebImage_SDWebImage' in project 'SDWebImage'
+    Target 'SDWebImage_SDWebImage' in project 'SDWebImage' (no dependencies)
+    Target 'WMFDataMocks' in project 'WMFData'
+        ➜ Explicit dependency on target 'WMFDataMocks' in project 'WMFData'
+        ➜ Explicit dependency on target 'WMFData_WMFDataMocks' in project 'WMFData'
+        ➜ Explicit dependency on target 'WMFData' in project 'WMFData'
+        ➜ Explicit dependency on target 'WMFTestKitchen' in project 'WMFTestKitchen'
+    Target 'WMFDataMocks' in project 'WMFData'
+        ➜ Explicit dependency on target 'WMFData_WMFDataMocks' in project 'WMFData'
+        ➜ Explicit dependency on target 'WMFData' in project 'WMFData'
+        ➜ Explicit dependency on target 'WMFTestKitchen' in project 'WMFTestKitchen'
+    Target 'WMFData_WMFDataMocks' in project 'WMFData' (no dependencies)
+    Target 'WMFData' in project 'WMFData'
+        ➜ Explicit dependency on target 'WMFData' in project 'WMFData'
+        ➜ Explicit dependency on target 'WMFData_WMFData' in project 'WMFData'
+        ➜ Explicit dependency on target 'WMFTestKitchen' in project 'WMFTestKitchen'
+    Target 'WMFData' in project 'WMFData'
+        ➜ Explicit dependency on target 'WMFData_WMFData' in project 'WMFData'
+        ➜ Explicit dependency on target 'WMFTestKitchen' in project 'WMFTestKitchen'
+    Target 'WMFTestKitchen' in project 'WMFTestKitchen'
+        ➜ Explicit dependency on target 'WMFTestKitchen' in project 'WMFTestKitchen'
+    Target 'WMFTestKitchen' in project 'WMFTestKitchen' (no dependencies)
+    Target 'WMFData_WMFData' in project 'WMFData' (no dependencies)
+    Target 'WMFComponents_WMFComponents' in project 'WMFComponents' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/ibtool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/momc --dry-run --action generate --swift-version 5 --sdkroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk --iphonesimulator-deployment-target 17.0 --module WMFData /tmp/wikipedia-ios/WMFData/Sources/WMFData/Resources/WMFData.xcdatamodeld /tmp/wp-build/Build/Intermediates.noindex/WMFData.build/Debug-iphonesimulator/WMFData.build/DerivedSources/CoreDataGenerated/WMFData
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch x86_64 -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -x objective-c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch x86_64 -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/momc --dry-run --action generate --swift-version 5.0 --sdkroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk --iphonesimulator-deployment-target 17.6 --module WMF /tmp/wikipedia-ios/WMF Framework/Remote Notifications/Model/RemoteNotifications.xcdatamodeld /tmp/wp-build/Build/Intermediates.noindex/Wikipedia.build/Debug-iphonesimulator/WMF.build/DerivedSources/CoreDataGenerated/RemoteNotifications
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /tmp/wikipedia-ios/Wikipedia/wikipedia-app-icon.icon /tmp/wikipedia-ios/Wikipedia/contributor-app-icon.icon /tmp/wikipedia-ios/Wikipedia/wikipedia-app-icon-experimental.icon /tmp/wikipedia-ios/Wikipedia/Images.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/momc --dry-run --action generate --swift-version 5.0 --sdkroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk --iphonesimulator-deployment-target 17.6 --module WMF /tmp/wikipedia-ios/WMF Framework/Cache.xcdatamodeld /tmp/wp-build/Build/Intermediates.noindex/Wikipedia.build/Debug-iphonesimulator/WMF.build/DerivedSources/CoreDataGenerated/Cache
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/momc --dry-run --action generate --swift-version 5.0 --sdkroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk --iphonesimulator-deployment-target 17.6 --module WMF /tmp/wikipedia-ios/WMF Framework/Wikipedia.xcdatamodeld /tmp/wp-build/Build/Intermediates.noindex/Wikipedia.build/Debug-iphonesimulator/WMF.build/DerivedSources/CoreDataGenerated/Wikipedia
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/momc --dry-run --action generate --swift-version 5.0 --sdkroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk --iphonesimulator-deployment-target 17.6 --module WMF /tmp/wikipedia-ios/WMF Framework/Event Platform/EventPlatformEvents.xcdatamodeld /tmp/wp-build/Build/Intermediates.noindex/Wikipedia.build/Debug-iphonesimulator/WMF.build/DerivedSources/CoreDataGenerated/EventPlatformEvents
+
+Build description signature: 68aa244723f789fab7bdad1a3bcd70b4
+Build description path: /tmp/wp-build/Build/Intermediates.noindex/XCBuildData/68aa244723f789fab7bdad1a3bcd70b4.xcbuilddata
+/tmp/wikipedia-ios/Wikipedia.xcodeproj:1:1: error: Unable to open base configuration reference file '/tmp/wikipedia-ios/Configurations/OpenSourceDebug.xcconfig'.
+/tmp/wikipedia-ios/Wikipedia.xcodeproj:1:1: error: Unable to open base configuration reference file '/tmp/wikipedia-ios/Configurations/OpenSourceDebug.xcconfig'.
+/tmp/wikipedia-ios/Wikipedia.xcodeproj:1:1: error: Unable to open base configuration reference file '/tmp/wikipedia-ios/Configurations/OpenSourceDebug.xcconfig'.
+/tmp/wikipedia-ios/Wikipedia.xcodeproj:1:1: error: Unable to open base configuration reference file '/tmp/wikipedia-ios/Configurations/OpenSourceDebug.xcconfig'.
+/tmp/wikipedia-ios/Wikipedia.xcodeproj:1:1: error: Unable to open base configuration reference file '/tmp/wikipedia-ios/Configurations/OpenSourceDebug.xcconfig'.
+/tmp/wikipedia-ios/Wikipedia.xcodeproj:1:1: error: Unable to open base configuration reference file '/tmp/wikipedia-ios/Configurations/OpenSourceDebug.xcconfig'.
+note: Run script build phase 'SwiftLint' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'Wikipedia' from project 'Wikipedia')
+/tmp/wikipedia-ios/Wikipedia.xcodeproj: warning: tasks in 'Copy Headers' are delayed by unsandboxed script phases; set ENABLE_USER_SCRIPT_SANDBOXING=YES to enable sandboxing (in target 'WMF' from project 'Wikipedia')
+note: Run script build phase 'Run Script' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'WMF' from project 'Wikipedia')
+note: Run script build phase 'Update Localizations' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'WMF' from project 'Wikipedia')
+** BUILD FAILED **
+
+
+The following build commands failed:
+	Building project Wikipedia with scheme Wikipedia and configuration Debug
+(1 failure)
