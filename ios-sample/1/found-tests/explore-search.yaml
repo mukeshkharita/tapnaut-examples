@@ -1,0 +1,27 @@
+# Found by `tapnaut explore` on 2026-12-24 12:16:01: reaches the screen "Search".
+# Review before committing: the check is the first text only this screen showed.
+name: explore-search
+app: dev.tapnaut.sampleshop
+steps:
+- tap: Cart
+- tap: Sample Shop
+- tap: Classic tee, Organic cotton · $24.00
+- tap: Sample Shop
+- tap: Classic tee, Organic cotton · $24.00
+- tap: Cart
+- tap: Back
+- tap: S
+- tap: M
+- tap: L
+- tap: XL
+- tap: Add to cart
+- tap: Cart, 1 items
+- tap: Back
+- tap: Sample Shop
+- tap: Cart, 1 items
+- tap: Sample Shop
+- type:
+    text: test
+    into: Search products
+- check: Clear text
+  timeout: 15

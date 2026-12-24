@@ -1,0 +1,12 @@
+[1] XCUIElementTypeOther "Cart" id=cart
+[2] XCUIElementTypeButton "Cart" id=cart clickable
+[3] XCUIElementTypeStaticText "Sample Shop"
+[4] XCUIElementTypeSearchField "Search products" editable
+[5] XCUIElementTypeImage "Search" id=magnifyingglass
+[6] XCUIElementTypeCollectionView scrollable
+[7] XCUIElementTypeCell clickable
+[8] XCUIElementTypeButton "Classic tee, Organic cotton · $24.00" id=product_card clickable
+[9] XCUIElementTypeStaticText "Classic tee"
+[10] XCUIElementTypeStaticText "Organic cotton · $24.00"
+[11] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[12] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
