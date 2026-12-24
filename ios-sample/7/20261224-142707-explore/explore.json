@@ -1,0 +1,900 @@
+{
+  "app": "dev.tapnaut.sampleshop",
+  "device": "ios:9EC8EA8F-DDE0-4B8E-B8D5-60C8B5D89448",
+  "explorer": "crawl",
+  "started_at": "2026-12-24 14:27:07",
+  "out_dir": "runs/20261224-142707-explore",
+  "focus": "",
+  "seconds": 256.1,
+  "steps": [
+    {
+      "index": 1,
+      "kind": "tap",
+      "summary": "Tapped Cart",
+      "observation": "Untried control Cart.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[2] XCUIElementTypeButton \"Cart\" id=cart clickable",
+      "screenshot": "step-01.png",
+      "seconds": 1.53,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 2,
+      "kind": "tap",
+      "summary": "Tapped Sample Shop",
+      "observation": "Untried control Sample Shop.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[1] XCUIElementTypeButton \"Sample Shop\" id=BackButton clickable",
+      "screenshot": "step-02.png",
+      "seconds": 0.93,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 3,
+      "kind": "tap",
+      "summary": "Tapped Classic tee, Organic cotton \u00b7 $24.00",
+      "observation": "Untried control Classic tee, Organic cotton \u00b7 $24.00.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[8] XCUIElementTypeButton \"Classic tee, Organic cotton \u00b7 $24.00\" id=product_card clickable",
+      "screenshot": "step-03.png",
+      "seconds": 1.83,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 4,
+      "kind": "tap",
+      "summary": "Tapped Sample Shop",
+      "observation": "Untried control Sample Shop.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[1] XCUIElementTypeButton \"Sample Shop\" id=BackButton clickable",
+      "screenshot": "step-04.png",
+      "seconds": 1.04,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 5,
+      "kind": "tap",
+      "summary": "Tapped Classic tee, Organic cotton \u00b7 $24.00 (back to S3)",
+      "observation": "S3 still has untried controls.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[8] XCUIElementTypeButton \"Classic tee, Organic cotton \u00b7 $24.00\" id=product_card clickable",
+      "screenshot": "step-05.png",
+      "seconds": 1.06,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 6,
+      "kind": "tap",
+      "summary": "Tapped Cart",
+      "observation": "Untried control Cart.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[3] XCUIElementTypeButton \"Cart\" id=cart clickable",
+      "screenshot": "step-06.png",
+      "seconds": 1.22,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 7,
+      "kind": "tap",
+      "summary": "Tapped Back",
+      "observation": "Untried control Back.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[1] XCUIElementTypeButton \"Back\" id=BackButton clickable",
+      "screenshot": "step-07.png",
+      "seconds": 1.01,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 8,
+      "kind": "tap",
+      "summary": "Tapped S",
+      "observation": "Untried control S.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[6] XCUIElementTypeButton \"S\" clickable",
+      "screenshot": "step-08.png",
+      "seconds": 1.26,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 9,
+      "kind": "tap",
+      "summary": "Tapped M",
+      "observation": "Untried control M.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[7] XCUIElementTypeButton \"M\" clickable",
+      "screenshot": "step-09.png",
+      "seconds": 1.03,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 10,
+      "kind": "tap",
+      "summary": "Tapped L",
+      "observation": "Untried control L.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[8] XCUIElementTypeButton \"L\" clickable",
+      "screenshot": "step-10.png",
+      "seconds": 1.16,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 11,
+      "kind": "tap",
+      "summary": "Tapped XL",
+      "observation": "Untried control XL.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[9] XCUIElementTypeButton \"XL\" clickable",
+      "screenshot": "step-11.png",
+      "seconds": 1.7,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 12,
+      "kind": "tap",
+      "summary": "Tapped Add to cart",
+      "observation": "Untried control Add to cart.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[10] XCUIElementTypeButton \"Add to cart\" id=add clickable",
+      "screenshot": "step-12.png",
+      "seconds": 1.13,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 13,
+      "kind": "tap",
+      "summary": "Tapped Cart, 1 items",
+      "observation": "Untried control Cart, 1 items.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[3] XCUIElementTypeButton \"Cart, 1 items\" id=cart clickable",
+      "screenshot": "step-13.png",
+      "seconds": 1.09,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 14,
+      "kind": "tap",
+      "summary": "Tapped Back",
+      "observation": "Untried control Back.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[1] XCUIElementTypeButton \"Back\" id=BackButton clickable",
+      "screenshot": "step-14.png",
+      "seconds": 1.27,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 15,
+      "kind": "tap",
+      "summary": "Tapped Sample Shop (back to S1)",
+      "observation": "S1 still has untried controls.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[1] XCUIElementTypeButton \"Sample Shop\" id=BackButton clickable",
+      "screenshot": "step-15.png",
+      "seconds": 1.05,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 16,
+      "kind": "tap",
+      "summary": "Tapped Cart, 1 items",
+      "observation": "Untried control Cart, 1 items.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[2] XCUIElementTypeButton \"Cart, 1 items\" id=cart clickable",
+      "screenshot": "step-16.png",
+      "seconds": 1.38,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 17,
+      "kind": "tap",
+      "summary": "Tapped Sample Shop",
+      "observation": "Untried control Sample Shop.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[1] XCUIElementTypeButton \"Sample Shop\" id=BackButton clickable",
+      "screenshot": "step-17.png",
+      "seconds": 1.39,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 18,
+      "kind": "type",
+      "summary": "Typed \"test\" into Search products",
+      "observation": "Untried field Search products.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[4] XCUIElementTypeSearchField \"Search products\" editable",
+      "screenshot": "step-18.png",
+      "seconds": 2.02,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 19,
+      "kind": "tap",
+      "summary": "Tapped Clear text",
+      "observation": "Untried control Clear text.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[3] XCUIElementTypeButton \"Clear text\" clickable",
+      "screenshot": "step-19.png",
+      "seconds": 1.51,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 20,
+      "kind": "tap",
+      "summary": "Tapped Classic tee, Organic cotton \u00b7 $24.00",
+      "observation": "Untried control Classic tee, Organic cotton \u00b7 $24.00.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[6] XCUIElementTypeButton \"Classic tee, Organic cotton \u00b7 $24.00\" id=product_card clickable",
+      "screenshot": "step-20.png",
+      "seconds": 1.65,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 21,
+      "kind": "back",
+      "summary": "Went back",
+      "observation": "Nothing left to try here.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "",
+      "screenshot": "step-21.png",
+      "seconds": 1.67,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 22,
+      "kind": "tap",
+      "summary": "Tapped Close",
+      "observation": "Untried control Close.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[3] XCUIElementTypeButton \"Close\" clickable",
+      "screenshot": "step-22.png",
+      "seconds": 1.13,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 23,
+      "kind": "back",
+      "summary": "Went back",
+      "observation": "Nothing left to try here.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "",
+      "screenshot": "step-23.png",
+      "seconds": 3.34,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 24,
+      "kind": "back",
+      "summary": "Went back",
+      "observation": "Nothing left to try here.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "",
+      "screenshot": "step-24.png",
+      "seconds": 2.81,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 25,
+      "kind": "back",
+      "summary": "Went back",
+      "observation": "Nothing left to try here.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "",
+      "screenshot": "step-25.png",
+      "seconds": 2.72,
+      "observe_seconds": 0.0
+    },
+    {
+      "index": 26,
+      "kind": "done",
+      "summary": "Finished: every reachable control was tried",
+      "observation": "Every reachable control was tried.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "",
+      "screenshot": "step-26.png",
+      "seconds": 0.0,
+      "observe_seconds": 0.0
+    }
+  ],
+  "screens": [
+    {
+      "id": "S1",
+      "name": "Cart",
+      "keys": [
+        "cart",
+        "Cart",
+        "Sample Shop",
+        "Search products",
+        "magnifyingglass",
+        "Search",
+        "product_card",
+        "Classic tee, Organic cotton \u00b7 $24.00",
+        "Classic tee",
+        "Organic cotton \u00b7 $24.00",
+        "0%",
+        "Vertical scroll bar, 1 page"
+      ],
+      "first_step": 1,
+      "screenshot": "step-01.png",
+      "visits": 10,
+      "controls": [
+        "Cart",
+        "field: Search products",
+        "Classic tee, Organic cotton \u00b7 $24.00",
+        "Cart, 1 items",
+        "Close"
+      ],
+      "tried": [
+        "Cart",
+        "Classic tee, Organic cotton \u00b7 $24.00",
+        "Cart, 1 items",
+        "field: Search products",
+        "Close"
+      ],
+      "route": [],
+      "unlabeled": 0,
+      "title": "Cart"
+    },
+    {
+      "id": "S2",
+      "name": "Your cart",
+      "keys": [
+        "BackButton",
+        "Sample Shop",
+        "Your cart",
+        "Your cart is empty",
+        "0%",
+        "Vertical scroll bar, 1 page"
+      ],
+      "first_step": 2,
+      "screenshot": "step-02.png",
+      "visits": 2,
+      "controls": [
+        "Sample Shop",
+        "Back"
+      ],
+      "tried": [
+        "Sample Shop",
+        "Back"
+      ],
+      "route": [
+        {
+          "kind": "tap",
+          "summary": "Tapped Cart",
+          "label": "Cart",
+          "id": "cart",
+          "text": "",
+          "direction": ""
+        }
+      ],
+      "unlabeled": 0,
+      "title": "Your cart"
+    },
+    {
+      "id": "S3",
+      "name": "Cart",
+      "keys": [
+        "BackButton",
+        "Sample Shop",
+        "cart",
+        "Cart",
+        "Classic tee",
+        "Organic cotton \u00b7 $24.00",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "add",
+        "Add to cart"
+      ],
+      "first_step": 4,
+      "screenshot": "step-04.png",
+      "visits": 10,
+      "controls": [
+        "Sample Shop",
+        "Cart",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "Add to cart",
+        "Cart, 1 items"
+      ],
+      "tried": [
+        "Sample Shop",
+        "Cart",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "Add to cart",
+        "Cart, 1 items"
+      ],
+      "route": [
+        {
+          "kind": "tap",
+          "summary": "Tapped Cart",
+          "label": "Cart",
+          "id": "cart",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Sample Shop",
+          "label": "Sample Shop",
+          "id": "BackButton",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Classic tee, Organic cotton \u00b7 $24.00",
+          "label": "Classic tee, Organic cotton \u00b7 $24.00",
+          "id": "product_card",
+          "text": "",
+          "direction": ""
+        }
+      ],
+      "unlabeled": 0,
+      "title": "Cart"
+    },
+    {
+      "id": "S4",
+      "name": "Your cart",
+      "keys": [
+        "BackButton",
+        "Back",
+        "Your cart",
+        "Classic tee \u00b7 XL",
+        "Classic tee \u00b7 XL, $24.00",
+        "Shipping",
+        "Shipping, $4.95",
+        "Total",
+        "total",
+        "Total, $28.95",
+        "Place order",
+        "0%",
+        "Vertical scroll bar, 1 page"
+      ],
+      "first_step": 14,
+      "screenshot": "step-14.png",
+      "visits": 2,
+      "controls": [
+        "Back",
+        "Place order",
+        "Sample Shop"
+      ],
+      "tried": [
+        "Back",
+        "Sample Shop"
+      ],
+      "route": [
+        {
+          "kind": "tap",
+          "summary": "Tapped Cart",
+          "label": "Cart",
+          "id": "cart",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Sample Shop",
+          "label": "Sample Shop",
+          "id": "BackButton",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Classic tee, Organic cotton \u00b7 $24.00",
+          "label": "Classic tee, Organic cotton \u00b7 $24.00",
+          "id": "product_card",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Sample Shop",
+          "label": "Sample Shop",
+          "id": "BackButton",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Classic tee, Organic cotton \u00b7 $24.00 (back to S3)",
+          "label": "Classic tee, Organic cotton \u00b7 $24.00",
+          "id": "product_card",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Cart",
+          "label": "Cart",
+          "id": "cart",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Back",
+          "label": "Back",
+          "id": "BackButton",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped S",
+          "label": "S",
+          "id": "",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped M",
+          "label": "M",
+          "id": "",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped L",
+          "label": "L",
+          "id": "",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped XL",
+          "label": "XL",
+          "id": "",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Add to cart",
+          "label": "Add to cart",
+          "id": "add",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Cart, 1 items",
+          "label": "Cart, 1 items",
+          "id": "cart",
+          "text": "",
+          "direction": ""
+        }
+      ],
+      "unlabeled": 0,
+      "title": "Your cart"
+    },
+    {
+      "id": "S5",
+      "name": "Search",
+      "keys": [
+        "Search products",
+        "magnifyingglass",
+        "Search",
+        "Clear text",
+        "Close",
+        "No products found",
+        "0%",
+        "Vertical scroll bar, 1 page",
+        "Emoji",
+        "dictation",
+        "Dictate"
+      ],
+      "first_step": 19,
+      "screenshot": "step-19.png",
+      "visits": 2,
+      "controls": [
+        "field: Search products",
+        "Clear text",
+        "Close",
+        "Emoji",
+        "Dictate",
+        "Classic tee, Organic cotton \u00b7 $24.00"
+      ],
+      "tried": [
+        "Clear text",
+        "Classic tee, Organic cotton \u00b7 $24.00"
+      ],
+      "route": [
+        {
+          "kind": "tap",
+          "summary": "Tapped Cart",
+          "label": "Cart",
+          "id": "cart",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Sample Shop",
+          "label": "Sample Shop",
+          "id": "BackButton",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Classic tee, Organic cotton \u00b7 $24.00",
+          "label": "Classic tee, Organic cotton \u00b7 $24.00",
+          "id": "product_card",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Sample Shop",
+          "label": "Sample Shop",
+          "id": "BackButton",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Classic tee, Organic cotton \u00b7 $24.00 (back to S3)",
+          "label": "Classic tee, Organic cotton \u00b7 $24.00",
+          "id": "product_card",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Cart",
+          "label": "Cart",
+          "id": "cart",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Back",
+          "label": "Back",
+          "id": "BackButton",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped S",
+          "label": "S",
+          "id": "",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped M",
+          "label": "M",
+          "id": "",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped L",
+          "label": "L",
+          "id": "",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped XL",
+          "label": "XL",
+          "id": "",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Add to cart",
+          "label": "Add to cart",
+          "id": "add",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Cart, 1 items",
+          "label": "Cart, 1 items",
+          "id": "cart",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Back",
+          "label": "Back",
+          "id": "BackButton",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Sample Shop (back to S1)",
+          "label": "Sample Shop",
+          "id": "BackButton",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Cart, 1 items",
+          "label": "Cart, 1 items",
+          "id": "cart",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "tap",
+          "summary": "Tapped Sample Shop",
+          "label": "Sample Shop",
+          "id": "BackButton",
+          "text": "",
+          "direction": ""
+        },
+        {
+          "kind": "type",
+          "summary": "Typed \"test\" into Search products",
+          "label": "Search products",
+          "id": "",
+          "text": "test",
+          "direction": ""
+        }
+      ],
+      "unlabeled": 0,
+      "title": "Search"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "S1",
+      "to": "S2",
+      "action": "Tapped Cart",
+      "control": "Cart"
+    },
+    {
+      "from": "S2",
+      "to": "S1",
+      "action": "Tapped Sample Shop",
+      "control": "Sample Shop"
+    },
+    {
+      "from": "S1",
+      "to": "S3",
+      "action": "Tapped Classic tee, Organic cotton \u00b7 $24.00",
+      "control": "Classic tee, Organic cotton \u00b7 $24.00"
+    },
+    {
+      "from": "S3",
+      "to": "S1",
+      "action": "Tapped Sample Shop",
+      "control": "Sample Shop"
+    },
+    {
+      "from": "S3",
+      "to": "S2",
+      "action": "Tapped Cart",
+      "control": "Cart"
+    },
+    {
+      "from": "S2",
+      "to": "S3",
+      "action": "Tapped Back",
+      "control": "Back"
+    },
+    {
+      "from": "S3",
+      "to": "S4",
+      "action": "Tapped Cart, 1 items",
+      "control": "Cart, 1 items"
+    },
+    {
+      "from": "S4",
+      "to": "S3",
+      "action": "Tapped Back",
+      "control": "Back"
+    },
+    {
+      "from": "S1",
+      "to": "S4",
+      "action": "Tapped Cart, 1 items",
+      "control": "Cart, 1 items"
+    },
+    {
+      "from": "S4",
+      "to": "S1",
+      "action": "Tapped Sample Shop",
+      "control": "Sample Shop"
+    },
+    {
+      "from": "S1",
+      "to": "S5",
+      "action": "Typed \"test\" into Search products",
+      "control": ""
+    },
+    {
+      "from": "S5",
+      "to": "S3",
+      "action": "Tapped Classic tee, Organic cotton \u00b7 $24.00",
+      "control": "Classic tee, Organic cotton \u00b7 $24.00"
+    },
+    {
+      "from": "S3",
+      "to": "S1",
+      "action": "Went back",
+      "control": ""
+    }
+  ],
+  "findings": [],
+  "stopped": "the explorer finished: Every reachable control was tried.",
+  "error": "",
+  "usage": {},
+  "tests_saved": [
+    "runs/found-tests/explore-your-cart.yaml",
+    "runs/found-tests/explore-cart.yaml",
+    "runs/found-tests/explore-search.yaml"
+  ],
+  "video": "runs/20261224-142707-explore/explore.mp4",
+  "avoid": [
+    "delete",
+    "remove account",
+    "delete account",
+    "close account",
+    "deactivate",
+    "sign out",
+    "log out",
+    "logout",
+    "pay",
+    "buy",
+    "purchase",
+    "place order",
+    "subscribe",
+    "checkout",
+    "confirm payment",
+    "send money",
+    "factory reset"
+  ],
+  "counts": {
+    "critical": 0,
+    "major": 0,
+    "minor": 0
+  }
+}

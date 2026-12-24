@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>demo-checkout-steps: failed</title>
+<style>
+body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#121212;background:#fff}
+main{max-width:1100px;margin:0 auto;padding:24px 16px}
+.s{display:inline-block;color:#fff;background:#e3120b;padding:2px 10px;border-radius:4px;font-weight:600}
+h1{margin:.3em 0} .meta{color:#4d5a61}
+table{border-collapse:collapse;width:100%;margin:12px 0} td,th{border-bottom:1px solid #dde5e9;padding:6px;text-align:left;vertical-align:top}
+.passed{color:#1f7a4d;font-weight:600} .failed{color:#e3120b;font-weight:600}
+ol{list-style:none;padding:0} li{display:flex;gap:16px;justify-content:space-between;border-top:1px solid #dde5e9;padding:12px 0}
+li.failed b{color:#e3120b} li p{margin:4px 0} .d{font-weight:600} .m{color:#6b777d;font-size:13px}
+li img{width:160px;border:1px solid #dde5e9;border-radius:8px} video{max-width:320px;margin:12px 0}
+pre{background:#f3f6f8;padding:12px;overflow-x:auto;font-size:13px} .scroll{overflow-x:auto}
+</style></head><body><main>
+<span class="s">FAILED</span>
+<h1>demo-checkout-steps</h1>
+<p>Expectation failed: The screen shows &quot;$28.95&quot; id=total (expected &#x27;$28.95&#x27;, screen shows &#x27;Back | Your cart | Classic tee · M | Classic tee · M, $24.00 | Shipping | Shipping, $4.95 | Total | Total, $24.00 | Place order | Vertical scroll bar, 1 page | 0% | Vertical scroll bar, 1 page | 0%&#x27;)</p>
+<p class="meta">dev.tapnaut.sampleshop on ios:9EC8EA8F-DDE0-4B8E-B8D5-60C8B5D89448 · started 2026-12-24 14:33:06 · 71.4s · 7 steps ·
+0 model requests, 0 input and 0 output tokens</p>
+<p class="meta">Mode: scripted steps, no AI used</p>
+
+
+<video controls src="run.mp4"></video>
+<h2>Expectations</h2>
+<div class="scroll"><table><tr><th>#</th><th>Expectation</th><th>Result</th><th>Expected</th><th>Screen showed</th></tr><tr><td>0</td><td>The screen shows &quot;$28.95&quot; id=total</td><td class="failed">failed</td><td>$28.95</td><td>Back | Your cart | Classic tee · M | Classic tee · M, $24.00 | Shipping | Shipping, $4.95 | Total | Total, $24.00 | Place order | Vertical scroll bar, 1 page | 0% | Vertical scroll bar, 1 page | 0%</td></tr></table></div>
+<p>Device log: <a href="logcat.txt">logcat.txt</a></p>
+<h2>Steps</h2>
+<ol><li class="ok"><div><b>✓ 1. Step 1: Tap id=product_card</b><p>Found [8] XCUIElementTypeButton &quot;Classic tee, Organic cotton · $24.00&quot; id=product_card clickable.</p><p class="m">[8] XCUIElementTypeButton &quot;Classic tee, Organic cotton · $24.00&quot; id=product_card clickable</p><p class="m">40.57s · tap</p></div><img src="step-01.png" alt="Screen before step 1"></li><li class="ok"><div><b>✓ 2. Step 2: Tap &quot;M&quot;</b><p>Found [7] XCUIElementTypeButton &quot;M&quot; clickable.</p><p class="m">[7] XCUIElementTypeButton &quot;M&quot; clickable</p><p class="m">4.08s · tap</p></div><img src="step-02.png" alt="Screen before step 2"></li><li class="ok"><div><b>✓ 3. Step 3: Tap &quot;Add to cart&quot;</b><p>Found [10] XCUIElementTypeButton &quot;Add to cart&quot; id=add clickable.</p><p class="m">[10] XCUIElementTypeButton &quot;Add to cart&quot; id=add clickable</p><p class="m">2.89s · tap</p></div><img src="step-03.png" alt="Screen before step 3"></li><li class="ok"><div><b>✓ 4. Step 4: Tap id=cart</b><p>Found [3] XCUIElementTypeButton &quot;Cart, 1 items&quot; id=cart clickable.</p><p class="m">[3] XCUIElementTypeButton &quot;Cart, 1 items&quot; id=cart clickable</p><p class="m">2.74s · tap</p></div><img src="step-04.png" alt="Screen before step 4"></li><li class="ok"><div><b>✓ 5. Waiting for &quot;$28.95&quot; id=total (step 5)</b><p>&quot;$28.95&quot; id=total is not on screen yet.</p><p class="m">4.19s · wait</p></div><img src="step-05.png" alt="Screen before step 5"></li><li class="ok"><div><b>✓ 6. Waiting for &quot;$28.95&quot; id=total (step 5)</b><p>&quot;$28.95&quot; id=total is not on screen yet.</p><p class="m">2.06s · wait</p></div><img src="step-06.png" alt="Screen before step 6"></li><li class="failed"><div><b>✗ 7. Step 5: Check the screen shows &quot;$28.95&quot; id=total</b><p>Step 5: Check the screen shows &quot;$28.95&quot; id=total</p><p class="d">expected &#x27;$28.95&#x27;, screen shows &#x27;Back | Your cart | Classic tee · M | Classic tee · M, $24.00 | Shipping | Shipping, $4.95 | Total | Total, $24.00 | Place order | Vertical scroll bar, 1 page | 0% | Vertical scroll bar, 1 page | 0%&#x27;</p><p class="m">2.28s · check</p></div><img src="step-07.png" alt="Screen before step 7"></li></ol>
+</main></body></html>

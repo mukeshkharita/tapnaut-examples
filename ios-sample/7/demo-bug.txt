@@ -1,0 +1,18 @@
+Running the demo on the Sample Shop app on an iPhone simulator, which has a planted cart-total bug.
+Scripted steps, no AI (no ANTHROPIC_API_KEY set; set one, or pass --ai, to watch the AI agent do it from a plain-language goal).
+
+▶ demo-checkout-steps on ios:9EC8EA8F-DDE0-4B8E-B8D5-60C8B5D89448
+  ✓  1. Step 1: Tap id=product_card
+  ✓  2. Step 2: Tap "M"
+  ✓  3. Step 3: Tap "Add to cart"
+  ✓  4. Step 4: Tap id=cart
+  ✓  5. Waiting for "$28.95" id=total (step 5)
+  ✗  7. Step 5: Check the screen shows "$28.95" id=total (expected '$28.95', screen shows 'Back | Your cart | Classic tee · M | Classic tee · M, $24.00 | Shipping | Shipping, $4.95 | Total | Total, $24.00 | Place order | Vertical scroll bar, 1 page | 0% | Vertical scroll bar, 1 page | 0%')
+
+FAILED  demo-checkout-steps: Expectation failed: The screen shows "$28.95" id=total (expected '$28.95', screen shows 'Back | Your cart | Classic tee · M | Classic tee · M, $24.00 | Shipping | Shipping, $4.95 | Total | Total, $24.00 | Place order | Vertical scroll bar, 1 page | 0% | Vertical scroll bar, 1 page | 0%')
+        mode: steps, 0 replayed / 0 AI steps
+        report: runs/demo-bug/20261224-143306-demo-checkout-steps/report.html
+
+0/1 passed
+
+That failure is the planted bug: the cart total leaves out shipping. Tapnaut caught it.
