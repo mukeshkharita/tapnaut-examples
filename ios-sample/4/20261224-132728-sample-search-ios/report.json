@@ -1,0 +1,165 @@
+{
+  "test": "sample-search-ios",
+  "app": "dev.tapnaut.sampleshop",
+  "device": "ios:9EC8EA8F-DDE0-4B8E-B8D5-60C8B5D89448",
+  "status": "passed",
+  "reason": "Goal reached and all expectations passed.",
+  "steps": [
+    {
+      "index": 1,
+      "kind": "type",
+      "summary": "Step 1: Type \"xyz\" into \"Search products\"",
+      "observation": "Found [4] XCUIElementTypeSearchField \"Search products\" editable.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[4] XCUIElementTypeSearchField \"Search products\" editable",
+      "screenshot": "step-01.png",
+      "seconds": 10.74,
+      "observe_seconds": 6.13
+    },
+    {
+      "index": 2,
+      "kind": "check",
+      "summary": "Step 2: Check the screen shows \"No products found\"",
+      "observation": "Found [7] XCUIElementTypeStaticText \"No products found\".",
+      "outcome": "ok",
+      "detail": "expected 'No products found', found 'No products found'",
+      "element": "[7] XCUIElementTypeStaticText \"No products found\"",
+      "screenshot": "step-02.png",
+      "seconds": 2.58,
+      "observe_seconds": 2.58
+    },
+    {
+      "index": 3,
+      "kind": "check",
+      "summary": "Step 3: Check the screen doesn't show \"Classic tee\"",
+      "observation": "Step 3: Check the screen doesn't show \"Classic tee\"",
+      "outcome": "ok",
+      "detail": "expected 'not Classic tee', found '(not on screen)'",
+      "element": "",
+      "screenshot": "step-03.png",
+      "seconds": 1.75,
+      "observe_seconds": 1.75
+    },
+    {
+      "index": 4,
+      "kind": "done",
+      "summary": "Finished the scripted steps",
+      "observation": "All scripted steps ran.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "",
+      "screenshot": "step-04.png",
+      "seconds": 3.47,
+      "observe_seconds": 3.47
+    }
+  ],
+  "expectations": [
+    {
+      "index": 0,
+      "text": "The screen shows \"No products found\"",
+      "status": "passed",
+      "expected": "No products found",
+      "actual": "No products found"
+    },
+    {
+      "index": 1,
+      "text": "The screen doesn't show \"Classic tee\"",
+      "status": "passed",
+      "expected": "not Classic tee",
+      "actual": "(not on screen)"
+    }
+  ],
+  "started_at": "2026-12-24 13:27:28",
+  "seconds": 25.8,
+  "usage": {},
+  "video": "runs/20261224-132728-sample-search-ios/run.mp4",
+  "videos": {},
+  "logs": [],
+  "crash_log": null,
+  "out_dir": "runs/20261224-132728-sample-search-ios",
+  "spec": {
+    "name": "sample-search-ios",
+    "app": "dev.tapnaut.sampleshop",
+    "goal": "Scripted: Type \"xyz\" into \"Search products\"; Check the screen shows \"No products found\"; Check the screen doesn't show \"Classic tee\"",
+    "steps": [
+      {
+        "tap": null,
+        "type": {
+          "text": "xyz",
+          "into": {
+            "text": "Search products",
+            "id": null,
+            "pattern": null
+          }
+        },
+        "check": null,
+        "check_absent": null,
+        "press_enter": null,
+        "back": null,
+        "hide_keyboard": null,
+        "swipe": null,
+        "wait": null,
+        "launch_app": null,
+        "phone": null,
+        "optional": false,
+        "timeout": 30.0
+      },
+      {
+        "tap": null,
+        "type": null,
+        "check": {
+          "text": "No products found",
+          "id": null,
+          "pattern": null
+        },
+        "check_absent": null,
+        "press_enter": null,
+        "back": null,
+        "hide_keyboard": null,
+        "swipe": null,
+        "wait": null,
+        "launch_app": null,
+        "phone": null,
+        "optional": false,
+        "timeout": 10.0
+      },
+      {
+        "tap": null,
+        "type": null,
+        "check": null,
+        "check_absent": {
+          "text": "Classic tee",
+          "id": null,
+          "pattern": null
+        },
+        "press_enter": null,
+        "back": null,
+        "hide_keyboard": null,
+        "swipe": null,
+        "wait": null,
+        "launch_app": null,
+        "phone": null,
+        "optional": false,
+        "timeout": 10.0
+      }
+    ],
+    "dismiss": [],
+    "expect": [
+      "The screen shows \"No products found\"",
+      "The screen doesn't show \"Classic tee\""
+    ],
+    "devices": [],
+    "phones": [],
+    "secrets": [],
+    "max_steps": 30,
+    "reset_app": true,
+    "grant_permissions": false
+  },
+  "mode": "steps",
+  "replayed_steps": 0,
+  "ai_steps": 0,
+  "heal": null,
+  "path_status": "",
+  "system_dialogs": []
+}
