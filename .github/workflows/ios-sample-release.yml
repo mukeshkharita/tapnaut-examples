@@ -1,11 +1,13 @@
 name: iOS · Sample Shop release
 
 # Publishes a simulator build of the Sample Shop app (arm64 and x86_64) as a release asset, for
-# `tapnaut demo --platform ios`. Runs when a tag sample-shop-ios-v* is pushed; Tapnaut pins the
-# asset's SHA-256, which this job prints and writes into the release notes.
+# `tapnaut demo --platform ios`. Runs when a tag sample-shop-ios-vN is pushed, or a branch
+# release/sample-shop-ios-vN (the job then creates the tag); Tapnaut pins the asset's SHA-256,
+# which this job prints and writes into the release notes.
 on:
   push:
     tags: ["sample-shop-ios-v*"]
+    branches: ["release/sample-shop-ios-v*"]
 
 permissions:
   contents: read
@@ -52,6 +54,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           sum=$(cut -d' ' -f1 dist/SHA256SUMS)
-          gh release create "${GITHUB_REF_NAME}" dist/SampleShop-simulator.zip dist/SHA256SUMS \
-            --repo "${GITHUB_REPOSITORY}" --title "Sample Shop for the iOS simulator (${GITHUB_REF_NAME})" \
+          tag="${GITHUB_REF_NAME#release/}"
+          case "$tag" in sample-shop-ios-v[0-9]*) ;; *) echo "unexpected name: $tag"; exit 1;; esac
+          gh release create "$tag" dist/SampleShop-simulator.zip dist/SHA256SUMS --target "${GITHUB_SHA}" \
+            --repo "${GITHUB_REPOSITORY}" --title "Sample Shop for the iOS simulator ($tag)" \
             --notes "Simulator build (arm64 and x86_64) of ios/sample-shop, used by \`tapnaut demo --platform ios\`. SHA-256: \`${sum}\`"
