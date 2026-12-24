@@ -37,6 +37,8 @@ end
 log "Build Wikipedia for the simulator"
 git clone -q --filter=blob:none https://github.com/wikimedia/wikipedia-ios /tmp/wikipedia-ios
 git -C /tmp/wikipedia-ios checkout -q "$WIKIPEDIA_COMMIT"
+# Writes Configurations/OpenSourceDebug.xcconfig (Wikimedia's own non-interactive CI mode).
+(cd /tmp/wikipedia-ios && scripts/setup_bundle_id ci)
 start=$(date +%s)
 xcodebuild build -project /tmp/wikipedia-ios/Wikipedia.xcodeproj -scheme Wikipedia -configuration Debug \
   -sdk iphonesimulator -destination "id=$UDID" -derivedDataPath /tmp/wp-build \
