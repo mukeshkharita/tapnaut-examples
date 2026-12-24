@@ -1,7 +1,8 @@
 # Shared steps for the iOS runs (sourced by run-ios.sh and run-ios-sample.sh).
 
-log() { echo "::group::$1"; }
-end() { echo "::endgroup::"; }
+# Each stage prints how long it took, to see where a run's time goes.
+log() { STAGE="$1"; STAGE_START=$(date +%s); echo "::group::$1"; }
+end() { echo "::endgroup::"; echo "⏱ $STAGE: $(( $(date +%s) - STAGE_START )) s"; }
 
 # The newest Xcode on the runner.
 select_xcode() {
@@ -34,7 +35,7 @@ print(best[1] if best else "")
 
 # Installs Tapnaut from ci/ and builds its simulator helper (skipped when already built).
 install_tapnaut() {
-  python3 -m venv /tmp/tn && /tmp/tn/bin/pip install -q ci/tapnaut-*.tar.gz
+  python3 -m venv /tmp/tn && /tmp/tn/bin/pip install -q --cache-dir "$HOME/.cache/pip-tapnaut" ci/tapnaut-*.tar.gz
   export PATH="/tmp/tn/bin:$PATH"
   tapnaut --version
   xcrun simctl bootstatus "$UDID" -b

@@ -36,6 +36,11 @@ jobs:
         with:
           path: ~/.tapnaut/wda
           key: wda-${{ steps.wda.outputs.version }}-${{ steps.wda.outputs.xcode }}-${{ runner.arch }}
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: ~/.cache/pip-tapnaut
+          key: pip-tapnaut-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('ci/tapnaut-*.tar.gz') }}
+          restore-keys: pip-tapnaut-${{ runner.os }}-${{ runner.arch }}-
       - name: Build Sample Shop and test it with Tapnaut
         run: bash ci/run-ios-sample.sh
       - uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0

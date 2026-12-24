@@ -10,7 +10,9 @@ log "Xcode"; select_xcode; end
 log "Simulator"; boot_simulator; end
 
 log "Build Sample Shop"
-command -v xcodegen >/dev/null || brew install xcodegen
+# Without these, Homebrew first updates itself: 26 minutes on an Intel runner.
+command -v xcodegen >/dev/null || HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_INSTALL_CLEANUP=1 \
+  HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK=1 brew install xcodegen
 (cd ios/sample-shop && xcodegen generate --quiet) || exit 2
 start=$(date +%s)
 xcodebuild build -project ios/sample-shop/SampleShop.xcodeproj -scheme SampleShop -configuration Debug \
