@@ -42,3 +42,20 @@ install_tapnaut() {
   tapnaut ios setup || exit 2
   tapnaut devices
 }
+
+# XcodeGen, from its official release (a universal binary), checked against a pinned SHA-256.
+# Homebrew has no prebuilt XcodeGen for Intel Macs any more and compiled it: 16 minutes.
+XCODEGEN_VERSION=2.49.1
+XCODEGEN_SHA256=85a9fc411a8d0c1679093b9cd56f6cc4d6b360758eb8a0819cc730e10730f63b
+install_xcodegen() {
+  command -v xcodegen >/dev/null && return
+  local dir=/tmp/xcodegen-$XCODEGEN_VERSION
+  if [ ! -x "$dir/xcodegen/bin/xcodegen" ]; then
+    mkdir -p "$dir"
+    curl -fsSL --retry 3 -o "$dir/xcodegen.zip" \
+      "https://github.com/yonaskolb/XcodeGen/releases/download/$XCODEGEN_VERSION/xcodegen.zip"
+    echo "$XCODEGEN_SHA256  $dir/xcodegen.zip" | shasum -a 256 -c -
+    ditto -x -k "$dir/xcodegen.zip" "$dir"
+  fi
+  export PATH="$dir/xcodegen/bin:$PATH"
+}

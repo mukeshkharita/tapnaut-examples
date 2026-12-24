@@ -20,7 +20,14 @@ final class Cart: ObservableObject {
     static let price = 24.00
     static let shipping = 4.95
 
-    var total: Double { items.isEmpty ? 0 : Double(items.count) * Cart.price + Cart.shipping }
+    // `tapnaut demo --platform ios --bug` launches the app with PLANTED_BUG=1: the total then leaves
+    // out shipping, the same planted bug as Tapnaut's built-in Android sample.
+    static let plantedBug = ProcessInfo.processInfo.environment["PLANTED_BUG"] == "1"
+
+    var total: Double {
+        if items.isEmpty { return 0 }
+        return Double(items.count) * Cart.price + (Cart.plantedBug ? 0 : Cart.shipping)
+    }
 }
 
 func money(_ value: Double) -> String { String(format: "$%.2f", value) }

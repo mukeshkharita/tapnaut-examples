@@ -1,0 +1,57 @@
+name: iOS · Sample Shop release
+
+# Publishes a simulator build of the Sample Shop app (arm64 and x86_64) as a release asset, for
+# `tapnaut demo --platform ios`. Runs when a tag sample-shop-ios-v* is pushed; Tapnaut pins the
+# asset's SHA-256, which this job prints and writes into the release notes.
+on:
+  push:
+    tags: ["sample-shop-ios-v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-15-intel
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Build the app for the simulator (arm64 and x86_64)
+        run: |
+          set -euo pipefail
+          source ci/ios-common.sh
+          select_xcode
+          install_xcodegen
+          (cd ios/sample-shop && xcodegen generate --quiet)
+          xcodebuild build -project ios/sample-shop/SampleShop.xcodeproj -scheme SampleShop -configuration Release \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath /tmp/ss \
+            ARCHS="arm64 x86_64" ONLY_ACTIVE_ARCH=NO COMPILER_INDEX_STORE_ENABLE=NO CODE_SIGNING_ALLOWED=NO
+          APP=/tmp/ss/Build/Products/Release-iphonesimulator/SampleShop.app
+          lipo -info "$APP/SampleShop"
+          mkdir -p dist && ditto -c -k --keepParent "$APP" dist/SampleShop-simulator.zip
+          (cd dist && shasum -a 256 SampleShop-simulator.zip | tee SHA256SUMS)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: sample-shop-ios
+          path: dist/
+
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write   # create the release
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: sample-shop-ios
+          path: dist
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sum=$(cut -d' ' -f1 dist/SHA256SUMS)
+          gh release create "${GITHUB_REF_NAME}" dist/SampleShop-simulator.zip dist/SHA256SUMS \
+            --repo "${GITHUB_REPOSITORY}" --title "Sample Shop for the iOS simulator (${GITHUB_REF_NAME})" \
+            --notes "Simulator build (arm64 and x86_64) of ios/sample-shop, used by \`tapnaut demo --platform ios\`. SHA-256: \`${sum}\`"
