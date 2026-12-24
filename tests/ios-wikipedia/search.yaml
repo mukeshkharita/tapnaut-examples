@@ -1,0 +1,20 @@
+# The same journey as Tapnaut's Android Wikipedia test, on iPhone: skip the welcome screens,
+# search for an article, open it, check its text. Scripted steps: no AI, no API key.
+name: wikipedia-search-ios
+app: org.wikimedia.wikipedia
+grant_permissions: true
+dismiss: [Not now, "Don’t Allow", "Don't Allow", Close, Got it, Done]
+steps:
+  - tap: Skip                          # the welcome screens on first launch
+    optional: true
+    timeout: 30
+  - tap: Get started
+    optional: true
+    timeout: 10
+  - tap: Search Wikipedia
+    timeout: 40
+  - type: {text: Taj Mahal, into: Search Wikipedia}
+  - tap: {pattern: '^Taj Mahal$'}
+    timeout: 30
+  - check: Yamuna                      # the article's first paragraph mentions the river
+    timeout: 40

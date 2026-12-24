@@ -1,0 +1,70 @@
+name: iOS · Wikipedia
+
+# Builds the open-source Wikipedia iOS app for the simulator and tests it with Tapnaut on a
+# GitHub macOS runner (free for public repositories): a scripted search test and an
+# exploration with the crawler. No AI, no secrets. Reports go to the reports branch, folder
+# ios/<run number>/, and are kept as an artifact.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tests/ios-wikipedia/**", "ci/**", ".github/workflows/ios-wikipedia.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-wikipedia
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: macos-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Build Wikipedia and test it with Tapnaut
+        run: bash ci/run-ios.sh
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: ios-wikipedia-reports
+          path: runs/
+          if-no-files-found: warn
+
+  publish:
+    needs: test
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write   # push the reports branch
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: ios-wikipedia-reports
+          path: /tmp/runs
+        continue-on-error: true
+      - name: Publish to the reports branch
+        run: |
+          set -euo pipefail
+          [ -d /tmp/runs ] || { echo "no reports"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            rm -rf /tmp/pub; git worktree prune
+            if git ls-remote --exit-code --heads origin reports >/dev/null; then
+              git fetch --depth=1 origin reports
+              git worktree add -B reports /tmp/pub FETCH_HEAD
+            else
+              git worktree add --orphan -b reports /tmp/pub
+            fi
+            mkdir -p "/tmp/pub/ios/${{ github.run_number }}"
+            cp -r /tmp/runs/. "/tmp/pub/ios/${{ github.run_number }}/"
+            (cd /tmp/pub && git add -A && git commit -qm "iOS Wikipedia reports, run ${{ github.run_number }}" \
+              && git push origin reports) && exit 0
+            sleep $((attempt * 5))
+          done
+          exit 1
