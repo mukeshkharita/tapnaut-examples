@@ -37,5 +37,19 @@ tapnaut explore dev.tapnaut.sampleshop --platform ios --device "$UDID" --explore
   --minutes 10 --save-tests runs/found-tests --fail-on none --out runs || code=1
 end
 
+log "tapnaut demo --platform ios (downloads the released app, no API key)"
+# Without a bug the checkout passes; with --bug it must fail on the cart total and say why.
+env -u ANTHROPIC_API_KEY tapnaut demo --platform ios --device "$UDID" --out runs/demo || code=1
+set +e
+env -u ANTHROPIC_API_KEY tapnaut demo --platform ios --bug --device "$UDID" --out runs/demo-bug | tee runs/demo-bug.txt
+bug_exit=${PIPESTATUS[0]}
+set -e
+if [ "$bug_exit" -eq 1 ] && grep -q "That failure is the planted bug" runs/demo-bug.txt; then
+  echo "The demo caught the planted bug, as it should."
+else
+  echo "::error::tapnaut demo --bug didn't catch the planted bug (exit $bug_exit)"; code=1
+fi
+end
+
 cp ~/.tapnaut/wda/*.log runs/ 2>/dev/null || true
 exit $code
