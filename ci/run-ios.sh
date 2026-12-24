@@ -41,8 +41,12 @@ if [ -d /tmp/wp-app/Wikipedia.app ]; then
   echo "using the cached build of $WIKIPEDIA_COMMIT"
   APP=/tmp/wp-app/Wikipedia.app
 else
-git clone -q --filter=blob:none https://github.com/wikimedia/wikipedia-ios /tmp/wikipedia-ios
-git -C /tmp/wikipedia-ios checkout -q "$WIKIPEDIA_COMMIT"
+for attempt in 1 2 3; do   # network hiccups happen on hosted runners
+  rm -rf /tmp/wikipedia-ios
+  git clone -q --filter=blob:none https://github.com/wikimedia/wikipedia-ios /tmp/wikipedia-ios && break
+  echo "clone failed (attempt $attempt)"; sleep $((attempt * 20))
+done
+git -C /tmp/wikipedia-ios checkout -q "$WIKIPEDIA_COMMIT" || { echo "couldn't download Wikipedia"; exit 2; }
 # Writes Configurations/OpenSourceDebug.xcconfig (Wikimedia's own non-interactive CI mode).
 (cd /tmp/wikipedia-ios && scripts/setup_bundle_id ci)
 start=$(date +%s)
