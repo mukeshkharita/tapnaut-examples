@@ -1,0 +1,8 @@
+# Search: a matching term shows the tee, another shows nothing.
+name: sample-search-ios
+app: dev.tapnaut.sampleshop
+steps:
+  - type: {text: xyz, into: Search products}
+    timeout: 30
+  - check: No products found
+  - check_absent: Classic tee

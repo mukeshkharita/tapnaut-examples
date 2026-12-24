@@ -1,0 +1,12 @@
+# Buy a classic tee in size M and check the cart total includes shipping.
+name: sample-checkout-ios
+app: dev.tapnaut.sampleshop
+steps:
+  - tap: Classic tee
+    timeout: 30
+  - tap: M
+  - tap: Add to cart
+  - tap: {id: cart}
+  - check: "$28.95"                       # $24.00 + $4.95 shipping
+  - tap: Place order
+  - check: {pattern: 'Order #A1042'}

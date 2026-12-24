@@ -5,11 +5,10 @@ name: iOS · Wikipedia
 # exploration with the crawler. No AI, no secrets. Reports go to the reports branch, folder
 # ios/<run number>/, and are kept as an artifact. macOS runners are sometimes short of capacity:
 # if a run is cancelled for want of a runner, start it again (Actions → Run workflow).
+# Started by hand (Actions → Run workflow) while the iOS support is being proven on the faster
+# Sample Shop workflow.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ["tests/ios-wikipedia/**", "ci/**", ".github/workflows/ios-wikipedia.yml"]
 
 permissions:
   contents: read

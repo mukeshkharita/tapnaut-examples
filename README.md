@@ -4,6 +4,13 @@ Real apps tested with [Tapnaut](https://mukeshkharita.github.io/tapnaut/), the a
 tool for mobile apps, on GitHub's own machines. Everything here is public: the workflows, the
 tests, and the reports of every run.
 
+## iOS: Sample Shop on an iPhone simulator
+
+[`ios/sample-shop`](ios/sample-shop) is a small SwiftUI app (search, a product page with sizes, a
+cart with a total, an order). [`.github/workflows/ios-sample.yml`](.github/workflows/ios-sample.yml)
+builds it in a minute or two and runs [`tests/ios-sample`](tests/ios-sample) plus a crawler
+exploration on every change. Reports: `reports` branch, `ios-sample/<run number>/`.
+
 ## iOS: Wikipedia on an iPhone simulator
 
 [`.github/workflows/ios-wikipedia.yml`](.github/workflows/ios-wikipedia.yml) runs on a free GitHub
@@ -20,7 +27,7 @@ No AI, no API keys, no secrets. Reports (screenshots of every step, the element 
 screen, videos, the exploration report) are published to the
 [`reports`](../../tree/reports) branch under `ios/<run number>/`.
 
-Run it yourself: **Actions → iOS · Wikipedia → Run workflow**, or locally on a Mac with Xcode:
+Started by hand for now: **Actions → iOS · Wikipedia → Run workflow**, or locally on a Mac with Xcode:
 `bash ci/run-ios.sh`.
 
 `ci/tapnaut-*.tar.gz` is the Tapnaut package being tested (the same code as on

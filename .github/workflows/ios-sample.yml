@@ -1,0 +1,87 @@
+name: iOS · Sample Shop
+
+# Builds the small Sample Shop iOS app (ios/sample-shop) and tests it with Tapnaut on a GitHub
+# macOS runner (free for public repositories): scripted tests and a crawler exploration. A few
+# minutes per run, so it runs on every change. Reports: reports branch, ios-sample/<run number>/.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["ios/sample-shop/**", "tests/ios-sample/**", "ci/**", ".github/workflows/ios-sample.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-sample
+  cancel-in-progress: true
+
+jobs:
+  test:
+    # Intel macOS: the Apple Silicon (arm64) pool was out of capacity in December 2026.
+    runs-on: macos-15-intel
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Key for the WebDriverAgent cache
+        id: wda
+        run: |
+          v=$(python3 -c 'import glob,re,tarfile; t=tarfile.open(glob.glob("ci/tapnaut-*.tar.gz")[0]); m=[n for n in t.getnames() if n.endswith("tapnaut/drivers/ios.py")][0]; print(re.search(r"^WDA_VERSION = \"([^\"]+)\"", t.extractfile(m).read().decode(), re.M).group(1))')
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+          echo "xcode=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1 | xargs basename)" >> "$GITHUB_OUTPUT"
+      - id: cache
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: ~/.tapnaut/wda
+          key: wda-${{ steps.wda.outputs.version }}-${{ steps.wda.outputs.xcode }}-${{ runner.arch }}
+      - name: Build Sample Shop and test it with Tapnaut
+        run: bash ci/run-ios-sample.sh
+      - uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        if: always() && steps.cache.outputs.cache-hit != 'true'
+        continue-on-error: true
+        with:
+          path: ~/.tapnaut/wda
+          key: wda-${{ steps.wda.outputs.version }}-${{ steps.wda.outputs.xcode }}-${{ runner.arch }}
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: ios-sample-reports
+          path: runs/
+          if-no-files-found: warn
+
+  publish:
+    needs: test
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write   # push the reports branch
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: ios-sample-reports
+          path: /tmp/runs
+        continue-on-error: true
+      - name: Publish to the reports branch
+        run: |
+          set -euo pipefail
+          [ -d /tmp/runs ] || { echo "no reports"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            rm -rf /tmp/pub; git worktree prune
+            if git ls-remote --exit-code --heads origin reports >/dev/null; then
+              git fetch --depth=1 origin reports
+              git worktree add -B reports /tmp/pub FETCH_HEAD
+            else
+              git worktree add --orphan -b reports /tmp/pub
+            fi
+            mkdir -p "/tmp/pub/ios-sample/${{ github.run_number }}"
+            cp -r /tmp/runs/. "/tmp/pub/ios-sample/${{ github.run_number }}/"
+            (cd /tmp/pub && git add -A && git commit -qm "iOS Sample Shop reports, run ${{ github.run_number }}" \
+              && git push origin reports) && exit 0
+            sleep $((attempt * 5))
+          done
+          exit 1
