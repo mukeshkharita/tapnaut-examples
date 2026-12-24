@@ -1,0 +1,9 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild build -project /tmp/wikipedia-ios/Wikipedia.xcodeproj -scheme Wikipedia -configuration Debug -sdk iphonesimulator -destination id=9EC8EA8F-DDE0-4B8E-B8D5-60C8B5D89448 -derivedDataPath /tmp/wp-build -onlyUsePackageVersionsFromResolvedFile CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    SDKROOT = iphonesimulator26.2
+
+2026-12-24 10:21:47.321 xcodebuild[1884:9667] Writing error result bundle to /var/folders/kl/lhh6k5f533nfshpqxfwsbm7r0000gn/T/ResultBundle_2026-24-12_10-21-0047.xcresult
+xcodebuild: error: '/tmp/wikipedia-ios/Wikipedia.xcodeproj' does not exist.
