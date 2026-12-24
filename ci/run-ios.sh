@@ -3,7 +3,8 @@
 # search test, and an exploration with the crawler (no AI). Runs on a GitHub macOS runner.
 # Usage: ci/run-ios.sh   (results in runs/)
 set -uo pipefail
-WIKIPEDIA_COMMIT=2406f6174cf0e6cfd81df40508f4c855e95a4f42   # wikimedia/wikipedia-ios, 23 Dec 2026
+WIKIPEDIA_COMMIT=1da893434059b61082398400b060b50c16d2f1c9   # wikimedia/wikipedia-ios releases/2026.10.13
+# (newer releases use iOS 27 APIs that need Xcode 27; GitHub runners have Xcode 26 in Dec 2026)
 mkdir -p runs
 log() { echo "::group::$1"; }
 end() { echo "::endgroup::"; }

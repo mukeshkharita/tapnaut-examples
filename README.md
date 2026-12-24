@@ -10,7 +10,7 @@ tests, and the reports of every run.
 macOS runner:
 
 1. builds the open-source [Wikipedia iOS app](https://github.com/wikimedia/wikipedia-ios) for the
-   simulator (a pinned commit),
+   simulator (the 2026.10.13 release: later ones need Xcode 27, which GitHub runners don't have yet),
 2. installs Tapnaut and sets up its simulator helper (`tapnaut ios setup`),
 3. runs [`tests/ios-wikipedia/search.yaml`](tests/ios-wikipedia/search.yaml): skip the welcome
    screens, search for "Taj Mahal", open the article, check its text,
