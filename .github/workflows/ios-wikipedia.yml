@@ -3,7 +3,8 @@ name: iOS · Wikipedia
 # Builds the open-source Wikipedia iOS app for the simulator and tests it with Tapnaut on a
 # GitHub macOS runner (free for public repositories): a scripted search test and an
 # exploration with the crawler. No AI, no secrets. Reports go to the reports branch, folder
-# ios/<run number>/, and are kept as an artifact.
+# ios/<run number>/, and are kept as an artifact. macOS runners are sometimes short of capacity:
+# if a run is cancelled for want of a runner, start it again (Actions → Run workflow).
 on:
   workflow_dispatch:
   push:
