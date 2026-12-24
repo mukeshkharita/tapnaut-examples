@@ -28,8 +28,25 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           persist-credentials: false
-      - name: Build Wikipedia and test it with Tapnaut
+      - name: Wikipedia key for the build cache
+        id: wp
+        run: |
+          echo "commit=$(grep -m1 '^WIKIPEDIA_COMMIT=' ci/run-ios.sh | cut -d= -f2 | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          echo "xcode=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1 | xargs basename)" >> "$GITHUB_OUTPUT"
+      - id: cache
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: /tmp/wp-app
+          key: wikipedia-app-${{ steps.wp.outputs.commit }}-${{ steps.wp.outputs.xcode }}-${{ runner.arch }}
+      - name: Build Wikipedia (unless cached) and test it with Tapnaut
         run: bash ci/run-ios.sh
+      # Saved even when the tests fail, so the next run skips the ~30 minute build.
+      - uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        if: always() && steps.cache.outputs.cache-hit != 'true'
+        continue-on-error: true
+        with:
+          path: /tmp/wp-app
+          key: wikipedia-app-${{ steps.wp.outputs.commit }}-${{ steps.wp.outputs.xcode }}-${{ runner.arch }}
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: always()
         with:

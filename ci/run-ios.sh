@@ -36,6 +36,11 @@ xcrun simctl boot "$UDID" || true
 end
 
 log "Build Wikipedia for the simulator"
+# A build from an earlier run (cached by the workflow) is used as is: building takes ~30 minutes.
+if [ -d /tmp/wp-app/Wikipedia.app ]; then
+  echo "using the cached build of $WIKIPEDIA_COMMIT"
+  APP=/tmp/wp-app/Wikipedia.app
+else
 git clone -q --filter=blob:none https://github.com/wikimedia/wikipedia-ios /tmp/wikipedia-ios
 git -C /tmp/wikipedia-ios checkout -q "$WIKIPEDIA_COMMIT"
 # Writes Configurations/OpenSourceDebug.xcconfig (Wikimedia's own non-interactive CI mode).
@@ -49,6 +54,8 @@ echo "build exit $build after $(( $(date +%s) - start )) s"
 tail -30 runs/wikipedia-build.log
 APP=$(find /tmp/wp-build/Build/Products -maxdepth 2 -name "Wikipedia.app" -type d | head -1)
 [ $build -eq 0 ] && [ -n "$APP" ] || { echo "Wikipedia didn't build"; exit 2; }
+mkdir -p /tmp/wp-app && cp -R "$APP" /tmp/wp-app/ && APP=/tmp/wp-app/Wikipedia.app
+fi
 echo "app: $APP"
 end
 
