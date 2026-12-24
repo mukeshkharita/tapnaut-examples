@@ -1,0 +1,766 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -xctestrun /Users/runner/.tapnaut/wda/DerivedData/Build/Products/WebDriverAgentRunner_iphonesimulator26.2-arm64-x86_64.xctestrun -destination "platform=iOS Simulator,id=9EC8EA8F-DDE0-4B8E-B8D5-60C8B5D89448"
+
+2026-12-24 14:00:54.265 xcodebuild[28521:80697] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-24 14:00:54.323 xcodebuild[28521:80697] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-24 14:01:00.660 xcodebuild[28521:80697] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-24 14:01:10.191825+0000 WebDriverAgentRunner-Runner[29353:83024] [Default] Running tests...
+2026-12-24 14:01:10.567736+0000 WebDriverAgentRunner-Runner[29353:83285] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-12-24 14:01:17.592.
+Test Suite 'WebDriverAgentRunner.xctest' started at 2026-12-24 14:01:17.598.
+Test Suite 'UITestingUITests' started at 2026-12-24 14:01:17.604.
+    t =      nans Suite Set Up
+Test Case '-[UITestingUITests testRunner]' started.
+    t =     0.01s Start Test at 2026-12-24 14:01:17.996
+    t =     0.02s Set Up
+2026-12-24 14:01:18.011962+0000 WebDriverAgentRunner-Runner[29353:83024] Built at Dec 24 2026 12:11:02
+2026-12-24 14:01:18.111079+0000 WebDriverAgentRunner-Runner[29353:83278] [] nw_listener_socket_inbox_create_socket setsockopt SO_NECP_LISTENUUID failed [2: No such file or directory]
+2026-12-24 14:01:18.112377+0000 WebDriverAgentRunner-Runner[29353:83024] ServerURLHere->http://192.168.64.9:8100<-ServerURLHere
+2026-12-24 14:01:18.124731+0000 WebDriverAgentRunner-Runner[29353:83284] [] nw_listener_socket_inbox_create_socket setsockopt SO_NECP_LISTENUUID failed [2: No such file or directory]
+2026-12-24 14:01:18.310494+0000 WebDriverAgentRunner-Runner[29353:83278] Using singleton test manager
+2026-12-24 14:01:18.365832+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =     0.51s Find the Application 'dev.tapnaut.sampleshop'
+    t =     0.62s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:19.106725+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.110583+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.114764+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.117391+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.120378+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.123491+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.126236+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.130427+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.134088+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.137772+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.141359+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.144853+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.148543+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.151588+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.156322+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.158917+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.161669+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.166472+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.172134+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.175739+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.179644+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.184960+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.190136+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.195197+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.200708+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.205470+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.210423+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.213796+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.218133+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.224014+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.229246+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.235056+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.240696+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.244723+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.249150+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.254022+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.260027+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.263600+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:19.493723+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =     1.50s Find the Application 'dev.tapnaut.sampleshop'
+    t =     1.51s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:19.685337+0000 WebDriverAgentRunner-Runner[29353:84215] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+2026-12-24 14:01:20.179156+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =     2.19s Find the Application 'dev.tapnaut.sampleshop'
+    t =     2.19s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:20.384018+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.388636+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.393015+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.396025+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.399967+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.403345+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.406221+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.410930+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.413845+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.417720+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.422560+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.438771+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.442288+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.447042+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.451388+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.455418+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.459825+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.465384+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.470033+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.473674+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.478619+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.483248+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.486550+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.490797+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.497245+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.502151+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.505909+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.510101+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.516482+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.520663+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.526500+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.536122+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.546278+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.553518+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.561596+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.577134+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.582921+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.589033+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:20.710797+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =     2.72s Find the Application 'dev.tapnaut.sampleshop'
+    t =     2.73s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:20.871898+0000 WebDriverAgentRunner-Runner[29353:84215] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-24 14:01:21.483509+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =     3.49s Find the Application 'dev.tapnaut.sampleshop'
+    t =     3.50s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+    t =     3.72s Tap Application 'dev.tapnaut.sampleshop'[0.50, 0.30]
+2026-12-24 14:01:21.706505+0000 WebDriverAgentRunner-Runner[29353:83024] Waiting up to 10s until dev.tapnaut.sampleshop is in idle state (including animations)
+    t =     3.72s     Wait for dev.tapnaut.sampleshop to idle
+    t =     3.73s     Find the Application 'dev.tapnaut.sampleshop'
+    t =     3.73s         Requesting snapshot of accessibility hierarchy for app with pid 27873
+    t =     3.84s Application is configured to skip UI interruption handling
+    t =     3.85s     Synthesize event
+    t =     3.86s         Find the Application 'dev.tapnaut.sampleshop'
+    t =     3.86s             Requesting snapshot of accessibility hierarchy for app with pid 27873
+    t =     3.96s         Find the Application 'dev.tapnaut.sampleshop'
+    t =     3.97s             Requesting snapshot of accessibility hierarchy for app with pid 27873
+    t =     4.11s         Find the Application 'dev.tapnaut.sampleshop'
+    t =     4.11s             Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:22.532246+0000 WebDriverAgentRunner-Runner[29353:83024] Waiting up to 10s until dev.tapnaut.sampleshop is in idle state (including animations)
+    t =     4.54s     Wait for dev.tapnaut.sampleshop to idle
+2026-12-24 14:01:23.339809+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =     5.35s Find the Application 'dev.tapnaut.sampleshop'
+    t =     5.35s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:24.176663+0000 WebDriverAgentRunner-Runner[29353:83024] ! Fetching of XC_kAXXCAttributeCustomActions value for XCUIElementTypeApplication (Sample Shop) took 0.1237320899963379s
+2026-12-24 14:01:24.177485+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.196676+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.207733+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.211545+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.230519+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.247810+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.485028+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.487849+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.492108+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.495243+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.498948+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.503768+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.545825+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.551484+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.554916+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.563747+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.572175+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.576069+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.605409+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.608746+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.617803+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.621989+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.630932+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.634181+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.732415+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:24.829693+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =     6.84s Find the Application 'dev.tapnaut.sampleshop'
+    t =     6.84s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:26.185435+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =     8.20s Find the Application 'dev.tapnaut.sampleshop'
+    t =     8.20s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:26.411266+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.415298+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.420271+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.423618+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.426842+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.430479+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.433934+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.436728+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.441384+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.444520+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.489886+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.497384+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.500982+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.503785+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.512318+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.516322+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.520417+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.525315+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.535723+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.539283+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.546245+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.564598+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.608432+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.612379+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.620313+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:26.671373+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =     8.68s Find the Application 'dev.tapnaut.sampleshop'
+    t =     8.69s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:27.036543+0000 WebDriverAgentRunner-Runner[29353:84215] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-24 14:01:28.733389+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    10.74s Find the Application 'dev.tapnaut.sampleshop'
+    t =    10.75s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+    t =    10.91s Tap Application 'dev.tapnaut.sampleshop'[0.43, 0.28]
+2026-12-24 14:01:28.902807+0000 WebDriverAgentRunner-Runner[29353:83024] Waiting up to 10s until dev.tapnaut.sampleshop is in idle state (including animations)
+    t =    10.91s     Wait for dev.tapnaut.sampleshop to idle
+    t =    10.93s     Find the Application 'dev.tapnaut.sampleshop'
+    t =    10.93s         Requesting snapshot of accessibility hierarchy for app with pid 27873
+    t =    11.00s Application is configured to skip UI interruption handling
+    t =    11.01s     Synthesize event
+    t =    11.02s         Find the Application 'dev.tapnaut.sampleshop'
+    t =    11.02s             Requesting snapshot of accessibility hierarchy for app with pid 27873
+    t =    11.11s         Find the Application 'dev.tapnaut.sampleshop'
+    t =    11.11s             Requesting snapshot of accessibility hierarchy for app with pid 27873
+    t =    11.21s         Find the Application 'dev.tapnaut.sampleshop'
+    t =    11.21s             Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:29.610448+0000 WebDriverAgentRunner-Runner[29353:83024] Waiting up to 10s until dev.tapnaut.sampleshop is in idle state (including animations)
+    t =    11.62s     Wait for dev.tapnaut.sampleshop to idle
+2026-12-24 14:01:30.945507+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    12.96s Find the Application 'dev.tapnaut.sampleshop'
+    t =    12.96s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:31.125495+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:31.129176+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:31.132155+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:31.139989+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:31.143817+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.018861+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.023892+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.028214+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.031457+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.035116+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.038216+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.042945+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.047071+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.051477+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.055387+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.060033+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.063975+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.120680+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.124034+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.128613+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.143887+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.153072+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.159300+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.167302+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.635843+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:32.825315+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    14.84s Find the Application 'dev.tapnaut.sampleshop'
+    t =    14.84s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:33.192499+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    15.20s Find the Application 'dev.tapnaut.sampleshop'
+    t =    15.20s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:33.352062+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.354952+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.357929+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.360194+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.364348+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.367385+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.371246+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.377286+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.380660+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.383560+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.386034+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.389177+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.392909+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.403901+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.406608+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.409512+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.412145+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.416318+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.419898+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.425598+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.428593+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.431184+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.435412+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.438739+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.442286+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:33.490799+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    15.50s Find the Application 'dev.tapnaut.sampleshop'
+    t =    15.51s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:33.738730+0000 WebDriverAgentRunner-Runner[29353:83280] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-24 14:01:34.466313+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    16.48s Find the Application 'dev.tapnaut.sampleshop'
+    t =    16.48s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+    t =    16.64s Tap Application 'dev.tapnaut.sampleshop'[0.41, 0.33]
+2026-12-24 14:01:34.627505+0000 WebDriverAgentRunner-Runner[29353:83024] Waiting up to 10s until dev.tapnaut.sampleshop is in idle state (including animations)
+    t =    16.64s     Wait for dev.tapnaut.sampleshop to idle
+    t =    16.65s     Find the Application 'dev.tapnaut.sampleshop'
+    t =    16.65s         Requesting snapshot of accessibility hierarchy for app with pid 27873
+    t =    16.75s Application is configured to skip UI interruption handling
+    t =    16.75s     Synthesize event
+    t =    16.76s         Find the Application 'dev.tapnaut.sampleshop'
+    t =    16.76s             Requesting snapshot of accessibility hierarchy for app with pid 27873
+    t =    16.84s         Find the Application 'dev.tapnaut.sampleshop'
+    t =    16.84s             Requesting snapshot of accessibility hierarchy for app with pid 27873
+    t =    16.97s         Find the Application 'dev.tapnaut.sampleshop'
+    t =    16.97s             Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:35.376115+0000 WebDriverAgentRunner-Runner[29353:83024] Waiting up to 10s until dev.tapnaut.sampleshop is in idle state (including animations)
+    t =    17.39s     Wait for dev.tapnaut.sampleshop to idle
+2026-12-24 14:01:35.933571+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    17.94s Find the Application 'dev.tapnaut.sampleshop'
+    t =    17.95s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:36.111970+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.114451+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.118019+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.121043+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.123492+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.126161+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.130584+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.257125+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.262771+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.266845+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.272605+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.278950+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.286541+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.292826+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.296497+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.300739+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.304980+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.308496+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.311061+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.349045+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.357560+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.362515+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.365282+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.369128+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.371894+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:36.712953+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    18.72s Find the Application 'dev.tapnaut.sampleshop'
+    t =    18.73s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:37.262349+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    19.27s Find the Application 'dev.tapnaut.sampleshop'
+    t =    19.28s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:37.433284+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.437320+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.439937+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.442884+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.445587+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.450515+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.453592+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.459393+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.462531+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.465179+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.468761+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.472619+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.475819+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.480602+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.484845+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.500330+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.512288+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.516019+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.545576+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.557451+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.560063+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.630178+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.635823+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.639315+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.642363+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:37.670365+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    19.68s Find the Application 'dev.tapnaut.sampleshop'
+    t =    19.68s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:37.920999+0000 WebDriverAgentRunner-Runner[29353:83280] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-24 14:01:38.964657+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    20.98s Find the Application 'dev.tapnaut.sampleshop'
+    t =    20.98s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+    t =    21.14s Tap Application 'dev.tapnaut.sampleshop'[0.89, 0.10]
+2026-12-24 14:01:39.128294+0000 WebDriverAgentRunner-Runner[29353:83024] Waiting up to 10s until dev.tapnaut.sampleshop is in idle state (including animations)
+    t =    21.14s     Wait for dev.tapnaut.sampleshop to idle
+    t =    21.15s     Find the Application 'dev.tapnaut.sampleshop'
+    t =    21.15s         Requesting snapshot of accessibility hierarchy for app with pid 27873
+    t =    21.24s Application is configured to skip UI interruption handling
+    t =    21.25s     Synthesize event
+    t =    21.25s         Find the Application 'dev.tapnaut.sampleshop'
+    t =    21.26s             Requesting snapshot of accessibility hierarchy for app with pid 27873
+    t =    21.33s         Find the Application 'dev.tapnaut.sampleshop'
+    t =    21.33s             Requesting snapshot of accessibility hierarchy for app with pid 27873
+    t =    21.46s         Find the Application 'dev.tapnaut.sampleshop'
+    t =    21.46s             Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:39.873747+0000 WebDriverAgentRunner-Runner[29353:83024] Waiting up to 10s until dev.tapnaut.sampleshop is in idle state (including animations)
+    t =    21.89s     Wait for dev.tapnaut.sampleshop to idle
+2026-12-24 14:01:41.924670+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    23.94s Find the Application 'dev.tapnaut.sampleshop'
+    t =    23.94s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:42.160667+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.164093+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.168204+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.172430+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.174954+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.179523+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.182893+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.186029+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.189953+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.192897+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.196158+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.200883+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.203867+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.206826+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.210174+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.212679+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.216549+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.220661+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.227344+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.231062+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.237439+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.258063+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.278379+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.296951+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.304350+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.316516+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.358728+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.361473+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.370991+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.374727+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.389615+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.393662+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.405536+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.408770+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.426528+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.430171+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.443507+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.447174+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.488858+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.493049+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.499753+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.503440+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.513202+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.517982+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.536136+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.575585+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.579249+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.588731+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.591995+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.632640+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.640325+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.647100+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.653677+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.659350+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.669876+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.675491+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.678915+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.681561+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:42.922366+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    24.94s Find the Application 'dev.tapnaut.sampleshop'
+    t =    24.96s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:44.282121+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    26.29s Find the Application 'dev.tapnaut.sampleshop'
+    t =    26.29s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:44.619939+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.623149+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.625407+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.628540+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.631307+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.634265+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.637954+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.658172+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.661245+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.664854+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.669105+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.674123+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.678630+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.683421+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.688323+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.693385+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.697236+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.701596+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.722763+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.727744+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.731273+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.739317+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.744557+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.751479+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.809770+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.871057+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.888266+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.906970+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.913431+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.916974+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.925812+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.929466+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.935050+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.939867+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.945697+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.949136+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.954448+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.967167+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.976056+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:44.990219+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.018624+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.026793+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.032637+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.042342+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.048263+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.054288+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.059784+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.068108+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.073210+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.078937+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.086086+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.092786+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.098641+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.103529+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.109486+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.117547+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.122158+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.127547+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:45.193532+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    27.21s Find the Application 'dev.tapnaut.sampleshop'
+    t =    27.24s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:45.364114+0000 WebDriverAgentRunner-Runner[29353:83280] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-24 14:01:46.452655+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    28.46s Find the Application 'dev.tapnaut.sampleshop'
+    t =    28.47s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:46.716314+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.719584+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.724668+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.728171+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.732617+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.736350+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.739634+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.743838+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.748525+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.753934+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.758566+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.761805+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.764842+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.767328+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.771046+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.773810+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.776842+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.783782+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.789585+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.792543+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.796715+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.800609+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.804780+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.808759+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.812578+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.815846+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.819765+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.823144+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.826016+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.830423+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.833218+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.837809+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.841106+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.843917+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.848688+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.852100+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.854933+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.859275+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.862556+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.866194+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.869502+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.873283+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.877290+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.879888+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.883708+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:46.951841+0000 WebDriverAgentRunner-Runner[29353:83024] ! Fetching of XC_kAXXCAttributeCustomActions value for XCUIElementTypeOther took 0.06777703762054443s
+2026-12-24 14:01:46.955970+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.012337+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.015671+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.018460+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.021759+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.027377+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.031104+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.034558+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.037165+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.041408+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.044577+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.047214+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.050353+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.073706+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    29.09s Find the Application 'dev.tapnaut.sampleshop'
+    t =    29.09s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:47.417134+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    29.43s Find the Application 'dev.tapnaut.sampleshop'
+    t =    29.43s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:47.655403+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.658639+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.662182+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.667344+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.671595+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.676274+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.680035+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.683390+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.687155+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.693288+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.696339+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.699187+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.703079+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.706143+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.708682+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.711867+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.716354+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.719564+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.722503+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.725314+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.730051+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.733558+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.738799+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.742680+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.746947+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.750339+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.754681+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.758986+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.762203+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.794028+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.808798+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.816741+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.853781+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.881813+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.898104+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.907108+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.917746+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.921537+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.925863+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.932332+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.936924+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.944632+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.952470+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.957050+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.962309+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.966043+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.971702+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.977554+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.981462+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.984358+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.992006+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:47.997517+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:48.004635+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:48.009366+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:48.069833+0000 WebDriverAgentRunner-Runner[29353:83024] ! Fetching of XC_kAXXCAttributeCustomActions value for XCUIElementTypeOther (Vertical scroll bar, 1 page) took 0.05997800827026367s
+2026-12-24 14:01:48.071460+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:48.140958+0000 WebDriverAgentRunner-Runner[29353:83024] ! Fetching of XC_kAXXCAttributeCustomActions value for XCUIElementTypeOther took 0.05562508106231689s
+2026-12-24 14:01:48.141202+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:48.145172+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:48.152174+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:48.181742+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    30.19s Find the Application 'dev.tapnaut.sampleshop'
+    t =    30.20s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:48.788581+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    30.80s Find the Application 'dev.tapnaut.sampleshop'
+    t =    30.80s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:48.966400+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:48.969459+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:48.972828+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:48.975954+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:48.978378+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:48.982396+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:48.987143+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.015799+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.020051+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.023477+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.026687+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.029593+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.033073+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.037625+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.043652+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.046929+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.051346+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.054134+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.058207+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.061570+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.064993+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.069982+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.072975+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.076346+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.079580+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.083804+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.086760+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.089730+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.094157+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.098488+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.103476+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.109540+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.113325+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.116867+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.131609+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.135236+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.146365+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.200926+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.208865+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.265728+0000 WebDriverAgentRunner-Runner[29353:83024] ! Fetching of XC_kAXXCAttributeCustomActions value for XCUIElementTypeOther took 0.0561140775680542s
+2026-12-24 14:01:49.266903+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.271565+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.281734+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.289022+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.299692+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.305158+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.321343+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.326254+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.330330+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.334249+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.338919+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.342070+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.374897+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.378779+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.383874+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.387543+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.394826+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.399897+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.408612+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:49.505896+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    31.52s Find the Application 'dev.tapnaut.sampleshop'
+    t =    31.52s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:49.941997+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    31.95s Find the Application 'dev.tapnaut.sampleshop'
+    t =    31.96s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+2026-12-24 14:01:50.173162+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.177778+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.181612+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.186714+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.191008+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.194241+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.199335+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.204000+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.207377+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.210574+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.214952+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.217730+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.220754+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.223707+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.226612+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.229525+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.235578+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.241779+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.246481+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.249760+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.263709+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.371178+0000 WebDriverAgentRunner-Runner[29353:83024] ! Fetching of XC_kAXXCAttributeCustomActions value for XCUIElementTypeOther took 0.1066609621047974s
+2026-12-24 14:01:50.371383+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.377026+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.381770+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.386342+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.391157+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.394287+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.398030+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.402051+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.407118+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.411885+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.415198+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.420718+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.426654+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.430337+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.435236+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.439720+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.444676+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.449422+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.452704+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.458355+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.463397+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.467928+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.473640+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.478664+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.483668+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.488461+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.493908+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.499118+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.504774+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.508937+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.512584+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.584233+0000 WebDriverAgentRunner-Runner[29353:83024] ! Fetching of XC_kAXXCAttributeCustomActions value for XCUIElementTypeOther (Vertical scroll bar, 1 page) took 0.07104802131652832s
+2026-12-24 14:01:50.588006+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.652802+0000 WebDriverAgentRunner-Runner[29353:83024] ! Fetching of XC_kAXXCAttributeCustomActions value for XCUIElementTypeOther took 0.05494999885559082s
+2026-12-24 14:01:50.653632+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.661769+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.669812+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.673633+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.678128+0000 WebDriverAgentRunner-Runner[29353:83024] [FBCustomActions] Cannot determine string value for XC_kAXXCAttributeCustomActions: (null)
+2026-12-24 14:01:50.703519+0000 WebDriverAgentRunner-Runner[29353:83024] Getting the most recent active application (out of 1 total items)
+    t =    32.71s Find the Application 'dev.tapnaut.sampleshop'
+    t =    32.72s     Requesting snapshot of accessibility hierarchy for app with pid 27873
+** BUILD INTERRUPTED **

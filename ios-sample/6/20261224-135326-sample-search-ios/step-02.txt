@@ -1,0 +1,12 @@
+[1] XCUIElementTypeSearchField "xyz" desc='Search products' editable
+[2] XCUIElementTypeImage "Search" id=magnifyingglass
+[3] XCUIElementTypeButton "Clear text" clickable
+[4] XCUIElementTypeButton "Close" clickable
+[5] XCUIElementTypeCollectionView scrollable
+[6] XCUIElementTypeCell clickable
+[7] XCUIElementTypeStaticText "No products found"
+[8] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[9] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[10] XCUIElementTypeButton "Emoji" clickable
+[11] XCUIElementTypeButton "Dictate" id=dictation clickable
+[12] XCUIElementTypeButton "Dictate" id=dictation clickable

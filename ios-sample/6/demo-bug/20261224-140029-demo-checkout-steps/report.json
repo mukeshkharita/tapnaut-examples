@@ -1,0 +1,230 @@
+{
+  "test": "demo-checkout-steps",
+  "app": "dev.tapnaut.sampleshop",
+  "device": "ios:9EC8EA8F-DDE0-4B8E-B8D5-60C8B5D89448",
+  "status": "failed",
+  "reason": "Expectation failed: The screen shows \"$28.95\" id=total (expected '$28.95', screen shows 'Back | Your cart | Classic tee \u00b7 M | Classic tee \u00b7 M, $24.00 | Shipping | Shipping, $4.95 | Total | Total, $24.00 | Place order | Vertical scroll bar, 1 page | 0% | Vertical scroll bar, 1 page | 0%')",
+  "steps": [
+    {
+      "index": 1,
+      "kind": "tap",
+      "summary": "Step 1: Tap id=product_card",
+      "observation": "Found [8] XCUIElementTypeButton \"Classic tee, Organic cotton \u00b7 $24.00\" id=product_card clickable.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[8] XCUIElementTypeButton \"Classic tee, Organic cotton \u00b7 $24.00\" id=product_card clickable",
+      "screenshot": "step-01.png",
+      "seconds": 42.14,
+      "observe_seconds": 40.55
+    },
+    {
+      "index": 2,
+      "kind": "tap",
+      "summary": "Step 2: Tap \"M\"",
+      "observation": "Found [7] XCUIElementTypeButton \"M\" clickable.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[7] XCUIElementTypeButton \"M\" clickable",
+      "screenshot": "step-02.png",
+      "seconds": 6.39,
+      "observe_seconds": 5.39
+    },
+    {
+      "index": 3,
+      "kind": "tap",
+      "summary": "Step 3: Tap \"Add to cart\"",
+      "observation": "Found [10] XCUIElementTypeButton \"Add to cart\" id=add clickable.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[10] XCUIElementTypeButton \"Add to cart\" id=add clickable",
+      "screenshot": "step-03.png",
+      "seconds": 5.37,
+      "observe_seconds": 4.35
+    },
+    {
+      "index": 4,
+      "kind": "tap",
+      "summary": "Step 4: Tap id=cart",
+      "observation": "Found [3] XCUIElementTypeButton \"Cart, 1 items\" id=cart clickable.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "[3] XCUIElementTypeButton \"Cart, 1 items\" id=cart clickable",
+      "screenshot": "step-04.png",
+      "seconds": 5.16,
+      "observe_seconds": 3.03
+    },
+    {
+      "index": 5,
+      "kind": "wait",
+      "summary": "Waiting for \"$28.95\" id=total (step 5)",
+      "observation": "\"$28.95\" id=total is not on screen yet.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "",
+      "screenshot": "step-05.png",
+      "seconds": 5.02,
+      "observe_seconds": 4.57
+    },
+    {
+      "index": 6,
+      "kind": "wait",
+      "summary": "Waiting for \"$28.95\" id=total (step 5)",
+      "observation": "\"$28.95\" id=total is not on screen yet.",
+      "outcome": "ok",
+      "detail": "",
+      "element": "",
+      "screenshot": "step-06.png",
+      "seconds": 2.34,
+      "observe_seconds": 1.92
+    },
+    {
+      "index": 7,
+      "kind": "check",
+      "summary": "Step 5: Check the screen shows \"$28.95\" id=total",
+      "observation": "Step 5: Check the screen shows \"$28.95\" id=total",
+      "outcome": "failed",
+      "detail": "expected '$28.95', screen shows 'Back | Your cart | Classic tee \u00b7 M | Classic tee \u00b7 M, $24.00 | Shipping | Shipping, $4.95 | Total | Total, $24.00 | Place order | Vertical scroll bar, 1 page | 0% | Vertical scroll bar, 1 page | 0%'",
+      "element": "",
+      "screenshot": "step-07.png",
+      "seconds": 2.08,
+      "observe_seconds": 2.08
+    }
+  ],
+  "expectations": [
+    {
+      "index": 0,
+      "text": "The screen shows \"$28.95\" id=total",
+      "status": "failed",
+      "expected": "$28.95",
+      "actual": "Back | Your cart | Classic tee \u00b7 M | Classic tee \u00b7 M, $24.00 | Shipping | Shipping, $4.95 | Total | Total, $24.00 | Place order | Vertical scroll bar, 1 page | 0% | Vertical scroll bar, 1 page | 0%"
+    }
+  ],
+  "started_at": "2026-12-24 14:00:29",
+  "seconds": 106.6,
+  "usage": {},
+  "video": "runs/demo-bug/20261224-140029-demo-checkout-steps/run.mp4",
+  "videos": {},
+  "logs": [
+    "logcat.txt"
+  ],
+  "crash_log": null,
+  "out_dir": "runs/demo-bug/20261224-140029-demo-checkout-steps",
+  "spec": {
+    "name": "demo-checkout-steps",
+    "app": "dev.tapnaut.sampleshop",
+    "goal": "Scripted: Tap id=product_card; Tap \"M\"; Tap \"Add to cart\"; Tap id=cart; Check the screen shows \"$28.95\" id=total",
+    "steps": [
+      {
+        "tap": {
+          "text": null,
+          "id": "product_card",
+          "pattern": null
+        },
+        "type": null,
+        "check": null,
+        "check_absent": null,
+        "press_enter": null,
+        "back": null,
+        "hide_keyboard": null,
+        "swipe": null,
+        "wait": null,
+        "launch_app": null,
+        "phone": null,
+        "optional": false,
+        "timeout": 30.0
+      },
+      {
+        "tap": {
+          "text": "M",
+          "id": null,
+          "pattern": null
+        },
+        "type": null,
+        "check": null,
+        "check_absent": null,
+        "press_enter": null,
+        "back": null,
+        "hide_keyboard": null,
+        "swipe": null,
+        "wait": null,
+        "launch_app": null,
+        "phone": null,
+        "optional": false,
+        "timeout": 10.0
+      },
+      {
+        "tap": {
+          "text": "Add to cart",
+          "id": null,
+          "pattern": null
+        },
+        "type": null,
+        "check": null,
+        "check_absent": null,
+        "press_enter": null,
+        "back": null,
+        "hide_keyboard": null,
+        "swipe": null,
+        "wait": null,
+        "launch_app": null,
+        "phone": null,
+        "optional": false,
+        "timeout": 10.0
+      },
+      {
+        "tap": {
+          "text": null,
+          "id": "cart",
+          "pattern": null
+        },
+        "type": null,
+        "check": null,
+        "check_absent": null,
+        "press_enter": null,
+        "back": null,
+        "hide_keyboard": null,
+        "swipe": null,
+        "wait": null,
+        "launch_app": null,
+        "phone": null,
+        "optional": false,
+        "timeout": 10.0
+      },
+      {
+        "tap": null,
+        "type": null,
+        "check": {
+          "text": "$28.95",
+          "id": "total",
+          "pattern": null
+        },
+        "check_absent": null,
+        "press_enter": null,
+        "back": null,
+        "hide_keyboard": null,
+        "swipe": null,
+        "wait": null,
+        "launch_app": null,
+        "phone": null,
+        "optional": false,
+        "timeout": 3.0
+      }
+    ],
+    "dismiss": [],
+    "expect": [
+      "The screen shows \"$28.95\" id=total"
+    ],
+    "devices": [],
+    "phones": [],
+    "secrets": [],
+    "max_steps": 30,
+    "reset_app": true,
+    "grant_permissions": false
+  },
+  "mode": "steps",
+  "replayed_steps": 0,
+  "ai_steps": 0,
+  "heal": null,
+  "path_status": "",
+  "system_dialogs": []
+}

@@ -1,0 +1,10 @@
+[1] XCUIElementTypeSearchField "Search products" editable
+[2] XCUIElementTypeImage "Search" id=magnifyingglass
+[3] XCUIElementTypeButton "Close" clickable
+[4] XCUIElementTypeCollectionView scrollable
+[5] XCUIElementTypeCell clickable
+[6] XCUIElementTypeButton "Classic tee, Organic cotton · $24.00" id=product_card clickable
+[7] XCUIElementTypeStaticText "Classic tee"
+[8] XCUIElementTypeStaticText "Organic cotton · $24.00"
+[9] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[10] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'

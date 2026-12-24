@@ -1,0 +1,28 @@
+<!doctype html><html lang=en><head><meta charset=utf-8>
+<title>Exploration of dev.tapnaut.sampleshop</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:1100px;margin:2em auto;padding:0 1em;color:#222}
+.meta{color:#666;font-size:.9em} .summary span{display:inline-block;margin-right:1.5em;font-size:1.2em}
+.finding{display:flex;gap:1em;border:1px solid #ddd;border-radius:8px;padding:1em;margin:1em 0}
+.finding .text{flex:1} .finding img{width:200px;border:1px solid #ccc;align-self:flex-start}
+.sev{color:#fff;border-radius:4px;padding:2px 8px;font-size:.8em;text-transform:uppercase}
+.cat{color:#555;font-size:.85em} h3{margin:.4em 0}
+.screens{display:flex;flex-wrap:wrap;gap:1em} .screen{width:180px;font-size:.85em}
+.screen img{width:180px;border:1px solid #ccc;display:block;margin-bottom:.3em}
+table{border-collapse:collapse} td{border-bottom:1px solid #eee;padding:4px 8px;vertical-align:top}
+.err{color:#b00020} pre{white-space:pre-wrap;font-size:.85em;background:#f6f6f6;padding:.6em}
+</style></head><body>
+<h1>Exploration of dev.tapnaut.sampleshop</h1>
+<p class=meta>2026-12-24 13:54:41 · ios:9EC8EA8F-DDE0-4B8E-B8D5-60C8B5D89448 · explorer: crawler (no AI)
+· 25 steps in 234.6 s</p>
+<p class=summary><span><b>0</b> critical</span><span><b>0</b> major</span>
+<span><b>0</b> minor</span><span><b>6</b> screens reached</span></p>
+<p class=meta>Stopped: stopped by an error</p>
+<p class=err>Error: WebDriverAgent GET /source?format=json&amp;excluded_attributes=visible,accessible,nativeFrame,nativeAccessibilityElement,traits,minValue,maxValue: timed out</p>
+<h2>Findings</h2><p>No problems found.</p>
+<h2>Screens reached</h2><div class=screens><div class=screen><img src="step-01.png" alt=""><b>S1 Classic tee</b><br>visited 5x · 4 tried · 0 untried</div><div class=screen><img src="step-02.png" alt=""><b>S2 Cart</b><br>visited 11x · 8 tried · 0 untried</div><div class=screen><img src="step-04.png" alt=""><b>S3 Your cart</b><br>visited 2x · 2 tried · 0 untried</div><div class=screen><img src="step-14.png" alt=""><b>S4 Your cart</b><br>visited 2x · 2 tried · 0 untried<br><small>skipped (avoid list): Place order</small></div><div class=screen><img src="step-19.png" alt=""><b>S5 Search</b><br>visited 3x · 3 tried · 3 untried<br><small>untried: field: Search products, Close, Dictate</small></div><div class=screen><img src="step-22.png" alt=""><b>S6 Search</b><br>visited 2x · 2 tried · 1 untried<br><small>untried: Close</small></div></div>
+<h2>How the screens connect</h2><ul><li>S1 Classic tee → S2 Cart <small>(Tapped Classic tee, Organic cotton · $24.00)</small></li><li>S2 Cart → S1 Classic tee <small>(Tapped Sample Shop)</small></li><li>S1 Classic tee → S3 Your cart <small>(Tapped Cart)</small></li><li>S3 Your cart → S1 Classic tee <small>(Tapped Sample Shop)</small></li><li>S2 Cart → S3 Your cart <small>(Tapped Cart)</small></li><li>S3 Your cart → S2 Cart <small>(Tapped Back)</small></li><li>S2 Cart → S4 Your cart <small>(Tapped Cart, 1 items)</small></li><li>S4 Your cart → S2 Cart <small>(Tapped Back)</small></li><li>S1 Classic tee → S4 Your cart <small>(Tapped Cart, 1 items)</small></li><li>S4 Your cart → S1 Classic tee <small>(Tapped Sample Shop)</small></li><li>S1 Classic tee → S5 Search <small>(Typed &quot;test&quot; into Search products)</small></li><li>S5 Search → S2 Cart <small>(Tapped Classic tee, Organic cotton · $24.00)</small></li><li>S2 Cart → S6 Search <small>(Went back)</small></li><li>S6 Search → S2 Cart <small>(Tapped Classic tee, Organic cotton · $24.00)</small></li><li>S6 Search → S5 Search <small>(Typed &quot;test&quot; into Search products)</small></li></ul>
+
+<h2>Every step</h2><table><tr><td>1</td><td>Tapped Classic tee, Organic cotton · $24.00</td><td></td></tr><tr><td>2</td><td>Tapped Sample Shop</td><td></td></tr><tr><td>3</td><td>Tapped Cart</td><td></td></tr><tr><td>4</td><td>Tapped Sample Shop</td><td></td></tr><tr><td>5</td><td>Tapped Classic tee, Organic cotton · $24.00 (back to S2)</td><td></td></tr><tr><td>6</td><td>Tapped Cart</td><td></td></tr><tr><td>7</td><td>Tapped Back</td><td></td></tr><tr><td>8</td><td>Tapped S</td><td></td></tr><tr><td>9</td><td>Tapped M</td><td></td></tr><tr><td>10</td><td>Tapped L</td><td></td></tr><tr><td>11</td><td>Tapped XL</td><td></td></tr><tr><td>12</td><td>Tapped Add to cart</td><td></td></tr><tr><td>13</td><td>Tapped Cart, 1 items</td><td></td></tr><tr><td>14</td><td>Tapped Back</td><td></td></tr><tr><td>15</td><td>Tapped Sample Shop (back to S1)</td><td></td></tr><tr><td>16</td><td>Tapped Cart, 1 items</td><td></td></tr><tr><td>17</td><td>Tapped Sample Shop</td><td></td></tr><tr><td>18</td><td>Typed &quot;test&quot; into Search products</td><td></td></tr><tr><td>19</td><td>Tapped Clear text</td><td></td></tr><tr><td>20</td><td>Tapped Classic tee, Organic cotton · $24.00</td><td></td></tr><tr><td>21</td><td>Went back</td><td></td></tr><tr><td>22</td><td>Tapped Classic tee, Organic cotton · $24.00</td><td></td></tr><tr><td>23</td><td>Went back</td><td></td></tr><tr><td>24</td><td>Typed &quot;test&quot; into Search products</td><td></td></tr><tr><td>25</td><td>Tapped Emoji</td><td></td></tr></table>
+<h2>Recording</h2><video controls src="explore.mp4"></video>
+</body></html>

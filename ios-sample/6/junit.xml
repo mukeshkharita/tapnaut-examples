@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="tapnaut" tests="2" failures="0" errors="0" time="204.7"><testcase classname="dev.tapnaut.sampleshop" name="sample-checkout-ios" time="133.9"><system-out>Report: runs/20261224-135112-sample-checkout-ios/report.html</system-out></testcase><testcase classname="dev.tapnaut.sampleshop" name="sample-search-ios" time="70.8"><system-out>Report: runs/20261224-135326-sample-search-ios/report.html</system-out></testcase></testsuite>
