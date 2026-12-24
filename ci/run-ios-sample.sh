@@ -40,10 +40,8 @@ end
 log "tapnaut demo --platform ios (downloads the released app, no API key)"
 # Without a bug the checkout passes; with --bug it must fail on the cart total and say why.
 env -u ANTHROPIC_API_KEY tapnaut demo --platform ios --device "$UDID" --out runs/demo || code=1
-set +e
 env -u ANTHROPIC_API_KEY tapnaut demo --platform ios --bug --device "$UDID" --out runs/demo-bug | tee runs/demo-bug.txt
 bug_exit=${PIPESTATUS[0]}
-set -e
 if [ "$bug_exit" -eq 1 ] && grep -q "That failure is the planted bug" runs/demo-bug.txt; then
   echo "The demo caught the planted bug, as it should."
 else
