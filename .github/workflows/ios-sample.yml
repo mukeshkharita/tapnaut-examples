@@ -41,6 +41,13 @@ jobs:
           path: ~/.cache/pip-tapnaut
           key: pip-tapnaut-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('ci/tapnaut-*.tar.gz') }}
           restore-keys: pip-tapnaut-${{ runner.os }}-${{ runner.arch }}-
+      # Xcode's build folder, with its compiled module cache: a cold build of this small app takes
+      # 5 minutes on an Intel runner, a warm one under a minute.
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: /tmp/ss-build
+          key: ss-build-${{ runner.arch }}-${{ hashFiles('ios/sample-shop/**') }}
+          restore-keys: ss-build-${{ runner.arch }}-
       - name: Build Sample Shop and test it with Tapnaut
         run: bash ci/run-ios-sample.sh
       - uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
