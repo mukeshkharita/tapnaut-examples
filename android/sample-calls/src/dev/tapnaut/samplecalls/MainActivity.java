@@ -27,7 +27,7 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle saved) {
         super.onCreate(saved);
         channels(this);
-        LinearLayout root = new LinearLayout(this);
+        final LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
         root.setPadding(48, 96, 48, 48);
         TextView title = new TextView(this);
@@ -38,15 +38,29 @@ public class MainActivity extends Activity {
         status.setText("No calls");
         root.addView(title);
         root.addView(status);
-        root.addView(button("Ring me", v -> later(() -> ring(this))));
-        root.addView(button("Message me", v -> later(() -> message(this))));
+        // No lambdas: built against android.jar alone, which has no LambdaMetafactory.
+        final Context me = this;
+        root.addView(button("Ring me", new android.view.View.OnClickListener() {
+            @Override public void onClick(android.view.View v) {
+                later(new Runnable() { @Override public void run() { ring(me); } });
+            }
+        }));
+        root.addView(button("Message me", new android.view.View.OnClickListener() {
+            @Override public void onClick(android.view.View v) {
+                later(new Runnable() { @Override public void run() { message(me); } });
+            }
+        }));
         TextView family = new TextView(this);
         family.setText("Family");
         family.setTextSize(20);
         family.setPadding(0, 48, 0, 48);
-        family.setOnLongClickListener(v -> {  // a long press opens Rename, as in many list UIs
-            root.addView(button("Rename", w -> status.setText("Renaming Family")));
-            return true;
+        family.setOnLongClickListener(new android.view.View.OnLongClickListener() {
+            @Override public boolean onLongClick(android.view.View v) {  // a long press opens Rename
+                root.addView(button("Rename", new android.view.View.OnClickListener() {
+                    @Override public void onClick(android.view.View w) { status.setText("Renaming Family"); }
+                }));
+                return true;
+            }
         });
         root.addView(family);
         setContentView(root);
