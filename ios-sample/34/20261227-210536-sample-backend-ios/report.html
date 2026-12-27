@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sample-backend-ios: passed</title>
+<style>
+body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#121212;background:#fff}
+main{max-width:1100px;margin:0 auto;padding:24px 16px}
+.s{display:inline-block;color:#fff;background:#1f7a4d;padding:2px 10px;border-radius:4px;font-weight:600}
+h1{margin:.3em 0} .meta{color:#4d5a61}
+table{border-collapse:collapse;width:100%;margin:12px 0} td,th{border-bottom:1px solid #dde5e9;padding:6px;text-align:left;vertical-align:top}
+.passed{color:#1f7a4d;font-weight:600} .failed{color:#e3120b;font-weight:600}
+ol{list-style:none;padding:0} li{display:flex;gap:16px;justify-content:space-between;border-top:1px solid #dde5e9;padding:12px 0}
+li.failed b{color:#e3120b} li p{margin:4px 0} .d{font-weight:600} .m{color:#6b777d;font-size:13px}
+li img{width:160px;border:1px solid #dde5e9;border-radius:8px} .fr img{width:72px;margin-right:4px;border-radius:4px} video{max-width:320px;margin:12px 0}
+pre{background:#f3f6f8;padding:12px;overflow-x:auto;font-size:13px} .scroll{overflow-x:auto}
+</style></head><body><main>
+<span class="s">PASSED</span>
+<h1>sample-backend-ios</h1>
+<p>Goal reached and all expectations passed.</p>
+<p class="meta">dev.tapnaut.sampleshop on ios:4CD26581-7E5A-4642-9045-618EB059193D · started 2026-12-27 21:05:36 · 105.1s · 11 steps ·
+0 model requests, 0 input and 0 output tokens</p>
+<p class="meta">Mode: scripted steps, no AI used</p>
+<p class="meta">4CD26581-7E5A-4642-9045-618EB059193D · SampleShop.app · version 1.0 (1) · sha256 cc4b6c5f52e8</p>
+
+
+
+
+
+<video controls src="run.mp4"></video>
+<h2>Expectations</h2>
+<div class="scroll"><table><tr><th>#</th><th>Expectation</th><th>Result</th><th>Expected</th><th>Screen showed</th></tr><tr><td>0</td><td>The screen shows &quot;Message: hello from setup&quot;</td><td class="passed">passed</td><td>Message: hello from setup</td><td>Message: hello from setup</td></tr><tr><td>1</td><td>GET http://127.0.0.1:18765/message answers $.text = &quot;${echo}&quot;</td><td class="passed">passed</td><td>Check GET http://127.0.0.1:18765/message answers $.text = &quot;${echo}&quot;</td><td>status 200, $.text = &quot;second&quot;</td></tr><tr><td>2</td><td>The screen shows &quot;Message: second&quot;</td><td class="passed">passed</td><td>Message: second</td><td>Message: second</td></tr><tr><td>3</td><td>The app&#x27;s log has a line matching &quot;sync: Message: second&quot;</td><td class="passed">passed</td><td>Check the log has a line matching &quot;sync: Message: second&quot;</td><td>2026-12-27 21:07:12.459 Df SampleShop[10024:967e] (Foundation) SampleShop sync: Message: second</td></tr></table></div>
+
+<h2>Steps</h2>
+<ol><li class="ok"><div><b>✓ 1. Setup 1: Request PUT http://127.0.0.1:18765/message</b><p>setup</p><p class="d">200 in 0.13 s: {&quot;text&quot;: &quot;hello from setup&quot;}</p><p class="m">0.13s · request</p></div></li><li class="ok"><div><b>✓ 1. Step 1: Swipe down</b><p>Step 1: Swipe down</p><p class="m">83.02s · swipe</p></div><img src="step-01.png" alt="Screen before step 1"></li><li class="ok"><div><b>✓ 2. Step 2: Tap &quot;Sync&quot;</b><p>Found [22] XCUIElementTypeButton &quot;Sync&quot; clickable.</p><p class="m">[22] XCUIElementTypeButton &quot;Sync&quot; clickable</p><p class="m">2.18s · tap</p></div><img src="step-02.png" alt="Screen before step 2"></li><li class="ok"><div><b>✓ 3. Step 3: Check the screen shows &quot;Message: hello from setup&quot;</b><p>Found [24] XCUIElementTypeStaticText &quot;Message: hello from setup&quot;.</p><p class="d">expected &#x27;Message: hello from setup&#x27;, found &#x27;Message: hello from setup&#x27;</p><p class="m">[24] XCUIElementTypeStaticText &quot;Message: hello from setup&quot;</p><p class="m">1.34s · check</p></div><img src="step-03.png" alt="Screen before step 3"></li><li class="ok"><div><b>✓ 4. Step 4: Request PUT http://127.0.0.1:18765/message</b><p>Step 4: Request PUT http://127.0.0.1:18765/message</p><p class="d">200 in 0.04 s: {&quot;text&quot;: &quot;second&quot;}</p><p class="m">1.29s · device</p></div><img src="step-04.png" alt="Screen before step 4"></li><li class="ok"><div><b>✓ 5. Step 5: Check GET http://127.0.0.1:18765/message answers $.text = &quot;${echo}&quot;</b><p>Step 5: Check GET http://127.0.0.1:18765/message answers $.text = &quot;${echo}&quot;</p><p class="d">status 200, $.text = &quot;second&quot;</p><p class="m">1.91s · check</p></div><img src="step-05.png" alt="Screen before step 5"></li><li class="ok"><div><b>✓ 6. Step 6: Tap &quot;Sync&quot;</b><p>Found [22] XCUIElementTypeButton &quot;Sync&quot; clickable.</p><p class="m">[22] XCUIElementTypeButton &quot;Sync&quot; clickable</p><p class="m">1.81s · tap</p></div><img src="step-06.png" alt="Screen before step 6"></li><li class="ok"><div><b>✓ 7. Step 7: Check the screen shows &quot;Message: second&quot;</b><p>Found [24] XCUIElementTypeStaticText &quot;Message: second&quot;.</p><p class="d">expected &#x27;Message: second&#x27;, found &#x27;Message: second&#x27;</p><p class="m">[24] XCUIElementTypeStaticText &quot;Message: second&quot;</p><p class="m">1.37s · check</p></div><img src="step-07.png" alt="Screen before step 7"></li><li class="ok"><div><b>✓ 8. Step 8: Check the log has a line matching &quot;sync: Message: second&quot;</b><p>Step 8: Check the log has a line matching &quot;sync: Message: second&quot;</p><p class="d">2026-12-27 21:07:12.459 Df SampleShop[10024:967e] (Foundation) SampleShop sync: Message: second</p><p class="m">5.21s · check</p></div><img src="step-08.png" alt="Screen before step 8"></li><li class="ok"><div><b>✓ 9. Finished the scripted steps</b><p>All scripted steps ran.</p><p class="m">1.64s · done</p></div><img src="step-09.png" alt="Screen before step 9"></li><li class="ok"><div><b>✓ 11. Teardown 1: Request DELETE http://127.0.0.1:18765/message</b><p>teardown</p><p class="d">200 in 0.11 s: {&quot;text&quot;: &quot;&quot;}</p><p class="m">0.11s · request</p></div></li></ol>
+</main></body></html>

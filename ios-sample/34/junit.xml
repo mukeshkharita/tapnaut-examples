@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="tapnaut" tests="7" failures="2" errors="0" time="487.0"><testcase classname="dev.tapnaut.sampleshop" name="sample-backend-ios" time="105.1"><properties><property name="build" value="1.0 (1) SampleShop.app" /></properties><system-out>Report: runs/20261227-210536-sample-backend-ios/report.html</system-out></testcase><testcase classname="dev.tapnaut.sampleshop" name="sample-banner-ios" time="77.0"><properties><property name="build" value="1.0 (1) SampleShop.app" /></properties><failure message="Expectation failed: The screen shows &quot;Opened from the notification: Reminder&quot; (expected 'Opened from the notification: Reminder', screen shows 'Cart | Cart | Sample Shop | Search | Classic tee, Organic cotton · $24.00 | Classic tee | Organic cotton · $24.00 | Remind me | Video | Remote video | Pause video | Backend | Sync | Not synced | Vertical scroll bar, 2 pages | 0% | Vertical scroll bar, 2 pages | 0%')">1. Step 1: Tap "Remind me"
+2. Step 2: Tap "Allow"
+3. Step 3: Check the notification "Your tee is waiting in the cart" shows [SAMPLE SHOP, now, Reminder, Your tee is waiting in the cart]
+4. Step 4: Open the notification "Your tee is waiting in the cart"
+5. Waiting for "Opened from the notification: Reminder" (step 5)
+6. Waiting for "Opened from the notification: Reminder" (step 5)
+7. Waiting for "Opened from the notification: Reminder" (step 5)
+8. Waiting for "Opened from the notification: Reminder" (step 5)
+9. Waiting for "Opened from the notification: Reminder" (step 5)
+10. Waiting for "Opened from the notification: Reminder" (step 5)
+11. Waiting for "Opened from the notification: Reminder" (step 5)
+12. Step 5: Check the screen shows "Opened from the notification: Reminder" [expected 'Opened from the notification: Reminder', screen shows 'Cart | Cart | Sample Shop | Search | Classic tee, Organic cotton · $24.00 | Classic tee | Organic cotton · $24.00 | Remind me | Video | Remote video | Pause video | Backend | Sync | Not synced | Vertical scroll bar, 2 pages | 0% | Vertical scroll bar, 2 pages | 0%']</failure><system-out>Report: runs/20261227-210722-sample-banner-ios/report.html</system-out></testcase><testcase classname="dev.tapnaut.sampleshop" name="sample-basics-ios" time="99.2"><properties><property name="build" value="1.0 (1) SampleShop.app" /></properties><system-out>Report: runs/20261227-210845-sample-basics-ios/report.html</system-out></testcase><testcase classname="dev.tapnaut.sampleshop" name="sample-checkout-ios" time="22.4"><properties><property name="build" value="1.0 (1) SampleShop.app" /></properties><system-out>Report: runs/20261227-211026-sample-checkout-ios/report.html</system-out></testcase><testcase classname="dev.tapnaut.sampleshop" name="sample-device-steps-ios" time="103.6"><properties><property name="build" value="1.0 (1) SampleShop.app" /></properties><failure message="Step 5: Open the notification &quot;Your tee is waiting in the cart&quot;: tapped the notification, but the app didn't open">1. Step 1: Tap "Remind me"
+2. Waiting for "Allow" (step 2)
+3. Waiting for "Allow" (step 2)
+4. Waiting for "Allow" (step 2)
+5. Waiting for "Allow" (step 2)
+6. Waiting for "Allow" (step 2)
+7. Step 3: Press Home
+8. Step 4: Check the notification "Your tee is waiting in the cart" shows [SAMPLE SHOP, now, Reminder, Your tee is waiting in the cart]
+9. Step 5: Open the notification "Your tee is waiting in the cart" [tapped the notification, but the app didn't open]</failure><system-out>Report: runs/20261227-211049-sample-device-steps-ios/report.html</system-out></testcase><testcase classname="dev.tapnaut.sampleshop" name="sample-search-ios" time="29.6"><properties><property name="build" value="1.0 (1) SampleShop.app" /></properties><system-out>Report: runs/20261227-211249-sample-search-ios/report.html</system-out></testcase><testcase classname="dev.tapnaut.sampleshop" name="sample-video-ios" time="50.1"><properties><property name="build" value="1.0 (1) SampleShop.app" /></properties><system-out>Report: runs/20261227-211320-sample-video-ios/report.html</system-out></testcase></testsuite>
