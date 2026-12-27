@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="tapnaut" tests="9" failures="2" errors="1" time="564.2"><testcase classname="dev.tapnaut.samplecalls" name="android-notifications" time="31.8"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-110354-android-notifications/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-lock-screen" time="34.9"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-110426-android-lock-screen/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-lifecycle" time="61.1"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><failure message="Expectation failed: The screen shows &quot;No calls&quot; (expected 'No calls', screen shows 'Sample Calls | Sample Calls | Renaming Family | Ring me | Ring me full screen | Message me | Online | Remote video | Pause video | Camera off | Sync | Not synced | Family | Rename')">1. Step 1: Long-press "Family"
+2. Step 2: Tap "Rename"
+3. Step 3: Check the screen shows "Renaming Family" [expected 'Renaming Family', found 'Renaming Family']
+4. Step 4: Press Home
+5. Step 5: Check the screen doesn't show "Renaming Family" [expected 'not Renaming Family', found '(not on screen)']
+6. Step 6: Launch the app
+7. Step 7: Check the screen shows "Renaming Family" [expected 'Renaming Family', found 'Renaming Family']
+8. Step 8: Open recent apps
+9. Step 9: Launch the app
+10. Step 10: Close the app (swipe it away)
+11. Step 11: Launch the app
+12. Waiting for "No calls" (step 12)
+13. Waiting for "No calls" (step 12)
+14. Waiting for "No calls" (step 12)
+15. Waiting for "No calls" (step 12)
+16. Waiting for "No calls" (step 12)
+17. Waiting for "No calls" (step 12)
+18. Waiting for "No calls" (step 12)
+19. Waiting for "No calls" (step 12)
+20. Waiting for "No calls" (step 12)
+21. Waiting for "No calls" (step 12)
+22. Waiting for "No calls" (step 12)
+23. Waiting for "No calls" (step 12)
+24. Waiting for "No calls" (step 12)
+25. Waiting for "No calls" (step 12)
+26. Waiting for "No calls" (step 12)
+27. Waiting for "No calls" (step 12)
+28. Waiting for "No calls" (step 12)
+29. Waiting for "No calls" (step 12)
+30. Waiting for "No calls" (step 12)
+31. Waiting for "No calls" (step 12)
+32. Waiting for "No calls" (step 12)
+33. Step 12: Check the screen shows "No calls" [expected 'No calls', screen shows 'Sample Calls | Sample Calls | Renaming Family | Ring me | Ring me full screen | Message me | Online | Remote video | Pause video | Camera off | Sync | Not synced | Family | Rename']</failure><system-out>Report: runs/20261227-110502-android-lifecycle/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-network" time="31.8"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-110603-android-network/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-video" time="99.9"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-110635-android-video/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-backend" time="11.3"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-110815-android-backend/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-basics" time="139.6"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><failure message="Step 7: Type &quot;zzz&quot; into &quot;Search contacts&quot;: &quot;Search contacts&quot; did not appear within 10 s">1. Step 1: Type "car" into "Search contacts"
+2. Step 2: Hide the keyboard
+3. Step 3: Swipe down
+4. Step 4: Check the screen shows "Carol" [expected 'Carol', found 'Carol']
+5. Step 5: Check the screen doesn't show "Bob" [expected 'not Bob', found '(not on screen)']
+6. Step 6: Swipe up
+7. Waiting for "Search contacts" (step 7)
+8. Waiting for "Search contacts" (step 7)
+9. Waiting for "Search contacts" (step 7)
+10. Step 7: Type "zzz" into "Search contacts": target not found [Step 7: Type "zzz" into "Search contacts": "Search contacts" did not appear within 10 s]</failure><system-out>Report: runs/20261227-110827-android-basics/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-logs" time="124.0"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><error message="could not read the screen: not a uiautomator dump" /><system-out>Report: runs/20261227-111047-android-logs/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="web-and-android" time="29.8"><properties><property name="build.alice" value="2.0 (2) sample-calls.apk" /><property name="build.bob" value="" /></properties><system-out>Report: runs/20261227-111251-web-and-android/report.html</system-out></testcase></testsuite>
