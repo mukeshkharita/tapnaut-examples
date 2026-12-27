@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="tapnaut" tests="9" failures="1" errors="2" time="538.4"><testcase classname="dev.tapnaut.samplecalls" name="android-notifications" time="37.0"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-104604-android-notifications/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-lock-screen" time="52.4"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-104642-android-lock-screen/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-lifecycle" time="93.7"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-104734-android-lifecycle/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-network" time="33.1"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-104908-android-network/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-video" time="123.4"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><error message="could not read the screen: screen not readable yet: ERR IllegalStateException: no active window" /><system-out>Report: runs/20261227-104942-android-video/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-backend" time="13.4"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-105145-android-backend/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-basics" time="42.5"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><failure message="Step 7: Type &quot;zzz&quot; into &quot;Search contacts&quot;: &quot;Search contacts&quot; did not appear within 10 s">1. Step 1: Type "car" into "Search contacts"
+2. Step 2: Hide the keyboard
+3. Step 3: Swipe down
+4. Step 4: Check the screen shows "Carol" [expected 'Carol', found 'Carol']
+5. Step 5: Check the screen doesn't show "Bob" [expected 'not Bob', found '(not on screen)']
+6. Step 6: Swipe up
+7. Waiting for "Search contacts" (step 7)
+8. Waiting for "Search contacts" (step 7)
+9. Waiting for "Search contacts" (step 7)
+10. Waiting for "Search contacts" (step 7)
+11. Waiting for "Search contacts" (step 7)
+12. Waiting for "Search contacts" (step 7)
+13. Waiting for "Search contacts" (step 7)
+14. Waiting for "Search contacts" (step 7)
+15. Waiting for "Search contacts" (step 7)
+16. Waiting for "Search contacts" (step 7)
+17. Waiting for "Search contacts" (step 7)
+18. Waiting for "Search contacts" (step 7)
+19. Waiting for "Search contacts" (step 7)
+20. Waiting for "Search contacts" (step 7)
+21. Waiting for "Search contacts" (step 7)
+22. Step 7: Type "zzz" into "Search contacts": target not found [Step 7: Type "zzz" into "Search contacts": "Search contacts" did not appear within 10 s]</failure><system-out>Report: runs/20261227-105159-android-basics/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-logs" time="123.6"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><error message="could not read the screen: screen not readable yet: ERR IllegalStateException: no active window" /><system-out>Report: runs/20261227-105242-android-logs/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="web-and-android" time="19.3"><properties><property name="build.alice" value="2.0 (2) sample-calls.apk" /><property name="build.bob" value="" /></properties><system-out>Report: runs/20261227-105446-web-and-android/report.html</system-out></testcase></testsuite>

@@ -1,0 +1,659 @@
+--------- beginning of system
+12-27 10:55:15.182   550   570 W ActivityManager: setHasOverlayUi called on unknown pid: 10572
+--------- beginning of main
+12-27 10:55:15.183  3407  3407 I ProvidersCache: Updating roots due to change on user 0at content://com.android.providers.media.documents/root
+12-27 10:55:15.202  7019  7948 I Icing   : doRemovePackageData dev.tapnaut.samplecalls
+12-27 10:55:15.208   550  1288 D SafetySourceDataValidator: No cert check requested for package com.google.android.permissioncontroller
+12-27 10:55:15.213  1789  2518 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_DATA_CLEARED dat=package: flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-27 10:55:15.213  1789  2518 D MediaProvider: Deleted 0 Android/media items belonging to dev.tapnaut.samplecalls on /data/user/0/com.google.android.providers.media.module/databases/external.db
+12-27 10:55:15.217  1789  2518 D MediaGrants: Removed 0 media_grants for 0 user for dev.tapnaut.samplecalls. Reason: Package orphaned
+12-27 10:55:15.234   922   922 D PersistedStoragePackageUninstalledReceiver: Received android.intent.action.PACKAGE_DATA_CLEARED for dev.tapnaut.samplecalls for u0
+12-27 10:55:15.241   423   423 E BpTransactionCompletedListener: Failed to transact (-32)
+12-27 10:55:15.363   550   550 W AccessibilityManagerService:  wait for adding window timeout: 59
+12-27 10:55:15.429  1789  2518 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_DATA_CLEARED dat=package: flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-27 10:55:15.490   550  1288 D OomAdjuster: Not killing cached processes
+--------- beginning of kernel
+12-27 10:55:16.024     0     0 I logd    : logdr: UID=2000 GID=2000 PID=10729 b tail=0 logMask=99 pid=0 start=1798368915000000000ns deadline=0ns
+12-27 10:55:15.831   550  2421 D CompatibilityChangeReporter: Compat change id reported: 161252188; UID 10192; state: DISABLED
+12-27 10:55:15.831   550  2421 W ActivityTaskManager: callingPackage for (uid=2000, pid=10734) has no WPC
+12-27 10:55:15.832   550  2421 D CompatibilityChangeReporter: Compat change id reported: 265464455; UID 10192; state: DISABLED
+12-27 10:55:15.833   550  2421 D CompatibilityChangeReporter: Compat change id reported: 265452344; UID 10192; state: DISABLED
+12-27 10:55:15.833   550  2421 D CompatibilityChangeReporter: Compat change id reported: 266124927; UID 10192; state: DISABLED
+12-27 10:55:15.833   550  2421 D CompatibilityChangeReporter: Compat change id reported: 265451093; UID 10192; state: DISABLED
+12-27 10:55:15.833   550  2421 D CompatibilityChangeReporter: Compat change id reported: 265456536; UID 10192; state: DISABLED
+12-27 10:55:15.833   550  2421 D CompatibilityChangeReporter: Compat change id reported: 255940284; UID 10192; state: DISABLED
+12-27 10:55:15.833   550  2421 D CompatibilityChangeReporter: Compat change id reported: 236283604; UID 10192; state: DISABLED
+12-27 10:55:15.833   550  2421 D CompatibilityChangeReporter: Compat change id reported: 263959004; UID 10192; state: DISABLED
+12-27 10:55:15.833   550  2421 D CompatibilityChangeReporter: Compat change id reported: 264304459; UID 10192; state: DISABLED
+12-27 10:55:15.833   550  2421 D CompatibilityChangeReporter: Compat change id reported: 264301586; UID 10192; state: DISABLED
+12-27 10:55:15.834   550  2421 D CompatibilityChangeReporter: Compat change id reported: 254631730; UID 10192; state: DISABLED
+12-27 10:55:15.834   550  2421 D CompatibilityChangeReporter: Compat change id reported: 273509367; UID 10192; state: DISABLED
+12-27 10:55:15.834   550  2421 D CompatibilityChangeReporter: Compat change id reported: 263259275; UID 10192; state: DISABLED
+12-27 10:55:15.834   550  2421 D CompatibilityChangeReporter: Compat change id reported: 174042980; UID 10192; state: DISABLED
+12-27 10:55:15.834   550  2421 D CompatibilityChangeReporter: Compat change id reported: 174042936; UID 10192; state: DISABLED
+12-27 10:55:15.835   550  2421 D CompatibilityChangeReporter: Compat change id reported: 181136395; UID 10192; state: DISABLED
+12-27 10:55:15.835   550  2421 D CompatibilityChangeReporter: Compat change id reported: 194480991; UID 10192; state: ENABLED
+12-27 10:55:15.838   550  2421 D CompatibilityChangeReporter: Compat change id reported: 184838306; UID 10192; state: DISABLED
+12-27 10:55:15.838   550  2421 D CompatibilityChangeReporter: Compat change id reported: 185004937; UID 10192; state: DISABLED
+12-27 10:55:15.838   550  2421 D CompatibilityChangeReporter: Compat change id reported: 197654537; UID 10192; state: ENABLED
+12-27 10:55:15.839   550  2421 V SplashScreenExceptionList: SplashScreen checking exception for package dev.tapnaut.samplecalls (target sdk:34) -> false
+12-27 10:55:15.839   550  2421 D CompatibilityChangeReporter: Compat change id reported: 205907456; UID 10192; state: ENABLED
+12-27 10:55:15.841   919   986 D SplashScreenView: Build android.window.SplashScreenView{49ea07f V.E...... ......ID 0,0-0,0}
+12-27 10:55:15.841   919   986 D SplashScreenView: Icon: view: android.widget.ImageView{dab384c V.ED..... ......I. 0,0-0,0 #10204f0 android:id/splashscreen_icon_view} drawable: com.android.wm.shell.startingsurface.SplashscreenIconDrawableFactory$ImmobileIconDrawable@3d65095 size: 420
+12-27 10:55:15.841   919   986 D SplashScreenView: Branding: view: android.view.View{70be5aa G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-27 10:55:15.842   550  2421 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=dev.tapnaut.samplecalls/.MainActivity} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-27 10:55:15.846   919   967 V WindowManagerShell: Transition requested: android.os.BinderProxy@b86c59b TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=19 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=dev.tapnaut.samplecalls/.MainActivity } baseActivity=ComponentInfo{dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity} topActivity=ComponentInfo{dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity} origActivity=null realActivity=ComponentInfo{dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity} numActivities=1 lastActiveTime=629256 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@9798d38} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{3186111 dev.tapnaut.samplecalls.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 10:55:15.847   550   570 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10192; state: DISABLED
+12-27 10:55:15.847   550   570 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 10192; state: DISABLED
+12-27 10:55:15.847   550   570 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 10192; state: DISABLED
+12-27 10:55:15.847   550   570 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10192; state: ENABLED
+12-27 10:55:15.848   550   580 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10192; state: ENABLED
+12-27 10:55:15.854   550  2154 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10192; state: DISABLED
+12-27 10:55:15.854   550  2154 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 10192; state: DISABLED
+12-27 10:55:15.858   423   423 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-27 10:55:15.867   550  2439 D CoreBackPreview: Window{2e355c9 u0 Splash Screen dev.tapnaut.samplecalls}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7e46afc, mPriority=0, mIsAnimationCallback=false}
+12-27 10:55:15.874   550   641 D CompatibilityChangeReporter: Compat change id reported: 265195908; UID 10192; state: ENABLED
+12-27 10:55:15.887   359   359 D Zygote  : Forked child process 10737
+12-27 10:55:15.888   550   580 I ActivityManager: Start proc 10737:dev.tapnaut.samplecalls/u0a192 for next-top-activity {dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity}
+12-27 10:55:15.912   550   570 I ActivityTaskManager: Destroy timeout of remove-task, attempt to kill Task{3cd8b90 #18 type=standard A=10192:dev.tapnaut.samplecalls}
+12-27 10:55:15.913   550   570 I ActivityManager: Killing 10737:dev.tapnaut.samplecalls/u0a192 (adj -10000): remove task
+12-27 10:55:15.954   359   359 I Zygote  : Process 10737 exited due to signal 9 (Killed)
+12-27 10:55:15.957   550   581 I libprocessgroup: Successfully killed process cgroup uid 10192 pid 10737 in 43ms
+12-27 10:55:15.974  1829  1829 I GsaVoiceInteractionSrv: Handling ACTION_STOP_HOTWORD
+12-27 10:55:15.975  1829  2200 E HwDetectorWithState: a: 3
+12-27 10:55:16.023   550  1288 W ActivityTaskManager: takeTaskSnapshot: taskId=19 not found or not visible
+12-27 10:55:16.113   550   567 V WindowManager: Sent Transition #47 createdAt=12-27 10:55:15.835 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=19 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=dev.tapnaut.samplecalls/.MainActivity } baseActivity=ComponentInfo{dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity} topActivity=ComponentInfo{dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity} origActivity=null realActivity=ComponentInfo{dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity} numActivities=1 lastActiveTime=629256 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{650e03d Task{564e9cd #19 type=standard A=10192:dev.tapnaut.samplecalls}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{f04032 dev.tapnaut.samplecalls.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 10:55:16.114   550   567 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-27 10:55:16.114   919   967 V WindowManagerShell: onTransitionReady android.os.BinderProxy@b86c59b: {id=47 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@1ed8905} m=OPEN f=NONE leash=Surface(name=Task=19)/@0xee19a4e sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@c10d5a} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x966a76f sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-27 10:55:16.114   919   967 V WindowManagerShell: Playing animation for (#47)android.os.BinderProxy@b86c59b@0
+12-27 10:55:16.114   919   967 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@5295e96
+12-27 10:55:16.114   919   967 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@b732a17
+12-27 10:55:16.114   919   967 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@ba61e04
+12-27 10:55:16.114   919   967 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@df82fed
+12-27 10:55:16.114   919   967 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+12-27 10:55:16.114   919   967 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@f94ce22
+12-27 10:55:16.114   919   967 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@97650b3
+12-27 10:55:16.114   919   967 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@1691670
+12-27 10:55:16.114   919   967 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=47 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@1ed8905} m=OPEN f=NONE leash=Surface(name=Task=19)/@0xee19a4e sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@c10d5a} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x966a76f sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-27 10:55:16.114   919   967 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a6dac97, appThread = android.app.IApplicationThread$Stub$Proxy@f12ae84, debugName = LauncherToDream }}
+12-27 10:55:16.114   919   967 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a38b66d, appThread = android.app.IApplicationThread$Stub$Proxy@70912a2, debugName = QuickstepLaunchHome }}
+12-27 10:55:16.114   919   967 V WindowManagerShell:  Delegate animation for #47 to null
+12-27 10:55:16.115   919   967 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultTransitionHandler@e746fa5
+12-27 10:55:16.115   919   967 V WindowManagerShell: start default transition animation, info = {id=47 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@1ed8905} m=OPEN f=NONE leash=Surface(name=Task=19)/@0xee19a4e sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@c10d5a} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x966a76f sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-27 10:55:16.115   919   967 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@c06b468 animAttr=0x13 type=OPEN isEntrance=false
+12-27 10:55:16.115   919   967 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@c6af14 animAttr=0x12 type=OPEN isEntrance=true
+12-27 10:55:16.116   550   567 V WindowManager:     info={id=47 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{650e03d Task{564e9cd #19 type=standard A=10192:dev.tapnaut.samplecalls}}} m=OPEN f=NONE leash=Surface(name=Task=19)/@0x720dc0b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{68d3fdd Task{57ee4bd #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xaef6e32 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-27 10:55:16.120   919   967 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@e746fa5
+12-27 10:55:16.164   919   967 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#47)android.os.BinderProxy@b86c59b@0
+12-27 10:55:16.171   550   567 V WindowManager: Finish Transition #47: created at 12-27 10:55:15.835 collect-started=0.022ms request-sent=5.133ms started=11.434ms ready=263.297ms sent=268.953ms finished=330.644ms
+12-27 10:55:16.180   919   967 V WindowManagerShell: Track 0 became idle
+12-27 10:55:16.183   919   967 V WindowManagerShell: All active transition animations finished
+12-27 10:55:16.204   919  1004 D EGL_emulation: app_time_stats: avg=2097.55ms min=19.10ms max=6250.01ms count=3
+12-27 10:55:16.358   919  1004 D EGL_emulation: app_time_stats: avg=6366.50ms min=6366.50ms max=6366.50ms count=1
+12-27 10:55:16.442   550   550 W AccessibilityManagerService:  wait for adding window timeout: 65
+12-27 10:55:17.703   500   917 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-27 10:55:18.651   550  3689 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-27 10:55:19.336  1789  2058 D PickerSyncController: syncAllMedia
+12-27 10:55:19.336  1789  2058 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+12-27 10:55:19.336  1789  2058 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+12-27 10:55:19.338  1789  2058 D PickerSyncController:    Latest ID/Gen=1407:fa5b11b2-b420-4c53-925d-665cb21cf951:external_primary/180
+12-27 10:55:19.338  1789  2058 D PickerSyncController:    Cached ID/Gen=1407:fa5b11b2-b420-4c53-925d-665cb21cf951:external_primary/163
+12-27 10:55:19.338  1789  2058 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=163, latest=Bundle[{last_media_sync_generation=180, media_collection_id=1407:fa5b11b2-b420-4c53-925d-665cb21cf951:external_primary}]}
+12-27 10:55:19.338  1789  2058 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+12-27 10:55:19.339  1789  2058 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=163}]. Result count: 0. Cursor count: 0
+12-27 10:55:19.339  1789  2058 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+12-27 10:55:19.339  1789  2058 W PickerDbFacade: Unable to promote cloud media with localId: 1000000019
+12-27 10:55:19.339  1789  2058 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=163}]. Result count: 0. Cursor count: 1
+12-27 10:55:19.339  1789  2058 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+12-27 10:55:19.339  1789  2058 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+12-27 10:55:19.339  1789  2058 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+12-27 10:55:19.339  1789  2058 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+12-27 10:55:19.340  1789  2058 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+12-27 10:55:19.340  1789  2058 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+12-27 10:55:19.340  1789  2058 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+12-27 10:55:19.340  1789  2058 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+12-27 10:55:19.340  1789  2058 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+12-27 10:55:19.340  1789  2058 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+12-27 10:55:20.321  3407  3407 I ProvidersCache: Updating roots due to change on user 0at content://com.android.providers.media.documents/root
+12-27 10:55:20.595   550  2154 D OomAdjuster: Not killing cached processes
+12-27 10:55:20.595   550  2154 W ProcessStats: Tracking association SourceState{6d2edec com.google.android.gms/10128 BTop #14286} whose proc state 2 is better than process ProcessState{12496e3 com.google.android.gms.persistent/10128 pkg=com.google.android.gms} proc state 9 (1030 skipped)
+12-27 10:55:20.670  8529  8643 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-27 10:55:20.670  8529  8643 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-27 10:55:20.793  3407  3407 I ProvidersCache: Updating roots due to change on user 0at content://com.android.providers.media.documents/root
+12-27 10:55:20.824  7019  7019 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-27 10:55:24.314  3407  3407 I ProvidersCache: Updating roots due to change on user 0at content://com.android.providers.media.documents/root
+12-27 10:55:24.619   919   919 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-27 10:55:24.628   919  1004 D EGL_emulation: app_time_stats: avg=4184.24ms min=51.74ms max=8316.74ms count=2
+12-27 10:55:24.973   178 10482 I keystore2: system/security/keystore2/src/watchdog.rs:319 - Watchdog thread idle -> terminating. Have a great day.
+12-27 10:55:25.158   550   649 D ActivityManager: freezing 2939 com.android.chrome
+12-27 10:55:25.159   550   649 D ActivityManager: freezing 3407 com.google.android.documentsui
+12-27 10:55:25.244   550   649 D ActivityManager: freezing 922 com.google.android.permissioncontroller
+12-27 10:55:25.476  1932  2672 I WorkerManager: dispose()
+12-27 10:55:25.476  1932  2672 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-27 10:55:25.841   550   570 W ActivityTaskManager: Launch timeout has expired, giving up wake lock!
+12-27 10:55:25.889   550   579 W ActivityManager: Process ProcessRecord{c9f4d93 10737:dev.tapnaut.samplecalls/u0a192} failed to attach
+12-27 10:55:25.890   550   568 D DisplayManagerService: Drop pending events for gone uid 10192
+12-27 10:55:29.437   550  2438 I ActivityManager: Killing 1944:com.google.android.youtube/u0a139 (adj 975): empty #17
+12-27 10:55:29.438   550  2438 I ActivityManager: Killing 1694:com.android.carrierdefaultapp/u0a105 (adj 985): empty #18
+12-27 10:55:29.438   550  2438 I ActivityManager: Killing 1350:com.google.android.cellbroadcastreceiver/u0a180 (adj 985): empty #19
+12-27 10:55:29.438   550  2438 I ActivityManager: Killing 2289:com.android.imsserviceentitlement/u0a117 (adj 995): empty #20
+12-27 10:55:29.438   550  2438 I ActivityManager: Killing 2132:com.google.android.contacts/u0a154 (adj 925): empty #21
+12-27 10:55:29.438   550  2438 I ActivityManager: Killing 6746:com.android.externalstorage/u0a85 (adj 999): empty #22
+12-27 10:55:29.438   550  2438 I ActivityManager: Killing 8007:com.android.settings/1000 (adj 999): empty #23
+12-27 10:55:29.438   550  2438 I ActivityManager: Killing 2285:android.process.media/u0a87 (adj 999): empty #24
+12-27 10:55:29.438   550  2438 I ActivityManager: Killing 1709:com.google.android.apps.wellbeing/u0a120 (adj 999): empty #25
+12-27 10:55:29.438   550  2438 I ActivityManager: Killing 4135:com.google.android.configupdater/u0a129 (adj 999): empty #26
+12-27 10:55:29.439   550  2438 I ActivityManager: Killing 4183:com.google.android.gm/u0a145 (adj 935): empty #27
+12-27 10:55:29.439   550  2438 I ActivityManager: Killing 2148:com.google.android.partnersetup/u0a124 (adj 935): empty #28
+12-27 10:55:29.439   550  2438 I ActivityManager: Killing 3259:com.google.android.tts/u0a148 (adj 945): empty #29
+12-27 10:55:29.439   550  2438 I ActivityManager: Killing 4674:com.google.android.marvin.talkback/u0a138 (adj 945): empty #30
+12-27 10:55:29.439   550  2438 I ActivityManager: Killing 6542:com.google.android.webview/u0a134 (adj 999): empty #31
+12-27 10:55:29.439   550  2438 I ActivityManager: Killing 2345:com.google.android.as.oss/u0a122 (adj 999): empty #32
+12-27 10:55:29.439   550  2438 I ActivityManager: Killing 3311:com.google.android.apps.wallpaper/u0a160 (adj 999): empty #33
+12-27 10:55:29.440   550  2438 I ActivityManager: Killing 3712:com.google.android.packageinstaller/u0a96 (adj 999): empty #34
+12-27 10:55:29.440   550  2438 I ActivityManager: Killing 2023:com.android.keychain/1000 (adj 999): empty #35
+12-27 10:55:29.440   550  2438 I ActivityManager: Killing 4668:com.google.android.healthconnect.controller/u0a183 (adj 999): empty #36
+12-27 10:55:29.441   550  2438 I ActivityManager: Killing 3776:com.android.traceur/u0a116 (adj 999): empty #37
+12-27 10:55:29.441   550  2438 I ActivityManager: Killing 4620:com.android.emergency/u0a165 (adj 999): empty #38
+12-27 10:55:29.441   550  2438 I ActivityManager: Killing 2562:com.android.providers.calendar/u0a89 (adj 999): empty #39
+12-27 10:55:29.441   550  2438 I ActivityManager: Killing 1867:com.google.android.devicelockcontroller/u0a179 (adj 999): empty #40
+12-27 10:55:29.441   550  2438 I ActivityManager: Killing 4070:com.android.dynsystem:dynsystem/1000 (adj 999): empty #41
+12-27 10:55:29.441   550  2438 I ActivityManager: Killing 4098:com.android.shell/2000 (adj 999): empty #42
+12-27 10:55:29.441   550  2438 I ActivityManager: Killing 3995:com.android.dynsystem/1000 (adj 999): empty #43
+12-27 10:55:29.441   550  2438 I ActivityManager: Killing 1976:com.android.managedprovisioning/u0a98 (adj 999): empty #44
+12-27 10:55:29.441   550  2438 I ActivityManager: Killing 3945:com.android.camera2/u0a144 (adj 999): empty #45
+12-27 10:55:29.441   550  2438 I ActivityManager: Killing 3862:com.google.android.onetimeinitializer/u0a125 (adj 999): empty #46
+12-27 10:55:29.441   550  2438 I ActivityManager: Killing 3472:com.google.android.webview:webview_service/u0a134 (adj 999): empty #47
+12-27 10:55:29.442   550  2438 I ActivityManager: Killing 2057:com.android.printspooler/u0a106 (adj 999): empty #48
+12-27 10:55:29.442   550  2438 I ActivityManager: Killing 1960:com.google.android.googlesdksetup/u0a159 (adj 999): empty #49
+12-27 10:55:29.442   550  2438 I ActivityManager: Killing 2500:com.android.localtransport/1000 (adj 999): empty #50
+12-27 10:55:29.442   550  2438 I ActivityManager: Killing 1419:com.android.cellbroadcastreceiver/u0a91 (adj 999): empty #51
+12-27 10:55:29.442   550  2438 I ActivityManager: Killing 1247:com.android.bluetooth/1002 (adj 999): empty #52
+12-27 10:55:29.442   550  2438 I ActivityManager: Killing 1559:com.android.carrierconfig/u0a163 (adj 999): empty #53
+12-27 10:55:29.447   550   581 I libprocessgroup: Successfully killed process cgroup uid 10139 pid 1944 in 0ms
+12-27 10:55:29.461   550   568 D DisplayManagerService: Drop pending events for gone uid 10105
+12-27 10:55:29.951     0     0 I binder  : undelivered transaction 710570, process died.
+12-27 10:55:29.952     0     0 I binder  : undelivered transaction 710666, process died.
+12-27 10:55:29.953     0     0 I binder  : undelivered transaction 712081, process died.
+12-27 10:55:29.955     0     0 I binder  : undelivered transaction 713095, process died.
+12-27 10:55:29.956     0     0 I binder  : undelivered transaction 713370, process died.
+12-27 10:55:29.958     0     0 I binder  : undelivered transaction 713502, process died.
+12-27 10:55:29.959     0     0 I binder  : undelivered transaction 724432, process died.
+12-27 10:55:29.962     0     0 I binder  : undelivered transaction 725475, process died.
+12-27 10:55:29.964     0     0 I binder  : undelivered transaction 727203, process died.
+12-27 10:55:29.965     0     0 I binder  : undelivered transaction 730366, process died.
+12-27 10:55:29.478   359   359 I Zygote  : Process 1709 exited due to signal 9 (Killed)
+12-27 10:55:29.478   359   359 I Zygote  : Process 2289 exited due to signal 9 (Killed)
+12-27 10:55:29.478   359   359 I Zygote  : Process 2057 exited due to signal 9 (Killed)
+12-27 10:55:29.484   550   568 D DisplayManagerService: Drop pending events for gone uid 10120
+12-27 10:55:29.485   359   359 I Zygote  : Process 2345 exited due to signal 9 (Killed)
+12-27 10:55:29.486   550   568 D DisplayManagerService: Drop pending events for gone uid 10122
+12-27 10:55:29.488   550   568 D DisplayManagerService: Drop pending events for gone uid 10106
+12-27 10:55:29.489   550   568 D DisplayManagerService: Drop pending events for gone uid 10117
+12-27 10:55:29.491   359   359 I Zygote  : Process 1694 exited due to signal 9 (Killed)
+12-27 10:55:29.491   359   359 I Zygote  : Process 6746 exited due to signal 9 (Killed)
+12-27 10:55:29.492   550   568 D DisplayManagerService: Drop pending events for gone uid 10085
+12-27 10:55:29.492   550  1019 I StatusBarManagerService: binder died for pkg=com.google.android.googlesdksetup
+12-27 10:55:29.493   550   568 D DisplayManagerService: Drop pending events for gone uid 10159
+12-27 10:55:29.493   359   359 I Zygote  : Process 1960 exited due to signal 9 (Killed)
+12-27 10:55:29.503   550   568 D DisplayManagerService: Drop pending events for gone uid 10096
+12-27 10:55:29.504   359   359 I Zygote  : Process 3712 exited due to signal 9 (Killed)
+12-27 10:55:29.504   359   359 I Zygote  : Process 8007 exited due to signal 9 (Killed)
+12-27 10:55:29.508   359   359 I Zygote  : Process 2023 exited due to signal 9 (Killed)
+12-27 10:55:29.512   550   568 D DisplayManagerService: Drop pending events for gone uid 10138
+12-27 10:55:29.513   359   359 I Zygote  : Process 4674 exited due to signal 9 (Killed)
+12-27 10:55:29.517   550   568 D DisplayManagerService: Drop pending events for gone uid 10165
+12-27 10:55:29.518   359   359 I Zygote  : Process 4620 exited due to signal 9 (Killed)
+12-27 10:55:29.519   359   359 I Zygote  : Process 4070 exited due to signal 9 (Killed)
+12-27 10:55:29.521   359   359 I Zygote  : Process 1867 exited due to signal 9 (Killed)
+12-27 10:55:29.522   550   568 D DisplayManagerService: Drop pending events for gone uid 10179
+12-27 10:55:29.522   359   359 I Zygote  : Process 4135 exited due to signal 9 (Killed)
+12-27 10:55:29.523   550   568 D DisplayManagerService: Drop pending events for gone uid 10129
+12-27 10:55:29.524   359   359 I Zygote  : Process 1976 exited due to signal 9 (Killed)
+12-27 10:55:29.524   359   359 I Zygote  : Process 4183 exited due to signal 9 (Killed)
+12-27 10:55:29.524   550   568 D DisplayManagerService: Drop pending events for gone uid 10145
+12-27 10:55:29.524   359   359 I Zygote  : Process 1419 exited due to signal 9 (Killed)
+12-27 10:55:29.524   550   568 D DisplayManagerService: Drop pending events for gone uid 10098
+12-27 10:55:29.525   359   359 I Zygote  : Process 4668 exited due to signal 9 (Killed)
+12-27 10:55:29.526   550   568 D DisplayManagerService: Drop pending events for gone uid 10091
+12-27 10:55:29.526   359   359 I Zygote  : Process 2562 exited due to signal 9 (Killed)
+12-27 10:55:29.526   550   568 D DisplayManagerService: Drop pending events for gone uid 10089
+12-27 10:55:29.527   550   568 D DisplayManagerService: Drop pending events for gone uid 10183
+12-27 10:55:29.527   359   359 I Zygote  : Process 2500 exited due to signal 9 (Killed)
+12-27 10:55:29.527   359   359 I Zygote  : Process 3995 exited due to signal 9 (Killed)
+12-27 10:55:29.528   359   359 I Zygote  : Process 3311 exited due to signal 9 (Killed)
+12-27 10:55:29.528   550   568 D DisplayManagerService: Drop pending events for gone uid 10160
+12-27 10:55:29.529   359   359 I Zygote  : Process 1247 exited due to signal 9 (Killed)
+12-27 10:55:29.532   359   359 I Zygote  : Process 3945 exited due to signal 9 (Killed)
+12-27 10:55:29.532   550   568 D DisplayManagerService: Drop pending events for gone uid 10144
+12-27 10:55:29.534   359   359 I Zygote  : Process 2132 exited due to signal 9 (Killed)
+12-27 10:55:29.534   359   359 I Zygote  : Process 6542 exited due to signal 9 (Killed)
+12-27 10:55:29.534   359   359 I Zygote  : Process 3862 exited due to signal 9 (Killed)
+12-27 10:55:29.535   359   359 I Zygote  : Process 3259 exited due to signal 9 (Killed)
+12-27 10:55:29.535   550   568 D DisplayManagerService: Drop pending events for gone uid 10148
+12-27 10:55:29.536   359   359 I Zygote  : Process 2148 exited due to signal 9 (Killed)
+12-27 10:55:29.537   550   568 D DisplayManagerService: Drop pending events for gone uid 10154
+12-27 10:55:29.537   359   359 I Zygote  : Process 3776 exited due to signal 9 (Killed)
+12-27 10:55:29.537   550   568 D DisplayManagerService: Drop pending events for gone uid 10125
+12-27 10:55:29.538   359   359 I Zygote  : Process 3472 exited due to signal 9 (Killed)
+12-27 10:55:29.538   359   359 I Zygote  : Process 1559 exited due to signal 9 (Killed)
+12-27 10:55:29.538   359   359 I Zygote  : Process 2285 exited due to signal 9 (Killed)
+12-27 10:55:29.539  6927  6927 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.phenotype.service.START pkg=com.google.android.gms }
+12-27 10:55:29.539   550   568 D DisplayManagerService: Drop pending events for gone uid 10124
+12-27 10:55:29.539   550   568 D DisplayManagerService: Drop pending events for gone uid 10116
+12-27 10:55:29.540   550   568 D DisplayManagerService: Drop pending events for gone uid 10087
+12-27 10:55:29.541   359   359 I Zygote  : Process 1350 exited due to signal 9 (Killed)
+12-27 10:55:29.542   550   568 D DisplayManagerService: Drop pending events for gone uid 10134
+12-27 10:55:29.542   359   359 I Zygote  : Process 4098 exited due to signal 9 (Killed)
+12-27 10:55:29.544   550  2126 I MediaSessionStack: removeSession | record: com.google.android.youtube/YouTube playerlib (userId=0)
+12-27 10:55:29.544   550   849 D ConnectivityService: releasing NetworkRequest [ REQUEST id=43, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10139 RequestorUid: 10139 RequestorPkg: com.google.android.youtube UnderlyingNetworks: Null] ] (release request)
+12-27 10:55:29.544   359   359 I Zygote  : Process 1944 exited due to signal 9 (Killed)
+12-27 10:55:29.544   550   849 D ConnectivityService: releasing NetworkRequest [ REQUEST id=45, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10139 RequestorUid: 10139 RequestorPkg: com.google.android.youtube UnderlyingNetworks: Null] ] (release request)
+12-27 10:55:29.544   550   849 D ConnectivityService: releasing NetworkRequest [ REQUEST id=47, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10139 RequestorUid: 10139 RequestorPkg: com.google.android.youtube UnderlyingNetworks: Null] ] (release request)
+12-27 10:55:29.544   550   849 D ConnectivityService: releasing NetworkRequest [ REQUEST id=53, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10139 RequestorUid: 10139 RequestorPkg: com.google.android.youtube UnderlyingNetworks: Null] ] (release request)
+12-27 10:55:29.545   550   568 D DisplayManagerService: Drop pending events for gone uid 10163
+12-27 10:55:29.545   550   568 D DisplayManagerService: Drop pending events for gone uid 10180
+12-27 10:55:29.546   550   581 I libprocessgroup: Successfully killed process cgroup uid 10105 pid 1694 in 0ms
+12-27 10:55:29.546   550   581 I libprocessgroup: Successfully killed process cgroup uid 10180 pid 1350 in 0ms
+12-27 10:55:29.546   550   581 I libprocessgroup: Successfully killed process cgroup uid 10117 pid 2289 in 0ms
+12-27 10:55:29.546   550   581 I libprocessgroup: Successfully killed process cgroup uid 10154 pid 2132 in 0ms
+12-27 10:55:29.546   550   581 I libprocessgroup: Successfully killed process cgroup uid 10085 pid 6746 in 0ms
+12-27 10:55:29.546   550   581 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 8007 in 0ms
+12-27 10:55:29.546  8529  8529 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-27 10:55:29.546   550   581 I libprocessgroup: Successfully killed process cgroup uid 10087 pid 2285 in 0ms
+12-27 10:55:29.546   550   581 I libprocessgroup: Successfully killed process cgroup uid 10120 pid 1709 in 0ms
+12-27 10:55:29.547   550   581 I libprocessgroup: Successfully killed process cgroup uid 10129 pid 4135 in 0ms
+12-27 10:55:29.547  8529  8529 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-27 10:55:29.547   550   581 I libprocessgroup: Successfully killed process cgroup uid 10145 pid 4183 in 0ms
+12-27 10:55:29.547   550   581 I libprocessgroup: Successfully killed process cgroup uid 10124 pid 2148 in 0ms
+12-27 10:55:29.547   550   581 I libprocessgroup: Successfully killed process cgroup uid 10148 pid 3259 in 0ms
+12-27 10:55:29.547   550   581 I libprocessgroup: Successfully killed process cgroup uid 10138 pid 4674 in 0ms
+12-27 10:55:29.547   550   581 I libprocessgroup: Successfully killed process cgroup uid 10134 pid 6542 in 0ms
+12-27 10:55:29.548   550  2440 D ActivityManager: sync unfroze 2939 com.android.chrome for 5
+12-27 10:55:29.548  8529  8529 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+12-27 10:55:29.548  8529  8529 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=57689, actions=2409991, custom actions=[Action:mName='Rewind 10 seconds, mIcon=2131234345, mExtras=null, Action:mName='Fast forward 30 second, mIcon=2131234125, mExtras=null, Action:mName='Skip to next episode, mIcon=2131234405, mExtras=null], active item id=-1, error=null}
+12-27 10:55:29.548  8529  8529 D AvrcpTargetJni: sendMediaUpdateNative
+12-27 10:55:29.548  8529  8529 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=0 :  queue=0
+12-27 10:55:29.548   550   581 I libprocessgroup: Successfully killed process cgroup uid 10122 pid 2345 in 0ms
+12-27 10:55:29.548  8529  8529 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-27 10:55:29.548  8529  8529 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-27 10:55:29.548   550   568 D DisplayManagerService: Drop pending events for gone uid 10139
+12-27 10:55:29.548   550   581 I libprocessgroup: Successfully killed process cgroup uid 10160 pid 3311 in 0ms
+12-27 10:55:29.548   550   581 I libprocessgroup: Successfully killed process cgroup uid 10096 pid 3712 in 0ms
+12-27 10:55:29.549   550   581 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 2023 in 0ms
+12-27 10:55:29.549   550   581 I libprocessgroup: Successfully killed process cgroup uid 10183 pid 4668 in 0ms
+12-27 10:55:29.549  8529  8529 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+12-27 10:55:29.549   550   581 I libprocessgroup: Successfully killed process cgroup uid 10116 pid 3776 in 0ms
+12-27 10:55:29.549  8529  8529 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=57689, actions=2409991, custom actions=[Action:mName='Rewind 10 seconds, mIcon=2131234345, mExtras=null, Action:mName='Fast forward 30 second, mIcon=2131234125, mExtras=null, Action:mName='Skip to next episode, mIcon=2131234405, mExtras=null], active item id=-1, error=null}
+12-27 10:55:29.549   550   581 I libprocessgroup: Successfully killed process cgroup uid 10165 pid 4620 in 0ms
+12-27 10:55:29.549   550   581 I libprocessgroup: Successfully killed process cgroup uid 10089 pid 2562 in 0ms
+12-27 10:55:29.549   550   581 I libprocessgroup: Successfully killed process cgroup uid 10179 pid 1867 in 0ms
+12-27 10:55:29.549   550   581 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 4070 in 0ms
+12-27 10:55:29.550   550   581 I libprocessgroup: Successfully killed process cgroup uid 2000 pid 4098 in 0ms
+12-27 10:55:29.550   550   581 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 3995 in 0ms
+12-27 10:55:29.550   550   581 I libprocessgroup: Successfully killed process cgroup uid 10098 pid 1976 in 0ms
+12-27 10:55:29.550   550   581 I libprocessgroup: Successfully killed process cgroup uid 10144 pid 3945 in 0ms
+12-27 10:55:29.550   550   581 I libprocessgroup: Successfully killed process cgroup uid 10125 pid 3862 in 0ms
+12-27 10:55:29.550   550   581 I libprocessgroup: Successfully killed process cgroup uid 10134 pid 3472 in 0ms
+12-27 10:55:29.550   550   581 I libprocessgroup: Successfully killed process cgroup uid 10106 pid 2057 in 0ms
+12-27 10:55:29.550   550   581 I libprocessgroup: Successfully killed process cgroup uid 10159 pid 1960 in 0ms
+12-27 10:55:29.550   550   581 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 2500 in 0ms
+12-27 10:55:29.550   550   581 I libprocessgroup: Successfully killed process cgroup uid 10091 pid 1419 in 0ms
+12-27 10:55:29.550   550   581 I libprocessgroup: Successfully killed process cgroup uid 1002 pid 1247 in 0ms
+12-27 10:55:29.550   550   581 I libprocessgroup: Successfully killed process cgroup uid 10163 pid 1559 in 0ms
+12-27 10:55:29.551   550   568 D DisplayManagerService: Drop pending events for gone uid 2000
+12-27 10:55:29.552  8529  8529 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-27 10:55:29.552  8529  8529 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-27 10:55:29.552   494  2868 I ResourceManagerMetrics: pushConcurrentUsageReport: Concurrent Codec Usage Report for the Process[pid(5156): uid(2000)] is Peak { VideoEnc[ SW: 1 ] } Peak Pixels: 2592000
+12-27 10:55:29.552  8529  8529 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-27 10:55:29.552   494  2868 I ResourceManagerMetrics: pushConcurrentUsageReport: Concurrent Codec Usage Report for the Process[pid(5772): uid(2000)] is Peak { VideoEnc[ SW: 1 ] } Peak Pixels: 2592000
+12-27 10:55:29.552   494  2868 I ResourceManagerMetrics: pushConcurrentUsageReport: Concurrent Codec Usage Report for the Process[pid(7109): uid(2000)] is Peak { VideoEnc[ SW: 1 ] } Peak Pixels: 2592000
+12-27 10:55:29.552   494  2868 I ResourceManagerMetrics: pushConcurrentUsageReport: Concurrent Codec Usage Report for the Process[pid(8358): uid(2000)] is Peak { VideoEnc[ SW: 1 ] } Peak Pixels: 2592000
+12-27 10:55:29.552   494  2868 I ResourceManagerMetrics: pushConcurrentUsageReport: Concurrent Codec Usage Report for the Process[pid(9148): uid(2000)] is Peak { VideoEnc[ SW: 1 ] } Peak Pixels: 2592000
+12-27 10:55:29.552   494  2868 I ResourceManagerMetrics: pushConcurrentUsageReport: Concurrent Codec Usage Report for the Process[pid(9358): uid(2000)] is Peak { VideoEnc[ SW: 1 ] } Peak Pixels: 2592000
+12-27 10:55:29.552   494  2868 I ResourceManagerMetrics: pushConcurrentUsageReport: Concurrent Codec Usage Report for the Process[pid(9592): uid(2000)] is Peak { VideoEnc[ SW: 1 ] } Peak Pixels: 2592000
+12-27 10:55:29.552   494  2868 I ResourceManagerMetrics: pushConcurrentUsageReport: Concurrent Codec Usage Report for the Process[pid(10100): uid(2000)] is Peak { VideoEnc[ SW: 1 ] } Peak Pixels: 2592000
+12-27 10:55:29.552   494  2868 I ResourceManagerMetrics: pushConcurrentUsageReport: Concurrent Codec Usage Report for the Process[pid(10292): uid(2000)] is Peak { VideoEnc[ SW: 1 ] } Peak Pixels: 2592000
+12-27 10:55:29.552   494  2868 I ResourceManagerMetrics: pushConcurrentUsageReport: Concurrent Codec Usage Report for the Process[pid(10616): uid(2000)] is Peak { VideoEnc[ SW: 1 ] } Peak Pixels: 2592000
+12-27 10:55:32.177   550   649 D ActivityManager: freezing 7019 com.google.android.gms
+12-27 10:55:33.978  1676  2742 I PhenotypeProcessReaper: Memory state is: 200
+12-27 10:55:34.618   919   919 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-27 10:55:35.460  1932  1932 E A       : disposing SearchServiceClient after timeout []
+12-27 10:55:39.584   550   649 D ActivityManager: freezing 2939 com.android.chrome
+12-27 10:55:44.618   919   919 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-27 10:55:54.619   919   919 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-27 10:56:00.077     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+12-27 10:56:00.031   919  1004 D EGL_emulation: app_time_stats: avg=35402.56ms min=35402.56ms max=35402.56ms count=1
+12-27 10:56:00.031  1777  2137 I AiAiEcho: Predicting[0]: 
+12-27 10:56:00.032  1777  2137 I AiAiEcho: EchoTargets: 
+12-27 10:56:00.032  1777  2137 I AiAiEcho: Filtered by AiAi flag check: 
+12-27 10:56:00.032  1777  2137 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-27 10:56:00.032  1777  2137 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-27 10:56:00.041   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-27 10:56:04.618   919   919 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-27 10:56:05.334   550  2440 W ProcessStats: Tracking association SourceState{e92810d com.google.android.googlequicksearchbox:interactor/10132 BTop #14351} whose proc state 2 is better than process ProcessState{12496e3 com.google.android.gms.persistent/10128 pkg=com.google.android.gms} proc state 9 (581 skipped)
+12-27 10:56:05.335  8529  8643 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-27 10:56:05.335  8529  8643 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-27 10:56:06.517  5235  5311 W TimedProcessReaper: Memory state is: 125
+12-27 10:56:08.969   550   641 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10193; state: ENABLED
+12-27 10:56:08.969   550   641 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10193; state: ENABLED
+12-27 10:56:11.327   919   919 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-27 10:56:14.617   919   919 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-27 10:56:16.344     0     0 W binder_debug: 481 callbacks suppressed
+12-27 10:56:16.344     0     0 I binder  : release 10734:10734 transaction 870130 out, still active
+12-27 10:56:16.347     0     0 I binder  : undelivered TRANSACTION_COMPLETE
+12-27 10:56:16.405     0     0 I logd    : logdr: UID=2000 GID=2000 PID=10769 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:56:15.971  1789  3069 W MediaProvider: isAppCloneUserPair for user 0: false
+12-27 10:56:15.975 10772 10772 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-27 10:56:15.977 10772 10777 D CCodec  : allocate(c2.android.avc.encoder)
+12-27 10:56:15.978 10772 10777 I Codec2Client: Available Codec2 services: "default" "software"
+12-27 10:56:15.979 10772 10777 I CCodec  : setting up 'default' as default (vendor) store
+12-27 10:56:15.982   500   500 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--004) for field values of struct #Param::CoreIndex(F-12004)
+12-27 10:56:15.982   500   500 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+12-27 10:56:15.982   500   500 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--004) for field values of struct #Param::CoreIndex(F-12004)
+12-27 10:56:15.982   500   500 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+12-27 10:56:15.984 10772 10777 I CCodec  : Created component [c2.android.avc.encoder]
+12-27 10:56:15.984 10772 10777 D CCodecConfig: read media type: video/avc
+12-27 10:56:15.985 10772 10777 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-27 10:56:15.985 10772 10777 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-27 10:56:15.985 10772 10777 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-27 10:56:15.985 10772 10777 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-27 10:56:15.985 10772 10777 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-27 10:56:15.985 10772 10777 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-27 10:56:15.985 10772 10777 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-27 10:56:15.986 10772 10777 D ReflectedParamUpdater: ignored struct field coding.gop.values
+12-27 10:56:15.986 10772 10777 D ReflectedParamUpdater: ignored struct field coding.qp.values
+12-27 10:56:15.986 10772 10777 D CCodecConfig: ignoring local param raw.color (0xc2001809) as it is already supported
+12-27 10:56:15.986 10772 10777 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-27 10:56:15.987 10772 10777 D CCodecConfig: c2 config diff is Dict {
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::i32 coded.average-qp.value = 0
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::float coded.frame-rate.value = 1
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::u32 coded.picture-type.value = 0
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::u32 coded.pl.level = 20492
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::u32 coded.pl.profile = 20481
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 0
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 0
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::u32 coded.vui.color.range = 0
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 0
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::u32 coding.intra-refresh.mode = 0
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::float coding.intra-refresh.period = 0
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::u32 coding.request-sync-frame.value = 0
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::i64 coding.sync-frame-interval.value = 1000000
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   string input.media-type.value = "video/raw"
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   string output.media-type.value = "video/avc"
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::u32 raw.color.matrix = 0
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::u32 raw.color.primaries = 0
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::u32 raw.color.range = 0
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::u32 raw.color.transfer = 0
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::u32 raw.size.height = 16
+12-27 10:56:15.987 10772 10777 D CCodecConfig:   c2::u32 raw.size.width = 16
+12-27 10:56:15.987 10772 10777 D CCodecConfig: }
+12-27 10:56:15.987 10772 10777 W ColorUtils: expected specified color aspects (0:0:0:0)
+12-27 10:56:15.990 10772 10772 D CodecSeeding: Seed: codec c2.android.avc.encoder, mediatype video/avc, overrideable 1
+12-27 10:56:15.990 10772 10772 D CodecProperties: setTuningValue(vq-target-bpp,0)
+12-27 10:56:15.990 10772 10772 D CodecProperties: setTuningValue(vq-target-bpp-1080p,1.90)
+12-27 10:56:15.990 10772 10772 D CodecProperties: setTuningValue(vq-target-bpp-720p,2.25)
+12-27 10:56:15.990 10772 10772 D CodecProperties: setTuningValue(vq-target-bpp-540p,2.65)
+12-27 10:56:15.990 10772 10772 D CodecProperties: setTuningValue(vq-target-bpp-480p,3.00)
+12-27 10:56:15.990 10772 10772 D CodecProperties: setTuningValue(vq-target-bpp-320x240,0)
+12-27 10:56:15.990 10772 10772 D CodecProperties: setTuningValue(vq-target-qpmax,-1)
+12-27 10:56:15.990 10772 10772 D CodecProperties: setTuningValue(vq-target-qpmax-1080p,45)
+12-27 10:56:15.990 10772 10772 D CodecProperties: setTuningValue(vq-target-qpmax-720p,43)
+12-27 10:56:15.990 10772 10772 D CodecProperties: setTuningValue(vq-target-qpmax-540p,42)
+12-27 10:56:15.990 10772 10772 D CodecProperties: setTuningValue(vq-target-qpmax-480p,38)
+12-27 10:56:15.990 10772 10772 D CodecProperties: setTuningValue(vq-bitrate-phaseout,1.75)
+12-27 10:56:15.990 10772 10772 D CodecProperties: setTuningValue(vq-boost-missing-qp,0.20)
+12-27 10:56:15.990 10772 10772 D CodecProperties: setFeatureValue(intra-refresh,0)
+12-27 10:56:15.990 10772 10772 D CodecProperties: setFeatureValue(qp-bounds,0)
+12-27 10:56:15.990 10772 10772 D CodecProperties: setFeatureValue(_vq_eligible.device,1)
+12-27 10:56:15.991 10772 10772 D CodecProperties: setFeatureValue(_quality.target,1)
+12-27 10:56:15.991 10772 10772 D CodecSeeding: Seed: codec c2.android.avc.encoder, mediatype video/avc, overrideable 0
+12-27 10:56:15.991 10772 10772 D VQApply : minquality: 1080x2400 outside of shaping range
+12-27 10:56:15.991 10772 10772 D MediaCodec: shapeMediaFormat: deltas(1): AMessage(what = 0x00000000) = {
+12-27 10:56:15.991 10772 10772 D MediaCodec:     int32_t android._encoding-quality-level = 0
+12-27 10:56:15.991 10772 10772 D MediaCodec:   }
+12-27 10:56:15.991 10772 10776 D MediaCodec: flushMediametrics
+12-27 10:56:15.991 10772 10777 D CCodec  : [c2.android.avc.encoder] buffers are bound to CCodec for this session
+12-27 10:56:15.991 10772 10777 D CCodecConfig: no c2 equivalents for color-format
+12-27 10:56:15.991 10772 10777 D CCodecConfig: no c2 equivalents for max-bframes
+12-27 10:56:15.991 10772 10777 D CCodecConfig: no c2 equivalents for flags
+12-27 10:56:15.991 10772 10777 D CCodecConfig: no c2 equivalents for encoder
+12-27 10:56:15.991 10772 10777 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 20000000
+12-27 10:56:15.991 10772 10777 D CCodecConfig:   c2::float coded.frame-rate.value = 60
+12-27 10:56:15.991 10772 10777 D CCodecConfig:   c2::i64 coding.sync-frame-interval.value = 10000000
+12-27 10:56:15.991 10772 10777 D CCodecConfig:   c2::u32 raw.size.height = 2400
+12-27 10:56:15.991 10772 10777 D CCodecConfig:   c2::u32 raw.size.width = 1080
+12-27 10:56:15.991 10772 10777 W ColorUtils: expected specified color aspects (0:0:0:0)
+12-27 10:56:15.991 10772 10777 D CCodec  : encoding statistics level = 0
+12-27 10:56:15.991 10772 10777 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-27 10:56:15.991 10772 10777 D CCodec  :   Rect crop(0, 0, 1079, 2399)
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t color-standard = 0
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t color-range = 0
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t color-transfer = 0
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t frame-rate = 60
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t height = 2400
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t intra-refresh-period = 0
+12-27 10:56:15.991 10772 10777 D CCodec  :   string mime = "video/raw"
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t video-qp-average = 0
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t width = 1080
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t android._dataspace = 0
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t using-sw-read-often = 1
+12-27 10:56:15.991 10772 10777 D CCodec  :   int64_t android._C2MemoryUsage = 1
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t color-format = 2130708361
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t android._color-format = 2130708361
+12-27 10:56:15.991 10772 10777 D CCodec  : }
+12-27 10:56:15.991 10772 10777 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t bitrate = 20000000
+12-27 10:56:15.991 10772 10777 D CCodec  :   Rect crop(0, 0, 1079, 2399)
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t color-standard = 0
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t color-range = 0
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t color-transfer = 0
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t frame-rate = 60
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t height = 2400
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t intra-refresh-period = 0
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t level = 4096
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t max-bitrate = 20000000
+12-27 10:56:15.991 10772 10777 D CCodec  :   string mime = "video/avc"
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t profile = 65536
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t video-qp-average = 0
+12-27 10:56:15.991 10772 10777 D CCodec  :   int32_t width = 1080
+12-27 10:56:15.991 10772 10777 D CCodec  : }
+12-27 10:56:15.991 10772 10777 I CCodecConfig: query failed after returning 13 values (BAD_INDEX)
+12-27 10:56:15.992 10772 10777 D CCodecConfig: c2 config diff is   c2::u32 coded.pl.level = 20494
+12-27 10:56:15.992 10772 10777 W ColorUtils: expected specified color aspects (0:0:0:0)
+12-27 10:56:15.992 10772 10777 D CCodec  : input format changed to AMessage(what = 0x00000000) = {
+12-27 10:56:15.992 10772 10777 D CCodec  :   Rect crop(0, 0, 1079, 2399)
+12-27 10:56:15.992 10772 10777 D CCodec  :   int32_t color-standard = 1
+12-27 10:56:15.992 10772 10777 D CCodec  :   int32_t color-range = 2
+12-27 10:56:15.992 10772 10777 D CCodec  :   int32_t color-transfer = 3
+12-27 10:56:15.992 10772 10777 D CCodec  :   int32_t frame-rate = 60
+12-27 10:56:15.992 10772 10777 D CCodec  :   int32_t height = 2400
+12-27 10:56:15.992 10772 10777 D CCodec  :   int32_t intra-refresh-period = 0
+12-27 10:56:15.992 10772 10777 D CCodec  :   string mime = "video/raw"
+12-27 10:56:15.992 10772 10777 D CCodec  :   int32_t video-qp-average = 0
+12-27 10:56:15.992 10772 10777 D CCodec  :   int32_t width = 1080
+12-27 10:56:15.992 10772 10777 D CCodec  :   int32_t android._dataspace = 260
+12-27 10:56:15.992 10772 10777 D CCodec  :   int32_t using-sw-read-often = 1
+12-27 10:56:15.992 10772 10777 D CCodec  :   int64_t android._C2MemoryUsage = 1
+12-27 10:56:15.992 10772 10777 D CCodec  :   int32_t color-format = 2130708361
+12-27 10:56:15.992 10772 10777 D CCodec  :   int32_t android._color-format = 2130708361
+12-27 10:56:15.992 10772 10777 D CCodec  : }
+12-27 10:56:15.992 10772 10777 D GraphicBufferSource: setting dataspace: 0x104, acquired=0
+12-27 10:56:15.992 10772 10777 D CCodec  : ISConfig not changed
+12-27 10:56:15.993 10772 10777 W Codec2Client: query -- param skipped: index = 1342179345.
+12-27 10:56:15.993 10772 10777 W Codec2Client: query -- param skipped: index = 2415921170.
+12-27 10:56:15.993 10772 10777 D CCodecBufferChannel: [c2.android.avc.encoder#52] Using basic input block pool with poolID 1 => got 1 - OK (0)
+12-27 10:56:15.993 10772 10777 D C2Store : Using DMABUF Heaps
+12-27 10:56:15.993 10772 10777 I CCodecBufferChannel: [c2.android.avc.encoder#52] Created output block pool with allocatorID 16 => poolID 41 - OK
+12-27 10:56:15.993 10772 10777 D CCodecBufferChannel: [c2.android.avc.encoder#52] Configured output block pool ids 41 => OK
+12-27 10:56:15.994   494  2868 W ResourceManagerService: Ignoring request to add new resource entry with value <= 0
+12-27 10:56:15.998  1789  5172 I MediaProvider: Deleted 0 0 0 1 0 0 0 items on external_primary due to com.android.shell
+12-27 10:56:16.000   550  1904 D ActivityManager: sync unfroze 7019 com.google.android.gms for 6
+12-27 10:56:16.000   550  1904 W ProcessStats: Tracking association SourceState{6d2edec com.google.android.gms/10128 ImpBg #14352} whose proc state 6 is better than process ProcessState{12496e3 com.google.android.gms.persistent/10128 pkg=com.google.android.gms} proc state 9 (11 skipped)
+12-27 10:56:16.001  1789  2240 W MediaProvider: isAppCloneUserPair for user 0: false
+12-27 10:56:16.006 10772 10772 D MPEG4Writer: PreAllocation enabled
+12-27 10:56:16.007   423   423 W SurfaceFlinger: Invalid layer stack -1
+12-27 10:56:16.008  6927 10452 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 689 [CONTEXT service_id=218 ]
+12-27 10:56:16.506     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-27 10:56:16.025   156   156 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-27 10:56:16.028 10772 10775 I Gralloc4: mapper 4.x is not supported
+12-27 10:56:16.057  7019 10786 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
+12-27 10:56:16.059 10772 10785 D GraphicBufferSource: got buffer with new dataSpace #104
+12-27 10:56:16.059 10772 10785 D C2OMXNode: dataspace changed to 0x104 pixel format: 0x1
+12-27 10:56:16.060   156   156 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-27 10:56:16.062   500 10782 D SimpleC2Component: Using output block pool with poolID 41 => got 41 - 0
+12-27 10:56:16.063   500 10782 D SimpleC2Component: applied 2 configUpdates => BAD_INDEX (6)
+12-27 10:56:16.063   500 10782 D C2SoftAvcEnc: Params width 1080 height 2400 level 50 colorFormat 0 bframes 0
+12-27 10:56:16.076  6927  6927 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-27 10:56:16.077  6927  6927 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-27 10:56:16.091  6927  9940 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 97 uptime_millis: 97 exec_start_elapsed_seconds: 689 [CONTEXT service_id=218 ]
+12-27 10:56:16.104   500 10782 E C2SoftAvcEnc: Unable to set air params = 0x1ad
+12-27 10:56:16.175 10772 10777 D CCodecConfig: c2 config diff is   Buffer coded.init-data.value = {
+12-27 10:56:16.175 10772 10777 D CCodecConfig:     00000000:  00 00 00 01 67 42 c0 32  8d 68 04 40 12 de 5e 42  ....gB.2.h.@..^B
+12-27 10:56:16.175 10772 10777 D CCodecConfig:     00000010:  02 02 02 0f 08 84 6a 00  00 00 01 68 ce 01 a8 35  ......j....h...5
+12-27 10:56:16.175 10772 10777 D CCodecConfig:     00000020:  c8                                                .
+12-27 10:56:16.175 10772 10777 D CCodecConfig:   }
+12-27 10:56:16.176 10772 10772 D MPEG4Writer: fpathconf _PC_FILESIZEBITS:64
+12-27 10:56:16.176 10772 10772 D MPEG4Writer: File size limit set to 4503599627370495 bytes implicitly
+12-27 10:56:16.176 10772 10772 D MPEG4Writer: MP4WtrCtrlHlpLooper Started
+12-27 10:56:16.176 10772 10772 I MPEG4Writer: limits: 4503599627370495/0 bytes/us, bit rate: -1 bps and the estimated moov size 3192 bytes
+12-27 10:56:16.178 10772 10793 I MPEG4Writer: setStartTimestampUs: 689475103
+12-27 10:56:16.178 10772 10793 I MPEG4Writer: Earliest track starting time: 689475103
+12-27 10:56:17.344     0     0 I init    : Untracked pid 10734 received signal 1
+12-27 10:56:17.346     0     0 I init    : Untracked pid 10734 did not have an associated service entry and will not be reaped
+12-27 10:56:16.922 10543 10562 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10193; state: ENABLED
+12-27 10:56:20.420  8529  8643 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-27 10:56:20.420  8529  8643 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-27 10:56:20.994   500   917 D BufferPoolAccessor2.0: bufferpool2 0x7e0562235f38 : 1(3888000 size) total buffers - 0(0 size) used buffers - 0/1 (recycle/alloc) - 1/1 (fetch/transfer)
+12-27 10:56:20.995   500   917 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-27 10:56:21.030  1789  2058 D PickerSyncController: syncAllMedia
+12-27 10:56:21.030  1789  2058 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+12-27 10:56:21.030  1789  2058 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+12-27 10:56:21.031  1789  2058 D PickerSyncController:    Latest ID/Gen=1407:fa5b11b2-b420-4c53-925d-665cb21cf951:external_primary/190
+12-27 10:56:21.031  1789  2058 D PickerSyncController:    Cached ID/Gen=1407:fa5b11b2-b420-4c53-925d-665cb21cf951:external_primary/180
+12-27 10:56:21.031  1789  2058 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=180, latest=Bundle[{last_media_sync_generation=190, media_collection_id=1407:fa5b11b2-b420-4c53-925d-665cb21cf951:external_primary}]}
+12-27 10:56:21.031  1789  2058 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+12-27 10:56:21.032  1789  2058 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=180}]. Result count: 0. Cursor count: 0
+12-27 10:56:21.032  1789  2058 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+12-27 10:56:21.032  1789  2058 W PickerDbFacade: Unable to promote cloud media with localId: 1000000019
+12-27 10:56:21.032  1789  2058 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=180}]. Result count: 0. Cursor count: 1
+12-27 10:56:21.032  1789  2058 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+12-27 10:56:21.032  1789  2058 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+12-27 10:56:21.032  1789  2058 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+12-27 10:56:21.033  1789  2058 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+12-27 10:56:21.033  1789  2058 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+12-27 10:56:21.033  1789  2058 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+12-27 10:56:21.033  1789  2058 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+12-27 10:56:21.033  1789  2058 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+12-27 10:56:21.033  1789  2058 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+12-27 10:56:21.033  1789  2058 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+12-27 10:56:22.126   550   641 W DeviceIdleController: motion timeout went off and device isn't stationary
+12-27 10:56:22.162   550  1904 D ActivityManager: sync unfroze 1603 android.process.acore for 7
+12-27 10:56:22.169  7019 10808 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-27 10:56:22.185  7019 10808 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+12-27 10:56:22.191  7019 10808 I GmsDebugLogger: [73] 1801
+12-27 10:56:22.192  7019 10808 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-27 10:56:22.193  7019 10808 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-27 10:56:22.194  7019 10808 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-27 10:56:22.195  7019 10808 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-27 10:56:22.195  7019 10807 W Vision  : Request for optional module download of ocr failed. Request again.
+12-27 10:56:22.196  7019 10807 W Vision  : Would have logged:
+12-27 10:56:22.196  7019 10807 W Vision  : # dsae@37884fe7
+12-27 10:56:22.196  7019 10807 I Vision  : Schedule retrying download ocr at 695612 with backoff 320 seconds
+12-27 10:56:23.351   919   919 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-27 10:56:24.617   919   919 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-27 10:56:29.208   550  1904 W ProcessStats: Tracking association SourceState{13c883e com.google.android.gms/10128 Service #14398} whose proc state 8 is better than process ProcessState{12496e3 com.google.android.gms.persistent/10128 pkg=com.google.android.gms} proc state 9 (333 skipped)
+12-27 10:56:31.105  6927  6927 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-27 10:56:34.618   919   919 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-27 10:56:39.212   550   649 D ActivityManager: freezing 7019 com.google.android.gms
+12-27 10:56:44.618   919   919 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-27 10:56:54.618   919   919 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-27 10:56:57.978  6927  9940 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1291394]
+12-27 10:56:57.979  6927  9940 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1291395]
+12-27 10:56:57.980   550  2440 W ProcessStats: Tracking association SourceState{c253ad3 com.google.android.inputmethod.latin/10142 ImpBg #14405} whose proc state 6 is better than process ProcessState{12496e3 com.google.android.gms.persistent/10128 pkg=com.google.android.gms} proc state 9 (41 skipped)
+12-27 10:56:57.982  6927  6927 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-27 10:56:57.982  6927  6927 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-27 10:56:59.416   919   919 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-27 10:57:00.077     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+12-27 10:57:00.030  1777  2137 I AiAiEcho: Predicting[0]: 
+12-27 10:57:00.030  1777  2137 I AiAiEcho: EchoTargets: 
+12-27 10:57:00.030  1777  2137 I AiAiEcho: Filtered by AiAi flag check: 
+12-27 10:57:00.030  1777  2137 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-27 10:57:00.031  1777  2137 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-27 10:57:00.035   919  1004 D EGL_emulation: app_time_stats: avg=60004.53ms min=60004.53ms max=60004.53ms count=1
+12-27 10:57:00.041   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-27 10:57:00.088   500 10782 D BufferPoolAccessor2.0: bufferpool2 0x7e0562235f38 : 1(3888000 size) total buffers - 1(3888000 size) used buffers - 0/2 (recycle/alloc) - 1/1 (fetch/transfer)
+12-27 10:57:02.422   919   919 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-27 10:57:04.619   919   919 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-27 10:57:04.625   919  1004 D EGL_emulation: app_time_stats: avg=4589.69ms min=4589.69ms max=4589.69ms count=1
+12-27 10:57:05.426   919   919 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-27 10:57:08.431   919   919 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-27 10:57:10.090   500   917 D BufferPoolAccessor2.0: bufferpool2 0x7e0562235f38 : 1(3888000 size) total buffers - 0(0 size) used buffers - 1/3 (recycle/alloc) - 2/3 (fetch/transfer)
+12-27 10:57:10.091   500   917 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-27 10:57:11.435   919   919 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-27 10:57:12.996   550  2440 W ProcessStats: Tracking association SourceState{c253ad3 com.google.android.inputmethod.latin/10142 ImpBg #14408} whose proc state 6 is better than process ProcessState{12496e3 com.google.android.gms.persistent/10128 pkg=com.google.android.gms} proc state 9 (15 skipped)
+12-27 10:57:12.998  6927  6927 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-27 10:57:13.755   919  1003 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-27 10:57:13.776   919  1003 D ControlsListingControllerImpl: Unsubscribing callback
+12-27 10:57:14.440   919   919 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-27 10:57:14.618   919   919 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-27 10:57:16.483 10772 10794 I MPEG4Writer: setStartTimestampUs: 689475103
+12-27 10:57:16.483 10772 10795 I MPEG4Writer: setStartTimestampUs: 689475103
+12-27 10:57:16.483 10772 10772 D MPEG4Writer: reset()
+12-27 10:57:16.483 10772 10793 V MediaWriter: Track event err/info msg:101, trackId:1, type:1000,val:-1011
+12-27 10:57:16.484 10772 10772 D MPEG4Writer: Video track stopping. Stop source
+12-27 10:57:16.484 10772 10772 D MPEG4Writer: Video track source stopping
+12-27 10:57:16.484 10772 10772 D MPEG4Writer: Video track source stopped
+12-27 10:57:16.484 10772 10793 I MPEG4Writer: Received total/0-length (3/0) buffers and encoded 3 frames. - Video
+12-27 10:57:16.484 10772 10795 V MediaWriter: Track event err/info msg:101, trackId:3, type:1000,val:-1011
+12-27 10:57:16.484 10772 10772 D MPEG4Writer: Video track stopped. Status:0. Stop source
+12-27 10:57:16.484 10772 10772 D MPEG4Writer: Metadata track stopping. Stop source
+12-27 10:57:16.484 10772 10772 D MPEG4Writer: Metadata track source stopping
+12-27 10:57:16.484 10772 10772 D MPEG4Writer: Metadata track source stopped
+12-27 10:57:16.484 10772 10795 W MPEG4Writer: 0-duration samples found: 1
+12-27 10:57:16.484 10772 10795 I MPEG4Writer: Received total/0-length (1/0) buffers and encoded 1 frames. - Metadata
+12-27 10:57:16.484 10772 10794 V MediaWriter: Track event err/info msg:101, trackId:2, type:1000,val:-1011
+12-27 10:57:16.484 10772 10794 W MPEG4Writer: 0-duration samples found: 1
+12-27 10:57:16.484 10772 10794 I MPEG4Writer: Received total/0-length (1/0) buffers and encoded 1 frames. - Metadata
+12-27 10:57:16.484 10772 10772 D MPEG4Writer: Metadata track stopped. Status:0. Stop source
+12-27 10:57:16.484 10772 10772 D MPEG4Writer: Metadata track stopping. Stop source
+12-27 10:57:16.484 10772 10772 D MPEG4Writer: Metadata track source stopping
+12-27 10:57:16.484 10772 10772 D MPEG4Writer: Metadata track source stopped
+12-27 10:57:16.485 10772 10772 D MPEG4Writer: Metadata track stopped. Status:0. Stop source
+12-27 10:57:16.485 10772 10772 D MPEG4Writer: Duration from tracks range is [0, 53211289] us
+12-27 10:57:16.485 10772 10791 D MPEG4Writer: 0 chunks are written in the last batch
+12-27 10:57:16.485 10772 10772 D MPEG4Writer: WriterThread stopped. Status:0
+12-27 10:57:16.485 10772 10772 I MPEG4Writer: Adjust the moov start time from 689475103 us -> 689475103 us
+12-27 10:57:16.485 10772 10772 I MPEG4Writer: MOOV atom was written to the file
+12-27 10:57:16.485 10772 10772 D MPEG4Writer: release()
+12-27 10:57:16.485 10772 10772 D MPEG4Writer: ftruncate mPreAllocateFileEndOffset:25623 mOffset:1667 mMdatEndOffset:22551 diff:3072
+12-27 10:57:16.487 10772 10772 D MPEG4Writer: final fsync() takes 2 ms, file size 22551
+12-27 10:57:16.488 10772 10772 D MPEG4Writer: MP4WtrCtrlHlpLooper stopped
+12-27 10:57:16.488 10772 10772 D MPEG4Writer: Top 5 write durations(microseconds): #1:10 #2:10 #3:12 #4:15 #5:17
+12-27 10:57:16.499 10772 10785 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-27 10:57:16.502 10772 10822 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-27 10:57:16.502   500  5784 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-27 10:57:16.502   500  5784 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-27 10:57:16.506 10772 10772 D MediaCodec: flushMediametrics
+12-27 10:57:16.514   500   960 D BufferPoolAccessor2.0: bufferpool2 0x7e0562235f38 : 0(0 size) total buffers - 0(0 size) used buffers - 1/3 (recycle/alloc) - 2/3 (fetch/transfer)
+12-27 10:57:16.546   550  2440 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-27 10:57:16.546   550  2440 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+12-27 10:57:16.557   550   567 I ActivityManager: Broadcast completed: result=0
+12-27 10:57:16.558  1789  2518 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-27 10:57:16.558 10772 10772 D ScreenRecord: success
+12-27 10:57:16.560 10772 10772 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-27 10:57:16.562 10772 10772 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-27 10:57:16.563   500  5784 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7e0562235f38 cached: 0/0M, 0/0% in use; allocs: 3, 33% recycled; transfers: 3, 33% unfetched
+12-27 10:57:17.053     0     0 I binder  : undelivered death notification, 0000786511ad5cf0
+12-27 10:57:16.575  1789  2518 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-27 10:57:16.607   550  2430 D ActivityManager: sync unfroze 7019 com.google.android.gms for 6
+12-27 10:57:16.616  6927 10810 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 750 [CONTEXT service_id=218 ]
+12-27 10:57:16.622  6927  9940 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 34 uptime_millis: 34 exec_start_elapsed_seconds: 750 [CONTEXT service_id=218 ]
+12-27 10:57:16.622  6927  6927 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-27 10:57:16.622  6927  6927 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-27 10:57:16.631  7019 10828 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
+12-27 10:57:17.445   919   919 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-27 10:57:17.658  1789  8195 I MediaProvider: Deleted 0 0 0 1 0 0 0 items on external_primary due to com.android.shell
+12-27 10:57:17.682  6927 10068 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 751 [CONTEXT service_id=218 ]

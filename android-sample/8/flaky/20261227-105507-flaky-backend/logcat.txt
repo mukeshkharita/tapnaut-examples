@@ -1,0 +1,571 @@
+--------- beginning of system
+12-27 10:55:07.278   919   967 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#44)android.os.BinderProxy@5af3ca9@0
+--------- beginning of main
+12-27 10:55:07.286   550  1002 I ImeTracker: com.google.android.apps.nexuslauncher:f7d8b6f9: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-27 10:55:07.287   550  1002 I ImeTracker: com.google.android.apps.nexuslauncher:f7d8b6f9: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-27 10:55:07.287  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227 
+12-27 10:55:07.289  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-27 10:55:07.289  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, false)
+12-27 10:55:07.289  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-27 10:55:07.290  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-27 10:55:07.296   922   922 D PersistedStoragePackageUninstalledReceiver: Received android.intent.action.PACKAGE_DATA_CLEARED for dev.tapnaut.samplecalls for u0
+12-27 10:55:07.315   550   571 W WindowManager: Failed to deliver inset control state change to w=Window{d4069a8 u0 dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity EXITING}
+12-27 10:55:07.315   550   571 W WindowManager: android.os.DeadObjectException
+12-27 10:55:07.315   550   571 W WindowManager: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 10:55:07.315   550   571 W WindowManager: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-27 10:55:07.315   550   571 W WindowManager: 	at android.view.IWindow$Stub$Proxy.insetsControlChanged(IWindow.java:479)
+12-27 10:55:07.315   550   571 W WindowManager: 	at com.android.server.wm.WindowState.notifyInsetsControlChanged(WindowState.java:3802)
+12-27 10:55:07.315   550   571 W WindowManager: 	at com.android.server.wm.InsetsStateController.lambda$notifyPendingInsetsControlChanged$3(InsetsStateController.java:343)
+12-27 10:55:07.315   550   571 W WindowManager: 	at com.android.server.wm.InsetsStateController.$r8$lambda$8yykPRG1GyNq_J17QvL9d5xANMc(InsetsStateController.java:0)
+12-27 10:55:07.315   550   571 W WindowManager: 	at com.android.server.wm.InsetsStateController$$ExternalSyntheticLambda2.run(R8$$SyntheticClass:0)
+12-27 10:55:07.315   550   571 W WindowManager: 	at com.android.server.wm.WindowAnimator.executeAfterPrepareSurfacesRunnables(WindowAnimator.java:294)
+12-27 10:55:07.315   550   571 W WindowManager: 	at com.android.server.wm.RootWindowContainer.performSurfacePlacementNoTrace(RootWindowContainer.java:811)
+12-27 10:55:07.315   550   571 W WindowManager: 	at com.android.server.wm.RootWindowContainer.performSurfacePlacement(RootWindowContainer.java:756)
+12-27 10:55:07.315   550   571 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementLoop(WindowSurfacePlacer.java:177)
+12-27 10:55:07.315   550   571 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement(WindowSurfacePlacer.java:126)
+12-27 10:55:07.315   550   571 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement(WindowSurfacePlacer.java:115)
+12-27 10:55:07.315   550   571 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer$Traverser.run(WindowSurfacePlacer.java:57)
+12-27 10:55:07.315   550   571 W WindowManager: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-27 10:55:07.315   550   571 W WindowManager: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-27 10:55:07.315   550   571 W WindowManager: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-27 10:55:07.315   550   571 W WindowManager: 	at android.os.Looper.loop(Looper.java:294)
+12-27 10:55:07.315   550   571 W WindowManager: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-27 10:55:07.315   550   571 W WindowManager: 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+12-27 10:55:07.343   550   567 V WindowManager: Finish Transition #44: created at 12-27 10:55:06.950 collect-started=0.036ms request-sent=0.125ms started=21.073ms ready=21.059ms sent=276.156ms finished=392.75ms
+12-27 10:55:07.353   550  2379 W WindowManager: Exception thrown during dispatchAppVisibility Window{d4069a8 u0 dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity EXITING}
+12-27 10:55:07.353   550  2379 W WindowManager: android.os.DeadObjectException
+12-27 10:55:07.353   550  2379 W WindowManager: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 10:55:07.353   550  2379 W WindowManager: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-27 10:55:07.353   550  2379 W WindowManager: 	at android.view.IWindow$Stub$Proxy.dispatchAppVisibility(IWindow.java:546)
+12-27 10:55:07.353   550  2379 W WindowManager: 	at com.android.server.wm.WindowState.sendAppVisibilityToClients(WindowState.java:3271)
+12-27 10:55:07.353   550  2379 W WindowManager: 	at com.android.server.wm.WindowContainer.sendAppVisibilityToClients(WindowContainer.java:1221)
+12-27 10:55:07.353   550  2379 W WindowManager: 	at com.android.server.wm.WindowToken.setClientVisible(WindowToken.java:409)
+12-27 10:55:07.353   550  2379 W WindowManager: 	at com.android.server.wm.ActivityRecord.setClientVisible(ActivityRecord.java:6946)
+12-27 10:55:07.353   550  2379 W WindowManager: 	at com.android.server.wm.ActivityRecord.postApplyAnimation(ActivityRecord.java:5637)
+12-27 10:55:07.353   550  2379 W WindowManager: 	at com.android.server.wm.ActivityRecord.commitVisibility(ActivityRecord.java:5580)
+12-27 10:55:07.353   550  2379 W WindowManager: 	at com.android.server.wm.Transition.finishTransition(Transition.java:1151)
+12-27 10:55:07.353   550  2379 W WindowManager: 	at com.android.server.wm.TransitionController.finishTransition(TransitionController.java:868)
+12-27 10:55:07.353   550  2379 W WindowManager: 	at com.android.server.wm.WindowOrganizerController.finishTransition(WindowOrganizerController.java:396)
+12-27 10:55:07.353   550  2379 W WindowManager: 	at android.window.IWindowOrganizerController$Stub.onTransact(IWindowOrganizerController.java:286)
+12-27 10:55:07.353   550  2379 W WindowManager: 	at com.android.server.wm.WindowOrganizerController.onTransact(WindowOrganizerController.java:181)
+12-27 10:55:07.353   550  2379 W WindowManager: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-27 10:55:07.353   550  2379 W WindowManager: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-27 10:55:07.353   550  2379 I Process : Sending signal. PID: 10250 SIG: 9
+12-27 10:55:07.362   550   570 W ActivityManager: setHasOverlayUi called on unknown pid: 10250
+12-27 10:55:07.399  7019  7125 I Icing   : doRemovePackageData dev.tapnaut.samplecalls
+12-27 10:55:07.406   919   967 V WindowManagerShell: Track 0 became idle
+12-27 10:55:07.406   919   967 V WindowManagerShell: All active transition animations finished
+12-27 10:55:07.406   919   967 W Looper  : Slow dispatch took 128ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.DefaultTransitionHandler$$ExternalSyntheticLambda0@6f3a219 m=0
+12-27 10:55:07.409   919   967 W Looper  : Slow delivery took 86ms wmshell.main h=android.os.Handler c=com.android.wm.shell.common.DisplayInsetsController$PerDisplay$DisplayWindowInsetsControllerImpl$$ExternalSyntheticLambda1@975d2de m=0
+12-27 10:55:07.463   423   423 E BpTransactionCompletedListener: Failed to transact (-32)
+12-27 10:55:07.488  6927 10508 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_DATA_CLEARED [CONTEXT service_id=17 ]
+12-27 10:55:07.692  3898  3898 D SearchTargetUtil:  query= size=15
+12-27 10:55:07.692  3898  3898 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=new balance 991v1 petrified oak,group_id=web309031,response_id=038a141b-d1c5-4444-b994-c4c7f445d06f,support_query_builder=false,} searchAction=new balance 991v1 petrified oak searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: ab930506-25a9-4c81-8964-65c8431f89b5
+12-27 10:55:07.692  3898  3898 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=coinbase hacked,group_id=web309031,response_id=038a141b-d1c5-4444-b994-c4c7f445d06f,support_query_builder=false,} searchAction=coinbase hacked searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: b1b38599-3c17-42ed-ae2f-84baa27ddc63
+12-27 10:55:07.692  3898  3898 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nor easter weather forecast,group_id=web309031,response_id=038a141b-d1c5-4444-b994-c4c7f445d06f,support_query_builder=false,} searchAction=nor easter weather forecast searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: b858ae58-cdfa-49b5-ae7a-196e0e8addb1
+12-27 10:55:07.692  3898  3898 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=spurs vs hawks prediction,group_id=web309031,response_id=038a141b-d1c5-4444-b994-c4c7f445d06f,support_query_builder=false,} searchAction=spurs vs hawks prediction searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 30c6a8c8-8f5d-4faa-adce-7685769ab36b
+12-27 10:55:07.693  3898  3898 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAFIAfAMBIgACEQEDEQH/xAAbAAABBQEBAAAAAAAAAAAAAAADAAECBAUGB//EAEIQAAEDAgQCBwQDDgcAAAAAAAECAxEABAUSITFBUQYTImFxgZEUMpPRkqHBFSMzQ1JTVGJyc7HC4fAkJSZCg7Lx/8QAGQEAAwEBAQAAAAAAAAAAAAAAAAECBAMF/8QAKhEAAgECBAQHAAMAAAAAAAAAAAECAxEEElFSMUFCkQUTFCFhoeEiksH/2gAMAwEAAhEDEQA/APM3HkvulaSopOkq3rXax3EQqU3BBO8JTznlzrnrT8H51q2Fnc3istqwt1XJIoSb4CbS92aZxW9etvZ3HyWSACnKkTG2sTwqwjErtTiXTcLzpQGwr9UGQPXWs122uLRZbuWVtrHBQojaqTTXEuLTV0a6MRvDH+KeEGRCyI3+Zp03dwCSLh0KKchOczl5eHdVFs0dJpDLYun+rydapKdZCTGaTrPPzo6b24LZbLyoJzHmSOZ3qkiYNTToPKqsSWAo6a1MLNCTUposK5Mud9QK6Y1GiwXHJqJpzUFHSnYBlUM0e4YftwkvsuN5xKc6CJ8Kqk60rCucZZJKkpSNyqK9xwnCWrPoxh71gHMrf3666s5VOCDpPGOXjXk2OYMjAsSNk0+p4BIXnUkA612GFdNrtOHNWiGmnAlsoWhSoERsEgazzqkrxcSW7SUjo+kpTjGAqXcw4beEIdygr1kAlQ3GnLQ67THI4FjGH2mHKtr63W9KlaIbEdoRJObtRpAgcdddFc9JLn2J9lZyKeKSGwfc01EDYa8ftoGG4nh7LFqi5s1OOMxLiSAdFqVoZ7wPKh3SSYR4tr34dzV9vwFp0NjDg6kCS4iTKjkOkkaA9YI4gJozWL4OhtxtGGqyue8IEHRW0qMHUDmIJnWKyzfYau3W2i0UDKi32RCQRAHvbgwc25jbXSgjhUnQ0b523euiu1a6tspAiAmSNzAJjwmhJ8KCjgP74UVEmmhB0idzUyKGDFSK6oQxFDJqRVUCQaAHmolUHaaaaiVQQdNOdAjSxzFmr8xb26WW1LLq+yASs76jcQB371iKVrV2/ubd0JFtaBjUqX2yqSeA5JHAanmTWcpWtAgVwsdKMSfxG2t/ZkKgLC3AZIETOnCB5UROAL/PN/TT86r9Fz/k1z3PD+FaNxe29j2HCC5xAGYg8o+013tSjGOaN21fjYxVKtXNLLK1na1r8l8g0YC5wdT9JPzoyMBc/LB8x86lhd+L5xSAyEEe6pJ3PI9/hXR2OGOXVmm4bUiC4puDwypCiSeAifSkqlB9H2VBYiS9qi/r+mE3gToPvT5ijowR6eP1d3fW+xgz7i8hUyNUg9qQCQCNp4KH18qQw0hhDhcazLSpaAntSEiTqNNhTzUdv2XkxG9dv0xEYLcSISv+4oqMFuiNGnT4Iq82lJg5Uwe7wqwlLegyJ4cKalR2/ZLp4nlNdv0zfuHefo9x5NGm+4d5+j3PwVVsJQ1H4NHpTltr82j0qs9DaR5eL3rsYpwO8/R7n4KqicFux+JfH/Ea2ShvghPpTBCeVGahtZShi9y7GKcGufzT3wjUFYPcfkOfDNdCEJ5fXTlI7/U082H2s5uON5Sj2OXVgz/Jf0DVN3DX0rIia7IpHNX0jVV/KsNlwZjlIlWpjMqu1GjQru0U0ZcRisVhUpVLNPQ8+6LKnB7z96Psqw1cNYV0kNzcWpumX1FxAICt1ZpEgiRqnbnqNDQMFxGwcFwyhr2RtzLAEHUcdIrYZXbBOUXaFJmcq0HT5eVZZUZVYwcOStxWpqlUVOc82t+D0Xwy09c2K8WQnBbG5t8PSEx1wgpjc6knhz38q18PtLhy2D7Ly0an3dEpAiZMyOGgB4VjoLREJuWQniAlWvnE1Yaygdm4a1/WI+ym8NXbu19oKOIowu27N/DNsWl+0gK68gZSvRxQgCAT5SAeNSSw6A+x7UsJbWUlEkIVAKue3ZNZrbigQRcIkbHrYooWoknrEGd/vydfr7z60vTVdp39ZQ3o0G8NuSpQXkbO4zLGuoFJu1eVbouAnsKJA8hv9R9DVdLz8gh1Wmoh8GNZ586m05ct/gy4mAQMqv6959al0ai5FLFUX1ruWnrZ1lKitI7IBMKBjQH+YetO7butIK15QArLIO+8HwOU60LrLtaSlQfWkkSMpPL5D0HKnK7haMq0PlIygAtnYAgcOEn1peXPQfqKO9dyFSSKYApHaQseKTS6xA3MeNPy56MrzqW5dwlMe6odc3+Wn1puuRoUuAEbEKpZJaBni+ZImfCs+6XlSz+wf+6q0HrkvEFxxJjYCAO/QVlXxgMfu/5lVv8ADk1Nnj+MfyjBfP8Ah5tizKLfEnm2lFSQdFERm766LDOjDGJsWCrTE2mXnkpDqHnkKUFGdQkQQJAAkknNsIg8kX1XLilqAB2iutssEwpGF2N67ijlvdPglvtBICwRG40AJImeEyK8qC9j2YpqKTLbfQ64IaLeK2x61SUpBCplSkpCTAMKBVqOHfRrfohiqnEgXTOUjMSM85ZOwKRroZE6f7ooLvRywsVh+16QNJdQgvNq7AJAAKVDtzB258QCK5xl5xHuLWj9lUVdykrnVo6PYolBUX0yM3ZnjCSlMmO0cw7u87UzOE4v7ebNam0rSJUsupKRqRuDqZSRA10OlYLeIXgTlTd3ATlyQHVRlO4327qOxil8y4pxu8fStacqlBwyQTJB8yT50Z5aiyLQv3oxDDn+ovWy07lCsqoOhnlUE3r07j0o9pijDzL6sVUp55Z3LKVqWnKoQFH3TJBnu41c/wBOOOqyuONNyYHbUSIHdprPP0qlVnqJ04bSkL56RtvyqacReH9CatJRgikKQHyglSgl0qUSASjKSCkbdsmO8CdKMzZYJDbntxUIUS24sJgRoSYHhG86jSqVaoupkOhSfSionF7kbLWPBZqacbux+Ne+KadNrh7OLW7SrhL1soKKiViJ7QTJSdAYSdwQFaxE1tY7YJbxBSMGwpu8ssqcrimVAzxEpUNO/wD9qvU1V1HN4LDvjBGN93rofjnviGkcfuOK3D4maoYq20zfONsEZBGiV5glUAqSFcQDInjFDw9hFzdBteaMpMJOpgeB/gar1VbUh+HYV9CNE487xJPilJ+yqb+LOOuFahJ76WMWrVuG3GUlAWSMsyIAGo358z41mTSliqr4sdPA4eDvGCOUttleNWm96VKsqNpYQdKImlSqgCI4UUbUqVIAqaIj3qVKmAUbVLjSpUxDingRSpUAI0M09KgRBxxbpK3VqWs7qUZJoZNKlSGf/9k=,suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=true,is_personal=false,suggest_raw_text=rockstar games gta vi,group_id=web309031,response_id=038a141b-d1c5-4444-b994-c4c7f445d06f,support_query_builder=false,} searchAction=rockstar games gta vi searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggesti
+12-27 10:55:07.693  3898  3898 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=mckinsey ai consultant restrictions,group_id=web309031,response_id=038a141b-d1c5-4444-b994-c4c7f445d06f,support_query_builder=false,} searchAction=mckinsey ai consultant restrictions searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 3a6bc22d-a825-4fae-b5f7-94af7da088f9
+12-27 10:55:07.693  3898  3898 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=woodburn oregon tornado today,group_id=web309031,response_id=038a141b-d1c5-4444-b994-c4c7f445d06f,support_query_builder=false,} searchAction=woodburn oregon tornado today searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 7d6d3e1e-760b-44e6-904a-7e6e3a8bb26b
+12-27 10:55:07.693  3898  3898 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=pat freiermuth injury,group_id=web309031,response_id=038a141b-d1c5-4444-b994-c4c7f445d06f,support_query_builder=false,} searchAction=pat freiermuth injury searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: e05afb80-8244-45d0-ad59-644bc5a9d96a
+12-27 10:55:07.693  3898  3898 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=moon jupiter and mars,group_id=web309031,response_id=038a141b-d1c5-4444-b994-c4c7f445d06f,support_query_builder=false,} searchAction=moon jupiter and mars searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 257c188e-fc3a-408d-84cf-af0512cc4893
+12-27 10:55:07.693  3898  3898 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=ai mathematics,group_id=web309031,response_id=038a141b-d1c5-4444-b994-c4c7f445d06f,support_query_builder=false,} searchAction=ai mathematics searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 02968fa7-cd55-4d98-849a-de9cd14bdce7
+12-27 10:55:07.693  3898  3898 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=celebrated grand seiko diver,group_id=web309031,response_id=038a141b-d1c5-4444-b994-c4c7f445d06f,support_query_builder=false,} searchAction=celebrated grand seiko diver searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: dd538c8d-9423-48c9-8b63-5f771a76df03
+12-27 10:55:07.694  3898  3898 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=powerball winning numbers,group_id=web309031,response_id=038a141b-d1c5-4444-b994-c4c7f445d06f,support_query_builder=false,} searchAction=powerball winning numbers searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 924f9cbc-e612-4868-84a9-171fe107bc8c
+12-27 10:55:07.697  3898  3898 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/png;base64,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
+12-27 10:55:07.697  3898  3898 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=apple iphone 18,group_id=web309031,response_id=038a141b-d1c5-4444-b994-c4c7f445d06f,support_query_builder=false,} searchAction=apple iphone 18 searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: dcb551e6-d738-4248-bd6d-817632c77a84
+12-27 10:55:07.697  3898  3898 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=january weather forecast,group_id=web309031,response_id=038a141b-d1c5-4444-b994-c4c7f445d06f,support_query_builder=false,} searchAction=january weather forecast searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 406baa90-57d6-4601-910e-31d12bd961d5
+12-27 10:55:07.815   438   438 E adbd    : failed to connect to socket 'localabstract:tapnaut-585cc61d18c32ac7': could not connect to localabstract address 'localabstract:tapnaut-585cc61d18c32ac7'
+--------- beginning of kernel
+12-27 10:55:08.321     0     0 I logd    : logdr: UID=2000 GID=2000 PID=10527 b tail=0 logMask=99 pid=0 start=1798368907000000000ns deadline=0ns
+12-27 10:55:07.900 10525 10525 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 10:55:07.905 10525 10525 I AndroidRuntime: Using default boot image
+12-27 10:55:07.905 10525 10525 I AndroidRuntime: Leaving lock profiling enabled
+12-27 10:55:07.908 10525 10525 I app_process: Core platform API reporting enabled, enforcing=false
+12-27 10:55:07.908 10525 10525 I app_process: Using CollectorTypeCC GC.
+12-27 10:55:07.982 10525 10525 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-27 10:55:07.993 10525 10525 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-27 10:55:07.993 10525 10525 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+12-27 10:55:07.999 10525 10525 W app_process: Unexpected CPU variant for x86: x86_64.
+12-27 10:55:07.999 10525 10525 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-27 10:55:08.015 10525 10525 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-27 10:55:08.015 10525 10525 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-27 10:55:08.016 10525 10525 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-27 10:55:08.018 10525 10525 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-27 10:55:08.013 10525 10525 W main    : type=1400 audit(0.0:86): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-27 10:55:08.022 10525 10525 D UiAutomationConnection: Created on user UserHandle{0}
+12-27 10:55:08.024   550  2379 I ActivityManager: Force stopping dev.tapnaut.helper appid=10193 user=0: start instr
+12-27 10:55:08.013 10525 10525 W main    : type=1400 audit(0.0:87): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-27 10:55:08.013 10525 10525 W main    : type=1400 audit(0.0:88): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-27 10:55:08.033   550  2379 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10193; state: DISABLED
+12-27 10:55:08.033   550  2379 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 10193; state: DISABLED
+12-27 10:55:08.033   550  2379 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 10193; state: DISABLED
+12-27 10:55:08.033   550  2379 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10193; state: ENABLED
+12-27 10:55:08.033   550   580 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10193; state: ENABLED
+12-27 10:55:08.035   550   641 D CompatibilityChangeReporter: Compat change id reported: 265195908; UID 10193; state: ENABLED
+12-27 10:55:08.040   359   359 D Zygote  : Forked child process 10543
+12-27 10:55:08.040   550   580 I ActivityManager: Start proc 10543:dev.tapnaut.helper/u0a193 for added application dev.tapnaut.helper
+12-27 10:55:08.076 10543 10543 I .tapnaut.helper: Using CollectorTypeCC GC.
+12-27 10:55:08.077 10543 10543 W .tapnaut.helper: Unexpected CPU variant for x86: x86_64.
+12-27 10:55:08.077 10543 10543 W .tapnaut.helper: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-27 10:55:08.080 10543 10543 E .tapnaut.helper: Not starting debugger since process cannot load the jdwp agent.
+12-27 10:55:08.086   550  2379 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10193; state: DISABLED
+12-27 10:55:08.086   550  2379 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 10193; state: DISABLED
+12-27 10:55:08.118   438   438 E adbd    : failed to connect to socket 'localabstract:tapnaut-585cc61d18c32ac7': could not connect to localabstract address 'localabstract:tapnaut-585cc61d18c32ac7'
+12-27 10:55:08.119 10543 10543 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10193; state: ENABLED
+12-27 10:55:08.119 10543 10543 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10193; state: ENABLED
+12-27 10:55:08.122   550  2379 D CompatibilityChangeReporter: Compat change id reported: 170503758; UID 10193; state: ENABLED
+12-27 10:55:08.126 10543 10543 D nativeloader: Configuring clns-6 for other apk /data/app/~~1Kp0PYZPhL6zbunG3LsiNw==/dev.tapnaut.helper-J_ZWVqaVFkJYECjWobpaXg==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~1Kp0PYZPhL6zbunG3LsiNw==/dev.tapnaut.helper-J_ZWVqaVFkJYECjWobpaXg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/dev.tapnaut.helper
+12-27 10:55:08.126   550   570 I ActivityTaskManager: Destroy timeout of remove-task, attempt to kill Task{34beff4 #17 type=standard A=10192:dev.tapnaut.samplecalls}
+12-27 10:55:08.130 10543 10543 V GraphicsEnvironment: Currently set values for:
+12-27 10:55:08.130 10543 10543 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-27 10:55:08.130 10543 10543 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-27 10:55:08.131 10543 10543 V GraphicsEnvironment: ANGLE GameManagerService for dev.tapnaut.helper: false
+12-27 10:55:08.131 10543 10543 V GraphicsEnvironment: dev.tapnaut.helper is not listed in per-application setting
+12-27 10:55:08.131 10543 10543 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-27 10:55:08.133   550  2379 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10193. pid: 10543
+12-27 10:55:08.133 10543 10562 I UiAutomation: Initialized for user 0 on display 0
+12-27 10:55:08.135   550  2379 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-27 10:55:08.135   550  2379 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+12-27 10:55:08.137   550  2379 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-27 10:55:08.138 10543 10563 V UiAutomation: Init UiAutomation@a1eefce[id=3, displayId=0, flags=0]
+12-27 10:55:08.138  1777  1822 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-27 10:55:08.138  1777  2137 I AiAiEcho: Predicting[0]: 
+12-27 10:55:08.139  1777  2137 I AiAiEcho: EchoTargets: 
+12-27 10:55:08.139  1777  2137 I AiAiEcho: Filtered by AiAi flag check: 
+12-27 10:55:08.139  1777  2137 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-27 10:55:08.140  1777  2137 I AiAiEcho: Predicting[0]: 
+12-27 10:55:08.140  1777  2137 I AiAiEcho: EchoTargets: 
+12-27 10:55:08.140  1777  2137 I AiAiEcho: Filtered by AiAi flag check: 
+12-27 10:55:08.140  1777  2137 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-27 10:55:08.141  1777  2137 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-27 10:55:08.141  1777  2137 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-27 10:55:08.142   919   967 W Looper  : Drained
+12-27 10:55:08.148   550   550 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-27 10:55:08.158  1932  2381 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+12-27 10:55:08.158  1932  2381 I A       : Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
+12-27 10:55:08.160  1829  1860 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+12-27 10:55:08.161  1829  1860 I A       : [Memory] eligibility: StashEligibility{4}
+12-27 10:55:08.161  1829  2238 I A       : Unsubscribed to apa or classic variant change.
+12-27 10:55:08.167   550  1002 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-27 10:55:08.169  1777  1822 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-27 10:55:08.170  1777  2137 I AiAiEcho: Predicting[0]: 
+12-27 10:55:08.171  1777  2137 I AiAiEcho: EchoTargets: 
+12-27 10:55:08.171  1777  2137 I AiAiEcho: Filtered by AiAi flag check: 
+12-27 10:55:08.171  1777  2137 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-27 10:55:08.172  1777  2137 I AiAiEcho: Predicting[0]: 
+12-27 10:55:08.172  1777  2137 I AiAiEcho: EchoTargets: 
+12-27 10:55:08.172  1777  2137 I AiAiEcho: Filtered by AiAi flag check: 
+12-27 10:55:08.172  1777  2137 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-27 10:55:08.172  1777  2137 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-27 10:55:08.172  1777  2137 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-27 10:55:08.196   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-27 10:55:08.196   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-27 10:55:08.198   550  1902 D SafetySourceDataValidator: No cert check requested for package com.google.android.permissioncontroller
+12-27 10:55:08.224   919   919 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-27 10:55:08.263   550  1981 W ActivityTaskManager: callingPackage for (uid=2000, pid=10569) has no WPC
+12-27 10:55:08.264   550  1981 D CompatibilityChangeReporter: Compat change id reported: 265464455; UID 10192; state: DISABLED
+12-27 10:55:08.264   550  1981 D CompatibilityChangeReporter: Compat change id reported: 265452344; UID 10192; state: DISABLED
+12-27 10:55:08.264   550  1981 D CompatibilityChangeReporter: Compat change id reported: 266124927; UID 10192; state: DISABLED
+12-27 10:55:08.264   550  1981 D CompatibilityChangeReporter: Compat change id reported: 265451093; UID 10192; state: DISABLED
+12-27 10:55:08.264   550  1981 D CompatibilityChangeReporter: Compat change id reported: 265456536; UID 10192; state: DISABLED
+12-27 10:55:08.264   550  1981 D CompatibilityChangeReporter: Compat change id reported: 255940284; UID 10192; state: DISABLED
+12-27 10:55:08.264   550  1981 D CompatibilityChangeReporter: Compat change id reported: 236283604; UID 10192; state: DISABLED
+12-27 10:55:08.264   550  1981 D CompatibilityChangeReporter: Compat change id reported: 263959004; UID 10192; state: DISABLED
+12-27 10:55:08.265   550  1981 D CompatibilityChangeReporter: Compat change id reported: 264304459; UID 10192; state: DISABLED
+12-27 10:55:08.266   550  1981 D CompatibilityChangeReporter: Compat change id reported: 264301586; UID 10192; state: DISABLED
+12-27 10:55:08.269   550  1981 D CompatibilityChangeReporter: Compat change id reported: 254631730; UID 10192; state: DISABLED
+12-27 10:55:08.269   550  1981 D CompatibilityChangeReporter: Compat change id reported: 273509367; UID 10192; state: DISABLED
+12-27 10:55:08.269   550  1981 D CompatibilityChangeReporter: Compat change id reported: 263259275; UID 10192; state: DISABLED
+12-27 10:55:08.269   550  1981 D CompatibilityChangeReporter: Compat change id reported: 174042980; UID 10192; state: DISABLED
+12-27 10:55:08.269   550  1981 D CompatibilityChangeReporter: Compat change id reported: 174042936; UID 10192; state: DISABLED
+12-27 10:55:08.269   550  1981 D CompatibilityChangeReporter: Compat change id reported: 181136395; UID 10192; state: DISABLED
+12-27 10:55:08.269   550  1981 D CompatibilityChangeReporter: Compat change id reported: 194480991; UID 10192; state: ENABLED
+12-27 10:55:08.284   550  1981 D CompatibilityChangeReporter: Compat change id reported: 184838306; UID 10192; state: DISABLED
+12-27 10:55:08.284   550  1981 D CompatibilityChangeReporter: Compat change id reported: 185004937; UID 10192; state: DISABLED
+12-27 10:55:08.285   550  1981 V SplashScreenExceptionList: SplashScreen checking exception for package dev.tapnaut.samplecalls (target sdk:34) -> false
+12-27 10:55:08.286   550  1981 D CompatibilityChangeReporter: Compat change id reported: 205907456; UID 10192; state: ENABLED
+12-27 10:55:08.288   919   967 V WindowManagerShell: Transition requested: android.os.BinderProxy@31e9cbf TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=18 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=dev.tapnaut.samplecalls/.MainActivity } baseActivity=ComponentInfo{dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity} topActivity=ComponentInfo{dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity} origActivity=null realActivity=ComponentInfo{dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity} numActivities=1 lastActiveTime=621703 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@2851f8c} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{49346d5 dev.tapnaut.samplecalls.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 10:55:08.291   919   986 D SplashScreenView: Build android.window.SplashScreenView{12aa878 V.E...... ......ID 0,0-0,0}
+12-27 10:55:08.291   919   986 D SplashScreenView: Icon: view: android.widget.ImageView{34e7b51 V.ED..... ......I. 0,0-0,0 #10204f0 android:id/splashscreen_icon_view} drawable: com.android.wm.shell.startingsurface.SplashscreenIconDrawableFactory$ImmobileIconDrawable@3a35fb6 size: 420
+12-27 10:55:08.291   919   986 D SplashScreenView: Branding: view: android.view.View{7d64b7 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-27 10:55:08.305   550  1981 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=dev.tapnaut.samplecalls/.MainActivity} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-27 10:55:08.312   550   570 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10192; state: DISABLED
+12-27 10:55:08.312   550   570 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 10192; state: DISABLED
+12-27 10:55:08.312   550   570 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 10192; state: DISABLED
+12-27 10:55:08.312   550   570 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10192; state: ENABLED
+12-27 10:55:08.315   550   580 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10192; state: ENABLED
+12-27 10:55:08.317   550  1002 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10192; state: DISABLED
+12-27 10:55:08.317   550  1002 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 10192; state: DISABLED
+12-27 10:55:08.331   359   359 D Zygote  : Forked child process 10572
+12-27 10:55:08.331   550   580 I ActivityManager: Start proc 10572:dev.tapnaut.samplecalls/u0a192 for next-top-activity {dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity}
+12-27 10:55:08.339   550   641 D CompatibilityChangeReporter: Compat change id reported: 265195908; UID 10192; state: ENABLED
+12-27 10:55:08.352   550  1002 D CoreBackPreview: Window{4a7d0bc u0 Splash Screen dev.tapnaut.samplecalls}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@69833c1, mPriority=0, mIsAnimationCallback=false}
+12-27 10:55:08.380 10572 10572 I aut.samplecalls: Using CollectorTypeCC GC.
+12-27 10:55:08.384 10572 10572 W aut.samplecalls: Unexpected CPU variant for x86: x86_64.
+12-27 10:55:08.384 10572 10572 W aut.samplecalls: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-27 10:55:08.389 10572 10572 E aut.samplecalls: Not starting debugger since process cannot load the jdwp agent.
+12-27 10:55:08.412   423   423 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-27 10:55:08.422  1829  1829 I GsaVoiceInteractionSrv: Handling ACTION_STOP_HOTWORD
+12-27 10:55:08.426  1829  2204 E HwDetectorWithState: a: 3
+12-27 10:55:08.445 10572 10572 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10192; state: ENABLED
+12-27 10:55:08.445 10572 10572 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10192; state: ENABLED
+12-27 10:55:08.494   550  1002 D CompatibilityChangeReporter: Compat change id reported: 170503758; UID 10192; state: ENABLED
+12-27 10:55:08.509  3898  3925 D EGL_emulation: app_time_stats: avg=444.95ms min=149.47ms max=1033.18ms count=3
+12-27 10:55:08.510   550   567 V WindowManager: Sent Transition #45 createdAt=12-27 10:55:08.269 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=18 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=dev.tapnaut.samplecalls/.MainActivity } baseActivity=ComponentInfo{dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity} topActivity=ComponentInfo{dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity} origActivity=null realActivity=ComponentInfo{dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity} numActivities=1 lastActiveTime=621703 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{5de33f2 Task{3cd8b90 #18 type=standard A=10192:dev.tapnaut.samplecalls}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{29c0a43 dev.tapnaut.samplecalls.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 10:55:08.510   550   567 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-27 10:55:08.511   550   567 V WindowManager:     info={id=45 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{5de33f2 Task{3cd8b90 #18 type=standard A=10192:dev.tapnaut.samplecalls}}} m=OPEN f=NONE leash=Surface(name=Task=18)/@0x98d6aa7 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{68d3fdd Task{57ee4bd #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xaef6e32 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-27 10:55:08.529 10572 10572 W ziparchive: Unable to open '/data/app/~~Gh7XKGMCWTW1Zf13ebbgCg==/dev.tapnaut.samplecalls-ThhrJUuSZSS5Cbju5LW4jw==/base.dm': No such file or directory
+12-27 10:55:08.529 10572 10572 W ziparchive: Unable to open '/data/app/~~Gh7XKGMCWTW1Zf13ebbgCg==/dev.tapnaut.samplecalls-ThhrJUuSZSS5Cbju5LW4jw==/base.dm': No such file or directory
+12-27 10:55:08.530 10572 10572 D nativeloader: Configuring clns-6 for other apk /data/app/~~Gh7XKGMCWTW1Zf13ebbgCg==/dev.tapnaut.samplecalls-ThhrJUuSZSS5Cbju5LW4jw==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~Gh7XKGMCWTW1Zf13ebbgCg==/dev.tapnaut.samplecalls-ThhrJUuSZSS5Cbju5LW4jw==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/dev.tapnaut.samplecalls
+12-27 10:55:08.533   919   967 W Looper  : Slow dispatch took 39ms wmshell.main h=android.os.Handler c=com.android.wm.shell.common.ShellExecutor$$ExternalSyntheticLambda1@8d51fa8 m=0
+12-27 10:55:08.533   919   967 V WindowManagerShell: onTransitionReady android.os.BinderProxy@31e9cbf: {id=45 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@653dac1} m=OPEN f=NONE leash=Surface(name=Task=18)/@0x25583bc sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@a12266} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xbf48f45 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-27 10:55:08.533   919   967 V WindowManagerShell: Playing animation for (#45)android.os.BinderProxy@31e9cbf@0
+12-27 10:55:08.533   919   967 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@5295e96
+12-27 10:55:08.533   919   967 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@b732a17
+12-27 10:55:08.533   919   967 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@ba61e04
+12-27 10:55:08.533   919   967 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@df82fed
+12-27 10:55:08.533   919   967 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+12-27 10:55:08.533   919   967 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@f94ce22
+12-27 10:55:08.533   919   967 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@97650b3
+12-27 10:55:08.533   919   967 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@1691670
+12-27 10:55:08.533   919   967 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=45 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@653dac1} m=OPEN f=NONE leash=Surface(name=Task=18)/@0x25583bc sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@a12266} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xbf48f45 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-27 10:55:08.534   919   967 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a6dac97, appThread = android.app.IApplicationThread$Stub$Proxy@f12ae84, debugName = LauncherToDream }}
+12-27 10:55:08.534   919   967 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a38b66d, appThread = android.app.IApplicationThread$Stub$Proxy@70912a2, debugName = QuickstepLaunchHome }}
+12-27 10:55:08.534   919   967 V WindowManagerShell:  Delegate animation for #45 to null
+12-27 10:55:08.534   919   967 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultTransitionHandler@e746fa5
+12-27 10:55:08.534   919   967 V WindowManagerShell: start default transition animation, info = {id=45 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@653dac1} m=OPEN f=NONE leash=Surface(name=Task=18)/@0x25583bc sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@a12266} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xbf48f45 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-27 10:55:08.534   919   967 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@5308e54 animAttr=0x13 type=OPEN isEntrance=false
+12-27 10:55:08.534   919   967 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@3323bc0 animAttr=0x12 type=OPEN isEntrance=true
+12-27 10:55:08.535   919   967 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@e746fa5
+12-27 10:55:08.554   919   967 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#45)android.os.BinderProxy@31e9cbf@0
+12-27 10:55:08.569 10572 10572 V GraphicsEnvironment: Currently set values for:
+12-27 10:55:08.570 10572 10572 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-27 10:55:08.570 10572 10572 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-27 10:55:08.570 10572 10572 V GraphicsEnvironment: ANGLE GameManagerService for dev.tapnaut.samplecalls: false
+12-27 10:55:08.570 10572 10572 V GraphicsEnvironment: dev.tapnaut.samplecalls is not listed in per-application setting
+12-27 10:55:08.570 10572 10572 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-27 10:55:08.571   550  1288 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10192. pid: 10572
+12-27 10:55:08.584 10572 10592 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-27 10:55:08.584   550   567 V WindowManager: Finish Transition #45: created at 12-27 10:55:08.269 collect-started=0.027ms request-sent=17.557ms started=44.871ms ready=133.549ms sent=239.232ms finished=314.345ms
+12-27 10:55:08.590 10572 10592 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-27 10:55:08.591   919   967 V WindowManagerShell: Track 0 became idle
+12-27 10:55:08.591   919   967 V WindowManagerShell: All active transition animations finished
+12-27 10:55:08.591   919   967 W Looper  : Slow dispatch took 37ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.DefaultTransitionHandler$$ExternalSyntheticLambda0@edf53ec m=0
+12-27 10:55:08.593 10572 10592 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-27 10:55:08.643 10572 10572 D CompatibilityChangeReporter: Compat change id reported: 210923482; UID 10192; state: ENABLED
+12-27 10:55:08.681 10572 10572 D CompatibilityChangeReporter: Compat change id reported: 171228096; UID 10192; state: ENABLED
+12-27 10:55:08.693   919  1004 D EGL_emulation: app_time_stats: avg=7828.74ms min=7828.74ms max=7828.74ms count=1
+12-27 10:55:08.711   550  2447 D ConnectivityService: requestNetwork for uid/pid:10192/10572 activeRequest: null callbackRequest: 175 [NetworkRequest [ REQUEST id=176, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: dev.tapnaut.samplecalls UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-27 10:55:08.714   550   849 D ConnectivityService: NetReassign [176 : null → 105] [c 1] [a 0] [i 2]
+12-27 10:55:08.714   550   842 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=176, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: dev.tapnaut.samplecalls UnderlyingNetworks: Null] ]
+12-27 10:55:08.714   550   842 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=176, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: dev.tapnaut.samplecalls UnderlyingNetworks: Null] ]
+12-27 10:55:08.714   550   842 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=176, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: dev.tapnaut.samplecalls UnderlyingNetworks: Null] ]
+12-27 10:55:08.714   550   842 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=176, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: dev.tapnaut.samplecalls UnderlyingNetworks: Null] ]
+12-27 10:55:08.721 10572 10572 I SampleCalls: started
+12-27 10:55:08.769 10572 10572 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10192; state: DISABLED
+12-27 10:55:08.773 10572 10572 W OpenGLRenderer: Unknown dataspace 0
+12-27 10:55:08.792 10572 10572 I SampleCalls: network: online
+12-27 10:55:08.792 10572 10572 I SampleCalls: network: online
+12-27 10:55:08.801   550  1902 D CoreBackPreview: Window{f2cf369 u0 dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7985d25, mPriority=0, mIsAnimationCallback=false}
+12-27 10:55:08.804   919  1004 D EGL_emulation: app_time_stats: avg=20340.65ms min=20340.65ms max=20340.65ms count=1
+12-27 10:55:08.841 10572 10572 D AutofillManager: notifyViewEnteredForFillDialog:1073741824
+12-27 10:55:08.841 10572 10572 D AutofillManager: notifyViewEnteredForFillDialog:1073741825
+12-27 10:55:08.855   550   550 W AccessibilityManagerService:  wait for adding window timeout: 63
+12-27 10:55:08.919 10572 10591 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-27 10:55:09.442     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-27 10:55:08.964   156   156 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-27 10:55:08.965 10572 10591 I Gralloc4: mapper 4.x is not supported
+12-27 10:55:09.005   500   917 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-27 10:55:09.347   550   550 W AccessibilityManagerService:  wait for adding window timeout: 64
+12-27 10:55:09.490   550   567 W ziparchive: Unable to open '/data/app/~~Gh7XKGMCWTW1Zf13ebbgCg==/dev.tapnaut.samplecalls-ThhrJUuSZSS5Cbju5LW4jw==/base.dm': No such file or directory
+12-27 10:55:09.491 10572 10572 I Choreographer: Skipped 41 frames!  The application may be doing too much work on its main thread.
+12-27 10:55:09.498   550   567 I ActivityTaskManager: Displayed dev.tapnaut.samplecalls/.MainActivity for user 0: +1s226ms
+12-27 10:55:09.528 10572 10588 I OpenGLRenderer: Davey! duration=700ms; Flags=1, FrameTimelineVsyncId=57617, IntendedVsync=622206367528, Vsync=622206367528, InputEventId=0, HandleInputStart=622209092401, AnimationStart=622209092859, PerformTraversalsStart=622209093144, DrawStart=622406447734, FrameDeadline=622223034194, FrameInterval=622209084075, FrameStartTime=16666666, SyncQueued=622413413409, SyncStart=622413666378, IssueDrawCommandsStart=622414740308, SwapBuffers=622790576670, FrameCompleted=622906709829, DequeueBufferDuration=5307, QueueBufferDuration=696134, GpuCompleted=622906709829, SwapBuffersCompleted=622891957241, DisplayPresentTime=0, CommandSubmissionCompleted=622790576670, 
+12-27 10:55:09.562 10572 10584 I OpenGLRenderer: Davey! duration=733ms; Flags=0, FrameTimelineVsyncId=57639, IntendedVsync=622223034194, Vsync=622906367500, InputEventId=0, HandleInputStart=622907174678, AnimationStart=622907175265, PerformTraversalsStart=622907256576, DrawStart=622907469607, FrameDeadline=622939700832, FrameInterval=622906919157, FrameStartTime=16666666, SyncQueued=622908070040, SyncStart=622908097671, IssueDrawCommandsStart=622908419481, SwapBuffers=622917511744, FrameCompleted=622956130159, DequeueBufferDuration=4231, QueueBufferDuration=395105, GpuCompleted=622956130159, SwapBuffersCompleted=622950072158, DisplayPresentTime=0, CommandSubmissionCompleted=622917511744, 
+12-27 10:55:09.573   550   564 D CompatibilityChangeReporter: Compat change id reported: 214016041; UID 10192; state: ENABLED
+12-27 10:55:09.573   550   564 I ImeTracker: dev.tapnaut.samplecalls:cbd3ce8f: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-27 10:55:09.573   550   564 I ImeTracker: dev.tapnaut.samplecalls:cbd3ce8f: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-27 10:55:09.587  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227 
+12-27 10:55:09.588  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-27 10:55:09.596  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=dev.tapnaut.samplecalls fieldId=0 fieldName=null extras=null}, false)
+12-27 10:55:09.597  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-27 10:55:09.597  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-27 10:55:09.614  8529  8643 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-27 10:55:09.614  8529  8643 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-27 10:55:09.648   919   985 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@2fdc142
+12-27 10:55:09.648   550  1927 D CoreBackPreview: Window{4a7d0bc u0 Splash Screen dev.tapnaut.samplecalls EXITING}: Setting back callback null
+12-27 10:55:09.652   550  1902 W InputManager-JNI: Input channel object '4a7d0bc Splash Screen dev.tapnaut.samplecalls (client)' was disposed without first being removed with the input manager!
+12-27 10:55:09.672  3898  3977 D OneSearchSuggestProvider: Shut down the binder channel
+12-27 10:55:09.673  3898  3912 I IPCThreadState: oneway function results for code 2 on binder at 0x723160b7e650 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-27 10:55:09.688  3898  3936 I ImeTracker: com.google.android.apps.nexuslauncher:2defff73: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-27 10:55:09.688  3898  3936 I ImeTracker: com.google.android.apps.nexuslauncher:2defff73: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-27 10:55:09.840   919  1004 D EGL_emulation: app_time_stats: avg=544.25ms min=44.94ms max=1043.56ms count=2
+12-27 10:55:09.989   919  1004 D EGL_emulation: app_time_stats: avg=1184.50ms min=1184.50ms max=1184.50ms count=1
+12-27 10:55:10.582     0     0 I logd    : logdr: UID=2000 GID=2000 PID=10612 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:55:10.177  1789  2058 D PickerSyncController: syncAllMedia
+12-27 10:55:10.178  1789  2058 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+12-27 10:55:10.178  1789  2058 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+12-27 10:55:10.181  1789  2058 D PickerSyncController:    Latest ID/Gen=1407:fa5b11b2-b420-4c53-925d-665cb21cf951:external_primary/163
+12-27 10:55:10.181  1789  2058 D PickerSyncController:    Cached ID/Gen=1407:fa5b11b2-b420-4c53-925d-665cb21cf951:external_primary/153
+12-27 10:55:10.181  1789  2058 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=153, latest=Bundle[{last_media_sync_generation=163, media_collection_id=1407:fa5b11b2-b420-4c53-925d-665cb21cf951:external_primary}]}
+12-27 10:55:10.181  1789  2058 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+12-27 10:55:10.189  1789  2058 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=153}]. Result count: 0. Cursor count: 0
+12-27 10:55:10.189  1789  2058 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+12-27 10:55:10.190  1789  2058 W PickerDbFacade: Unable to promote cloud media with localId: 1000000019
+12-27 10:55:10.190  1789  2058 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=153}]. Result count: 0. Cursor count: 1
+12-27 10:55:10.190  1789  2058 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+12-27 10:55:10.190  1789  2058 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+12-27 10:55:10.190  1789  2058 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+12-27 10:55:10.190  1789  2058 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+12-27 10:55:10.190  1789  2058 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+12-27 10:55:10.190  1789  2058 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+12-27 10:55:10.190  1789  2058 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+12-27 10:55:10.191  1789  2058 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+12-27 10:55:10.191  1789  2058 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+12-27 10:55:10.191  1789  2058 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+12-27 10:55:10.305  1789  8195 W MediaProvider: isAppCloneUserPair for user 0: false
+12-27 10:55:10.345 10616 10616 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-27 10:55:10.359 10616 10620 D CCodec  : allocate(c2.android.avc.encoder)
+12-27 10:55:10.380 10616 10620 I Codec2Client: Available Codec2 services: "default" "software"
+12-27 10:55:10.395 10616 10620 I CCodec  : setting up 'default' as default (vendor) store
+12-27 10:55:10.414   500   500 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--004) for field values of struct #Param::CoreIndex(F-12004)
+12-27 10:55:10.414   500   500 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+12-27 10:55:10.414   500   500 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--004) for field values of struct #Param::CoreIndex(F-12004)
+12-27 10:55:10.414   500   500 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+12-27 10:55:10.416 10616 10620 I CCodec  : Created component [c2.android.avc.encoder]
+12-27 10:55:10.427 10616 10620 D CCodecConfig: read media type: video/avc
+12-27 10:55:10.460   550  1902 D WindowManager: captureDisplay
+12-27 10:55:10.469 10616 10620 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-27 10:55:10.469 10616 10620 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-27 10:55:10.469 10616 10620 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-27 10:55:10.469   550   629 W ProcessStats: Tracking association SourceState{c57086f com.google.android.gms.persistent/10128 ImpBg #14196} whose proc state 6 is better than process ProcessState{5953298 com.google.android.gms/10128 pkg=com.google.android.gms} proc state 14 (1198 skipped)
+12-27 10:55:10.469 10616 10620 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-27 10:55:10.469 10616 10620 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-27 10:55:10.469 10616 10620 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-27 10:55:10.469 10616 10620 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-27 10:55:10.483   550  1981 D OomAdjuster: Not killing cached processes
+12-27 10:55:10.515  6927  9940 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 623 [CONTEXT service_id=218 ]
+12-27 10:55:10.516 10616 10620 D ReflectedParamUpdater: ignored struct field coding.gop.values
+12-27 10:55:10.518 10616 10620 D ReflectedParamUpdater: ignored struct field coding.qp.values
+12-27 10:55:10.531  6927  9940 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 54 uptime_millis: 54 exec_start_elapsed_seconds: 623 [CONTEXT service_id=218 ]
+12-27 10:55:10.536 10616 10620 D CCodecConfig: ignoring local param raw.color (0xc2001809) as it is already supported
+12-27 10:55:10.537 10616 10620 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-27 10:55:10.538 10616 10620 D CCodecConfig: c2 config diff is Dict {
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::i32 coded.average-qp.value = 0
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::float coded.frame-rate.value = 1
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::u32 coded.picture-type.value = 0
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::u32 coded.pl.level = 20492
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::u32 coded.pl.profile = 20481
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 0
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 0
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::u32 coded.vui.color.range = 0
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 0
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::u32 coding.intra-refresh.mode = 0
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::float coding.intra-refresh.period = 0
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::u32 coding.request-sync-frame.value = 0
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::i64 coding.sync-frame-interval.value = 1000000
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   string input.media-type.value = "video/raw"
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   string output.media-type.value = "video/avc"
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::u32 raw.color.matrix = 0
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::u32 raw.color.primaries = 0
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::u32 raw.color.range = 0
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::u32 raw.color.transfer = 0
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::u32 raw.size.height = 16
+12-27 10:55:10.538 10616 10620 D CCodecConfig:   c2::u32 raw.size.width = 16
+12-27 10:55:10.538 10616 10620 D CCodecConfig: }
+12-27 10:55:10.538 10616 10620 W ColorUtils: expected specified color aspects (0:0:0:0)
+12-27 10:55:11.034     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-27 10:55:10.561   156   156 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-27 10:55:10.561 10525 10541 I Gralloc4: mapper 4.x is not supported
+12-27 10:55:10.574 10572 10591 D EGL_emulation: app_time_stats: avg=46.40ms min=19.55ms max=192.56ms count=21
+12-27 10:55:10.575 10616 10616 D CodecSeeding: Seed: codec c2.android.avc.encoder, mediatype video/avc, overrideable 1
+12-27 10:55:10.575 10616 10616 D CodecProperties: setTuningValue(vq-target-bpp,0)
+12-27 10:55:10.575 10616 10616 D CodecProperties: setTuningValue(vq-target-bpp-1080p,1.90)
+12-27 10:55:10.575 10616 10616 D CodecProperties: setTuningValue(vq-target-bpp-720p,2.25)
+12-27 10:55:10.575 10616 10616 D CodecProperties: setTuningValue(vq-target-bpp-540p,2.65)
+12-27 10:55:10.575 10616 10616 D CodecProperties: setTuningValue(vq-target-bpp-480p,3.00)
+12-27 10:55:10.575 10616 10616 D CodecProperties: setTuningValue(vq-target-bpp-320x240,0)
+12-27 10:55:10.575 10616 10616 D CodecProperties: setTuningValue(vq-target-qpmax,-1)
+12-27 10:55:10.575 10616 10616 D CodecProperties: setTuningValue(vq-target-qpmax-1080p,45)
+12-27 10:55:10.575 10616 10616 D CodecProperties: setTuningValue(vq-target-qpmax-720p,43)
+12-27 10:55:10.576 10616 10616 D CodecProperties: setTuningValue(vq-target-qpmax-540p,42)
+12-27 10:55:10.576 10616 10616 D CodecProperties: setTuningValue(vq-target-qpmax-480p,38)
+12-27 10:55:10.576 10616 10616 D CodecProperties: setTuningValue(vq-bitrate-phaseout,1.75)
+12-27 10:55:10.576 10616 10616 D CodecProperties: setTuningValue(vq-boost-missing-qp,0.20)
+12-27 10:55:10.576 10616 10616 D CodecProperties: setFeatureValue(intra-refresh,0)
+12-27 10:55:10.576 10616 10616 D CodecProperties: setFeatureValue(qp-bounds,0)
+12-27 10:55:10.576 10616 10616 D CodecProperties: setFeatureValue(_vq_eligible.device,1)
+12-27 10:55:10.576 10616 10616 D CodecProperties: setFeatureValue(_quality.target,1)
+12-27 10:55:10.576 10616 10616 D CodecSeeding: Seed: codec c2.android.avc.encoder, mediatype video/avc, overrideable 0
+12-27 10:55:10.579 10616 10616 D VQApply : minquality: 1080x2400 outside of shaping range
+12-27 10:55:10.579 10616 10616 D MediaCodec: shapeMediaFormat: deltas(1): AMessage(what = 0x00000000) = {
+12-27 10:55:10.579 10616 10616 D MediaCodec:     int32_t android._encoding-quality-level = 0
+12-27 10:55:10.579 10616 10616 D MediaCodec:   }
+12-27 10:55:10.579 10616 10619 D MediaCodec: flushMediametrics
+12-27 10:55:10.582 10616 10620 D CCodec  : [c2.android.avc.encoder] buffers are bound to CCodec for this session
+12-27 10:55:10.595 10616 10620 D CCodecConfig: no c2 equivalents for color-format
+12-27 10:55:10.595 10616 10620 D CCodecConfig: no c2 equivalents for max-bframes
+12-27 10:55:10.595 10616 10620 D CCodecConfig: no c2 equivalents for flags
+12-27 10:55:10.595 10616 10620 D CCodecConfig: no c2 equivalents for encoder
+12-27 10:55:10.602 10616 10620 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 20000000
+12-27 10:55:10.602 10616 10620 D CCodecConfig:   c2::float coded.frame-rate.value = 60
+12-27 10:55:10.602 10616 10620 D CCodecConfig:   c2::i64 coding.sync-frame-interval.value = 10000000
+12-27 10:55:10.602 10616 10620 D CCodecConfig:   c2::u32 raw.size.height = 2400
+12-27 10:55:10.602 10616 10620 D CCodecConfig:   c2::u32 raw.size.width = 1080
+12-27 10:55:10.602 10616 10620 W ColorUtils: expected specified color aspects (0:0:0:0)
+12-27 10:55:10.602 10616 10620 D CCodec  : encoding statistics level = 0
+12-27 10:55:10.602 10616 10620 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-27 10:55:10.602 10616 10620 D CCodec  :   Rect crop(0, 0, 1079, 2399)
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t color-standard = 0
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t color-range = 0
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t color-transfer = 0
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t frame-rate = 60
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t height = 2400
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t intra-refresh-period = 0
+12-27 10:55:10.602 10616 10620 D CCodec  :   string mime = "video/raw"
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t video-qp-average = 0
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t width = 1080
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t android._dataspace = 0
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t using-sw-read-often = 1
+12-27 10:55:10.602 10616 10620 D CCodec  :   int64_t android._C2MemoryUsage = 1
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t color-format = 2130708361
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t android._color-format = 2130708361
+12-27 10:55:10.602 10616 10620 D CCodec  : }
+12-27 10:55:10.602 10616 10620 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t bitrate = 20000000
+12-27 10:55:10.602 10616 10620 D CCodec  :   Rect crop(0, 0, 1079, 2399)
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t color-standard = 0
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t color-range = 0
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t color-transfer = 0
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t frame-rate = 60
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t height = 2400
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t intra-refresh-period = 0
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t level = 4096
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t max-bitrate = 20000000
+12-27 10:55:10.602 10616 10620 D CCodec  :   string mime = "video/avc"
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t profile = 65536
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t video-qp-average = 0
+12-27 10:55:10.602 10616 10620 D CCodec  :   int32_t width = 1080
+12-27 10:55:10.602 10616 10620 D CCodec  : }
+12-27 10:55:10.602 10616 10620 I CCodecConfig: query failed after returning 13 values (BAD_INDEX)
+12-27 10:55:10.602 10616 10620 D CCodecConfig: c2 config diff is   c2::u32 coded.pl.level = 20494
+12-27 10:55:10.602 10616 10620 W ColorUtils: expected specified color aspects (0:0:0:0)
+12-27 10:55:10.635 10616 10620 D CCodec  : input format changed to AMessage(what = 0x00000000) = {
+12-27 10:55:10.635 10616 10620 D CCodec  :   Rect crop(0, 0, 1079, 2399)
+12-27 10:55:10.635 10616 10620 D CCodec  :   int32_t color-standard = 1
+12-27 10:55:10.635 10616 10620 D CCodec  :   int32_t color-range = 2
+12-27 10:55:10.635 10616 10620 D CCodec  :   int32_t color-transfer = 3
+12-27 10:55:10.635 10616 10620 D CCodec  :   int32_t frame-rate = 60
+12-27 10:55:10.635 10616 10620 D CCodec  :   int32_t height = 2400
+12-27 10:55:10.635 10616 10620 D CCodec  :   int32_t intra-refresh-period = 0
+12-27 10:55:10.635 10616 10620 D CCodec  :   string mime = "video/raw"
+12-27 10:55:10.635 10616 10620 D CCodec  :   int32_t video-qp-average = 0
+12-27 10:55:10.635 10616 10620 D CCodec  :   int32_t width = 1080
+12-27 10:55:10.635 10616 10620 D CCodec  :   int32_t android._dataspace = 260
+12-27 10:55:10.635 10616 10620 D CCodec  :   int32_t using-sw-read-often = 1
+12-27 10:55:10.635 10616 10620 D CCodec  :   int64_t android._C2MemoryUsage = 1
+12-27 10:55:10.635 10616 10620 D CCodec  :   int32_t color-format = 2130708361
+12-27 10:55:10.635 10616 10620 D CCodec  :   int32_t android._color-format = 2130708361
+12-27 10:55:10.635 10616 10620 D CCodec  : }
+12-27 10:55:10.636 10616 10620 D GraphicBufferSource: setting dataspace: 0x104, acquired=0
+12-27 10:55:10.636 10616 10620 D CCodec  : ISConfig not changed
+12-27 10:55:10.681 10616 10620 W Codec2Client: query -- param skipped: index = 1342179345.
+12-27 10:55:10.681 10616 10620 W Codec2Client: query -- param skipped: index = 2415921170.
+12-27 10:55:10.681 10616 10620 D CCodecBufferChannel: [c2.android.avc.encoder#887] Using basic input block pool with poolID 1 => got 1 - OK (0)
+12-27 10:55:10.683 10616 10620 D C2Store : Using DMABUF Heaps
+12-27 10:55:10.690 10525 10629 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-27 10:55:10.696 10616 10620 I CCodecBufferChannel: [c2.android.avc.encoder#887] Created output block pool with allocatorID 16 => poolID 40 - OK
+12-27 10:55:10.696 10616 10620 D CCodecBufferChannel: [c2.android.avc.encoder#887] Configured output block pool ids 40 => OK
+12-27 10:55:10.697   494   494 W ResourceManagerService: Ignoring request to add new resource entry with value <= 0
+12-27 10:55:10.702 10525 10629 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-27 10:55:10.714 10525 10629 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-27 10:55:10.734  1789  5172 I MediaProvider: Deleted 0 0 0 1 0 0 0 items on external_primary due to com.android.shell
+12-27 10:55:10.742  1789  2244 W MediaProvider: isAppCloneUserPair for user 0: false
+12-27 10:55:10.751 10616 10616 D MPEG4Writer: PreAllocation enabled
+12-27 10:55:10.782   423   423 W SurfaceFlinger: Invalid layer stack -1
+12-27 10:55:10.803 10525 10629 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-27 10:55:10.858   156   156 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-27 10:55:10.858 10616 10617 I Gralloc4: mapper 4.x is not supported
+12-27 10:55:11.332     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-27 10:55:10.891   550  3689 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-27 10:55:10.916 10616 10617 D GraphicBufferSource: got buffer with new dataSpace #104
+12-27 10:55:10.916 10616 10617 D C2OMXNode: dataspace changed to 0x104 pixel format: 0x1
+12-27 10:55:10.917   156   156 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-27 10:55:10.955   500 10625 D SimpleC2Component: Using output block pool with poolID 40 => got 40 - 0
+12-27 10:55:10.955   500 10625 D SimpleC2Component: applied 2 configUpdates => BAD_INDEX (6)
+12-27 10:55:10.955   500 10625 D C2SoftAvcEnc: Params width 1080 height 2400 level 50 colorFormat 0 bframes 0
+12-27 10:55:10.982  6927 10452 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 624 [CONTEXT service_id=218 ]
+12-27 10:55:11.008  6927  9940 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 89 uptime_millis: 89 exec_start_elapsed_seconds: 624 [CONTEXT service_id=218 ]
+12-27 10:55:11.094   500 10625 E C2SoftAvcEnc: Unable to set air params = 0x1ad
+12-27 10:55:11.246   919   919 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-27 10:55:11.545 10616 10620 D CCodecConfig: c2 config diff is   Buffer coded.init-data.value = {
+12-27 10:55:11.545 10616 10620 D CCodecConfig:     00000000:  00 00 00 01 67 42 c0 32  8d 68 04 40 12 de 5e 42  ....gB.2.h.@..^B
+12-27 10:55:11.545 10616 10620 D CCodecConfig:     00000010:  02 02 02 0f 08 84 6a 00  00 00 01 68 ce 01 a8 35  ......j....h...5
+12-27 10:55:11.545 10616 10620 D CCodecConfig:     00000020:  c8                                                .
+12-27 10:55:11.545 10616 10620 D CCodecConfig:   }
+12-27 10:55:11.548 10616 10616 D MPEG4Writer: fpathconf _PC_FILESIZEBITS:64
+12-27 10:55:11.548 10616 10616 D MPEG4Writer: File size limit set to 4503599627370495 bytes implicitly
+12-27 10:55:11.549 10616 10616 D MPEG4Writer: MP4WtrCtrlHlpLooper Started
+12-27 10:55:11.549 10616 10616 I MPEG4Writer: limits: 4503599627370495/0 bytes/us, bit rate: -1 bps and the estimated moov size 3192 bytes
+12-27 10:55:11.575 10616 10638 I MPEG4Writer: setStartTimestampUs: 624331598
+12-27 10:55:11.576 10616 10638 I MPEG4Writer: Earliest track starting time: 624331598
+12-27 10:55:11.616 10572 10591 D EGL_emulation: app_time_stats: avg=27.76ms min=6.81ms max=69.84ms count=15
+12-27 10:55:12.523 10616 10639 I MPEG4Writer: setStartTimestampUs: 624331598
+12-27 10:55:12.525 10616 10640 I MPEG4Writer: setStartTimestampUs: 624331598
+12-27 10:55:12.525 10616 10616 D MPEG4Writer: reset()
+12-27 10:55:12.525 10616 10616 D MPEG4Writer: Video track stopping. Stop source
+12-27 10:55:12.525 10616 10616 D MPEG4Writer: Video track source stopping
+12-27 10:55:12.525 10616 10616 D MPEG4Writer: Video track source stopped
+12-27 10:55:12.525 10616 10638 V MediaWriter: Track event err/info msg:101, trackId:1, type:1000,val:-1011
+12-27 10:55:12.525 10616 10640 V MediaWriter: Track event err/info msg:101, trackId:3, type:1000,val:-1011
+12-27 10:55:12.525 10616 10638 I MPEG4Writer: Received total/0-length (4/0) buffers and encoded 4 frames. - Video
+12-27 10:55:12.525 10616 10616 D MPEG4Writer: Video track stopped. Status:0. Stop source
+12-27 10:55:12.525 10616 10616 D MPEG4Writer: Metadata track stopping. Stop source
+12-27 10:55:12.525 10616 10616 D MPEG4Writer: Metadata track source stopping
+12-27 10:55:12.525 10616 10616 D MPEG4Writer: Metadata track source stopped
+12-27 10:55:12.525 10616 10640 W MPEG4Writer: 0-duration samples found: 1
+12-27 10:55:12.525 10616 10640 I MPEG4Writer: Received total/0-length (1/0) buffers and encoded 1 frames. - Metadata
+12-27 10:55:12.526 10616 10639 V MediaWriter: Track event err/info msg:101, trackId:2, type:1000,val:-1011
+12-27 10:55:12.526 10616 10639 W MPEG4Writer: 0-duration samples found: 1
+12-27 10:55:12.526 10616 10639 I MPEG4Writer: Received total/0-length (1/0) buffers and encoded 1 frames. - Metadata
+12-27 10:55:12.526 10616 10616 D MPEG4Writer: Metadata track stopped. Status:0. Stop source
+12-27 10:55:12.526 10616 10616 D MPEG4Writer: Metadata track stopping. Stop source
+12-27 10:55:12.526 10616 10616 D MPEG4Writer: Metadata track source stopping
+12-27 10:55:12.526 10616 10616 D MPEG4Writer: Metadata track source stopped
+12-27 10:55:12.526 10616 10616 D MPEG4Writer: Metadata track stopped. Status:0. Stop source
+12-27 10:55:12.526 10616 10616 D MPEG4Writer: Duration from tracks range is [0, 353455] us
+12-27 10:55:12.526 10616 10636 D MPEG4Writer: 1 chunks are written in the last batch
+12-27 10:55:12.526 10616 10616 D MPEG4Writer: WriterThread stopped. Status:0
+12-27 10:55:12.526 10616 10616 I MPEG4Writer: Adjust the moov start time from 624331598 us -> 624331598 us
+12-27 10:55:12.526 10616 10616 I MPEG4Writer: MOOV atom was written to the file
+12-27 10:55:12.526 10616 10616 D MPEG4Writer: release()
+12-27 10:55:12.526 10616 10616 D MPEG4Writer: ftruncate mPreAllocateFileEndOffset:57458 mOffset:1679 mMdatEndOffset:54390 diff:3068
+12-27 10:55:12.538 10616 10616 D MPEG4Writer: final fsync() takes 10 ms, file size 54390
+12-27 10:55:12.538 10616 10616 D MPEG4Writer: MP4WtrCtrlHlpLooper stopped
+12-27 10:55:12.538 10616 10616 D MPEG4Writer: Top 5 write durations(microseconds): #1:4 #2:4 #3:7 #4:14 #5:37
+12-27 10:55:12.592 10616 10618 W GraphicBufferSource: released unpopulated slots: [18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
+12-27 10:55:12.629 10572 10591 D EGL_emulation: app_time_stats: avg=25.45ms min=5.75ms max=53.05ms count=18
+12-27 10:55:12.843 10616 10620 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-27 10:55:12.845   500   500 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-27 10:55:12.845   500   500 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-27 10:55:12.846 10616 10616 D MediaCodec: flushMediametrics
+12-27 10:55:12.899   550  1902 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-27 10:55:12.905   550  1902 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+12-27 10:55:12.931   550   567 I ActivityManager: Broadcast completed: result=0
+12-27 10:55:12.937 10616 10616 D ScreenRecord: success
+12-27 10:55:12.939 10616 10616 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-27 10:55:12.949 10616 10616 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-27 10:55:12.953   500   500 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7e0562234a68 cached: 0/0M, 0/0% in use; allocs: 5, 80% recycled; transfers: 5, 80% unfetched
+12-27 10:55:12.963  1789  2518 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-27 10:55:13.091  1789  2518 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-27 10:55:13.211  6927 10171 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 626 [CONTEXT service_id=218 ]
+12-27 10:55:13.277  6927 10452 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 69 uptime_millis: 69 exec_start_elapsed_seconds: 626 [CONTEXT service_id=218 ]
+12-27 10:55:13.659 10572 10591 D EGL_emulation: app_time_stats: avg=30.91ms min=7.53ms max=71.86ms count=25
+12-27 10:55:14.082  7019 10506 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
+12-27 10:55:14.284  1789  2244 I MediaProvider: Deleted 0 0 0 1 0 0 0 items on external_primary due to com.android.shell
+12-27 10:55:14.406  6927  9940 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 627 [CONTEXT service_id=218 ]
+12-27 10:55:14.886     0     0 I logd    : logdr: UID=2000 GID=2000 PID=10669 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-27 10:55:14.421  6927  9940 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 74 uptime_millis: 74 exec_start_elapsed_seconds: 627 [CONTEXT service_id=218 ]

@@ -1,0 +1,1212 @@
+--------- beginning of main
+12-27 10:51:59.793   919   939 I ndroid.systemui: NativeAlloc concurrent copying GC freed 264997(13MB) AllocSpace objects, 67(1340KB) LOS objects, 49% free, 18MB/37MB, paused 44us,325us total 310.280ms
+12-27 10:51:59.820  7019  7948 I Icing   : doRemovePackageData dev.tapnaut.samplecalls
+--------- beginning of system
+12-27 10:51:59.832   550   550 W AccessibilityManagerService:  wait for adding window timeout: 44
+12-27 10:51:59.841  6927  9530 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_DATA_CLEARED [CONTEXT service_id=17 ]
+12-27 10:51:59.857   922   922 D PersistedStoragePackageUninstalledReceiver: Received android.intent.action.PACKAGE_DATA_CLEARED for dev.tapnaut.samplecalls for u0
+--------- beginning of kernel
+12-27 10:52:00.399     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9542 b tail=0 logMask=99 pid=0 start=1798368719000000000ns deadline=0ns
+12-27 10:52:00.012  1777  2137 I AiAiEcho: Predicting[0]: 
+12-27 10:52:00.012  1777  2137 I AiAiEcho: EchoTargets: 
+12-27 10:52:00.012  1777  2137 I AiAiEcho: Filtered by AiAi flag check: 
+12-27 10:52:00.012  1777  2137 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-27 10:52:00.013  1777  2137 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-27 10:52:00.029   919   919 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-27 10:52:00.033   919  1004 D EGL_emulation: app_time_stats: avg=12196.76ms min=12196.76ms max=12196.76ms count=1
+12-27 10:52:00.213   550  2372 D CompatibilityChangeReporter: Compat change id reported: 161252188; UID 10192; state: DISABLED
+12-27 10:52:00.213   550  2372 W ActivityTaskManager: callingPackage for (uid=2000, pid=9547) has no WPC
+12-27 10:52:00.214   550  2372 D CompatibilityChangeReporter: Compat change id reported: 265464455; UID 10192; state: DISABLED
+12-27 10:52:00.214   550  2372 D CompatibilityChangeReporter: Compat change id reported: 265452344; UID 10192; state: DISABLED
+12-27 10:52:00.214   550  2372 D CompatibilityChangeReporter: Compat change id reported: 266124927; UID 10192; state: DISABLED
+12-27 10:52:00.214   550  2372 D CompatibilityChangeReporter: Compat change id reported: 265451093; UID 10192; state: DISABLED
+12-27 10:52:00.214   550  2372 D CompatibilityChangeReporter: Compat change id reported: 265456536; UID 10192; state: DISABLED
+12-27 10:52:00.214   550  2372 D CompatibilityChangeReporter: Compat change id reported: 255940284; UID 10192; state: DISABLED
+12-27 10:52:00.214   550  2372 D CompatibilityChangeReporter: Compat change id reported: 236283604; UID 10192; state: DISABLED
+12-27 10:52:00.215   550  2372 D CompatibilityChangeReporter: Compat change id reported: 263959004; UID 10192; state: DISABLED
+12-27 10:52:00.215   550  2372 D CompatibilityChangeReporter: Compat change id reported: 264304459; UID 10192; state: DISABLED
+12-27 10:52:00.215   550  2372 D CompatibilityChangeReporter: Compat change id reported: 264301586; UID 10192; state: DISABLED
+12-27 10:52:00.215   550  2372 D CompatibilityChangeReporter: Compat change id reported: 254631730; UID 10192; state: DISABLED
+12-27 10:52:00.215   550  2372 D CompatibilityChangeReporter: Compat change id reported: 273509367; UID 10192; state: DISABLED
+12-27 10:52:00.215   550  2372 D CompatibilityChangeReporter: Compat change id reported: 263259275; UID 10192; state: DISABLED
+12-27 10:52:00.215   550  2372 D CompatibilityChangeReporter: Compat change id reported: 174042980; UID 10192; state: DISABLED
+12-27 10:52:00.215   550  2372 D CompatibilityChangeReporter: Compat change id reported: 174042936; UID 10192; state: DISABLED
+12-27 10:52:00.215   550  2372 D CompatibilityChangeReporter: Compat change id reported: 181136395; UID 10192; state: DISABLED
+12-27 10:52:00.215   550  2372 D CompatibilityChangeReporter: Compat change id reported: 194480991; UID 10192; state: ENABLED
+12-27 10:52:00.218   550  2372 D CompatibilityChangeReporter: Compat change id reported: 184838306; UID 10192; state: DISABLED
+12-27 10:52:00.218   550  2372 D CompatibilityChangeReporter: Compat change id reported: 185004937; UID 10192; state: DISABLED
+12-27 10:52:00.219   550  2372 D CompatibilityChangeReporter: Compat change id reported: 197654537; UID 10192; state: ENABLED
+12-27 10:52:00.220   550  2372 V SplashScreenExceptionList: SplashScreen checking exception for package dev.tapnaut.samplecalls (target sdk:34) -> false
+12-27 10:52:00.220   550  2372 D CompatibilityChangeReporter: Compat change id reported: 205907456; UID 10192; state: ENABLED
+12-27 10:52:00.222   919   967 V WindowManagerShell: Transition requested: android.os.BinderProxy@6cbe3cc TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=15 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=dev.tapnaut.samplecalls/.MainActivity } baseActivity=ComponentInfo{dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity} topActivity=ComponentInfo{dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity} origActivity=null realActivity=ComponentInfo{dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity} numActivities=1 lastActiveTime=433637 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@5615} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{39d3d2a dev.tapnaut.samplecalls.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 10:52:00.223   550  2372 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=dev.tapnaut.samplecalls/.MainActivity} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-27 10:52:00.224   550   570 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10192; state: DISABLED
+12-27 10:52:00.224   550   570 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 10192; state: DISABLED
+12-27 10:52:00.224   550   570 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 10192; state: DISABLED
+12-27 10:52:00.224   550   570 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10192; state: ENABLED
+12-27 10:52:00.230   550   580 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10192; state: ENABLED
+12-27 10:52:00.235   919   986 D SplashScreenView: Build android.window.SplashScreenView{57bab18 V.E...... ......ID 0,0-0,0}
+12-27 10:52:00.235   919   986 D SplashScreenView: Icon: view: android.widget.ImageView{595971 V.ED..... ......I. 0,0-0,0 #10204f0 android:id/splashscreen_icon_view} drawable: com.android.wm.shell.startingsurface.SplashscreenIconDrawableFactory$ImmobileIconDrawable@db1b356 size: 420
+12-27 10:52:00.235   919   986 D SplashScreenView: Branding: view: android.view.View{3d1bfd7 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-27 10:52:00.240   423   423 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-27 10:52:00.248   550   641 D CompatibilityChangeReporter: Compat change id reported: 265195908; UID 10192; state: ENABLED
+12-27 10:52:00.254   550  2438 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10192; state: DISABLED
+12-27 10:52:00.254   550  2438 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 10192; state: DISABLED
+12-27 10:52:00.267   550  2438 D CoreBackPreview: Window{68bf0a8 u0 Splash Screen dev.tapnaut.samplecalls}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@eb8aea7, mPriority=0, mIsAnimationCallback=false}
+12-27 10:52:00.286   359   359 D Zygote  : Forked child process 9550
+12-27 10:52:00.313  9550  9550 I aut.samplecalls: Using CollectorTypeCC GC.
+12-27 10:52:00.314  9550  9550 W aut.samplecalls: Unexpected CPU variant for x86: x86_64.
+12-27 10:52:00.314  9550  9550 W aut.samplecalls: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-27 10:52:00.347   550   580 W ActivityManager: Slow operation: 123ms so far, now at startProcess: returned from zygote!
+12-27 10:52:00.348   550   580 W ActivityManager: Slow operation: 124ms so far, now at startProcess: done updating battery stats
+12-27 10:52:00.348   550   580 W ActivityManager: Slow operation: 124ms so far, now at startProcess: building log message
+12-27 10:52:00.348   550   580 I ActivityManager: Start proc 9550:dev.tapnaut.samplecalls/u0a192 for next-top-activity {dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity}
+12-27 10:52:00.348   550   580 W ActivityManager: Slow operation: 124ms so far, now at startProcess: starting to update pids map
+12-27 10:52:00.353  9550  9550 E aut.samplecalls: Not starting debugger since process cannot load the jdwp agent.
+12-27 10:52:00.368   550   580 W ActivityManager: Slow operation: 143ms so far, now at startProcess: done updating pids map
+12-27 10:52:00.393   550  2438 W ActivityTaskManager: takeTaskSnapshot: taskId=15 not found or not visible
+12-27 10:52:00.425  1829  1829 I GsaVoiceInteractionSrv: Handling ACTION_STOP_HOTWORD
+12-27 10:52:00.426  1829  2200 E HwDetectorWithState: a: 3
+12-27 10:52:00.439  9550  9550 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10192; state: ENABLED
+12-27 10:52:00.439  9550  9550 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10192; state: ENABLED
+12-27 10:52:00.459   550  2438 D CompatibilityChangeReporter: Compat change id reported: 170503758; UID 10192; state: ENABLED
+12-27 10:52:00.460  9550  9550 W ziparchive: Unable to open '/data/app/~~Gh7XKGMCWTW1Zf13ebbgCg==/dev.tapnaut.samplecalls-ThhrJUuSZSS5Cbju5LW4jw==/base.dm': No such file or directory
+12-27 10:52:00.461  9550  9550 W ziparchive: Unable to open '/data/app/~~Gh7XKGMCWTW1Zf13ebbgCg==/dev.tapnaut.samplecalls-ThhrJUuSZSS5Cbju5LW4jw==/base.dm': No such file or directory
+12-27 10:52:00.465  9550  9550 D nativeloader: Configuring clns-6 for other apk /data/app/~~Gh7XKGMCWTW1Zf13ebbgCg==/dev.tapnaut.samplecalls-ThhrJUuSZSS5Cbju5LW4jw==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~Gh7XKGMCWTW1Zf13ebbgCg==/dev.tapnaut.samplecalls-ThhrJUuSZSS5Cbju5LW4jw==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/dev.tapnaut.samplecalls
+12-27 10:52:00.483  9550  9550 V GraphicsEnvironment: Currently set values for:
+12-27 10:52:00.483  9550  9550 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-27 10:52:00.483  9550  9550 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-27 10:52:00.483  9550  9550 V GraphicsEnvironment: ANGLE GameManagerService for dev.tapnaut.samplecalls: false
+12-27 10:52:00.483  9550  9550 V GraphicsEnvironment: dev.tapnaut.samplecalls is not listed in per-application setting
+12-27 10:52:00.483  9550  9550 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-27 10:52:00.484   550  2438 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10192. pid: 9550
+12-27 10:52:00.494   919   967 V WindowManagerShell: onTransitionReady android.os.BinderProxy@6cbe3cc: {id=40 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@89fcceb} m=OPEN f=NONE leash=Surface(name=Task=15)/@0xc35045c sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@53c0a48} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x50f1365 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-27 10:52:00.494   919   967 V WindowManagerShell: Playing animation for (#40)android.os.BinderProxy@6cbe3cc@0
+12-27 10:52:00.494   919   967 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@5295e96
+12-27 10:52:00.494   919   967 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@b732a17
+12-27 10:52:00.494   919   967 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@ba61e04
+12-27 10:52:00.494   919   967 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@df82fed
+12-27 10:52:00.494   919   967 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+12-27 10:52:00.494   919   967 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@f94ce22
+12-27 10:52:00.497   919   967 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@97650b3
+12-27 10:52:00.497   919   967 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@1691670
+12-27 10:52:00.497   919   967 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=40 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@89fcceb} m=OPEN f=NONE leash=Surface(name=Task=15)/@0xc35045c sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@53c0a48} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x50f1365 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-27 10:52:00.498   919   967 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a6dac97, appThread = android.app.IApplicationThread$Stub$Proxy@f12ae84, debugName = LauncherToDream }}
+12-27 10:52:00.498   919   967 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a38b66d, appThread = android.app.IApplicationThread$Stub$Proxy@70912a2, debugName = QuickstepLaunchHome }}
+12-27 10:52:00.498   919   967 V WindowManagerShell:  Delegate animation for #40 to null
+12-27 10:52:00.498   919   967 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultTransitionHandler@e746fa5
+12-27 10:52:00.498   919   967 V WindowManagerShell: start default transition animation, info = {id=40 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@89fcceb} m=OPEN f=NONE leash=Surface(name=Task=15)/@0xc35045c sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@53c0a48} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x50f1365 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-27 10:52:00.498   919   967 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@93b9e06 animAttr=0x13 type=OPEN isEntrance=false
+12-27 10:52:00.500   919   967 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@ee39492 animAttr=0x12 type=OPEN isEntrance=true
+12-27 10:52:00.503   550   567 V WindowManager: Sent Transition #40 createdAt=12-27 10:52:00.216 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=15 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=dev.tapnaut.samplecalls/.MainActivity } baseActivity=ComponentInfo{dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity} topActivity=ComponentInfo{dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity} origActivity=null realActivity=ComponentInfo{dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity} numActivities=1 lastActiveTime=433637 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{90d54ec Task{19144bc #15 type=standard A=10192:dev.tapnaut.samplecalls}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{51540b5 dev.tapnaut.samplecalls.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 10:52:00.503   550   567 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-27 10:52:00.503   550   567 V WindowManager:     info={id=40 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{90d54ec Task{19144bc #15 type=standard A=10192:dev.tapnaut.samplecalls}}} m=OPEN f=NONE leash=Surface(name=Task=15)/@0xe7bf13e sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{68d3fdd Task{57ee4bd #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xaef6e32 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-27 10:52:00.504   919   967 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@e746fa5
+12-27 10:52:00.513   550   570 I ActivityTaskManager: Destroy timeout of remove-task, attempt to kill Task{fafdd87 #14 type=standard A=10192:dev.tapnaut.samplecalls}
+12-27 10:52:00.515  9550  9569 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-27 10:52:00.520  9550  9569 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-27 10:52:00.522   919   967 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#40)android.os.BinderProxy@6cbe3cc@0
+12-27 10:52:00.524   550   567 V WindowManager: Finish Transition #40: created at 12-27 10:52:00.216 collect-started=0.028ms request-sent=5.588ms started=7.741ms ready=196.191ms sent=276.824ms finished=307.382ms
+12-27 10:52:00.527  9550  9569 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-27 10:52:00.528   919   967 V WindowManagerShell: Track 0 became idle
+12-27 10:52:00.529   919   967 V WindowManagerShell: All active transition animations finished
+12-27 10:52:00.572  9550  9550 D CompatibilityChangeReporter: Compat change id reported: 210923482; UID 10192; state: ENABLED
+12-27 10:52:00.613  9550  9550 D CompatibilityChangeReporter: Compat change id reported: 171228096; UID 10192; state: ENABLED
+12-27 10:52:00.663   550  2438 D ConnectivityService: requestNetwork for uid/pid:10192/9550 activeRequest: null callbackRequest: 168 [NetworkRequest [ REQUEST id=169, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: dev.tapnaut.samplecalls UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-27 10:52:00.664  9550  9550 I SampleCalls: started
+12-27 10:52:00.669   550   849 D ConnectivityService: NetReassign [169 : null → 105] [c 0] [a 1] [i 1]
+12-27 10:52:00.669   550   842 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=169, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: dev.tapnaut.samplecalls UnderlyingNetworks: Null] ]
+12-27 10:52:00.669   550   842 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=169, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: dev.tapnaut.samplecalls UnderlyingNetworks: Null] ]
+12-27 10:52:00.669   550   842 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=169, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: dev.tapnaut.samplecalls UnderlyingNetworks: Null] ]
+12-27 10:52:00.670   550   842 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=169, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: dev.tapnaut.samplecalls UnderlyingNetworks: Null] ]
+12-27 10:52:00.674  9550  9550 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10192; state: DISABLED
+12-27 10:52:00.677  9550  9550 W OpenGLRenderer: Unknown dataspace 0
+12-27 10:52:00.681  9550  9550 I SampleCalls: network: online
+12-27 10:52:00.681  9550  9550 I SampleCalls: network: online
+12-27 10:52:00.697   550  2442 D CoreBackPreview: Window{758c125 u0 dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5ace308, mPriority=0, mIsAnimationCallback=false}
+12-27 10:52:00.748   919  1004 D EGL_emulation: app_time_stats: avg=12711.47ms min=12711.47ms max=12711.47ms count=1
+12-27 10:52:00.752  9550  9550 D AutofillManager: notifyViewEnteredForFillDialog:1073741824
+12-27 10:52:00.752  9550  9550 D AutofillManager: notifyViewEnteredForFillDialog:1073741825
+12-27 10:52:00.777  9550  9568 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-27 10:52:00.786   550   550 W AccessibilityManagerService:  wait for adding window timeout: 47
+12-27 10:52:01.334     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-27 10:52:00.855   156   156 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-27 10:52:00.856  9550  9568 I Gralloc4: mapper 4.x is not supported
+12-27 10:52:01.256   550   550 W AccessibilityManagerService:  wait for adding window timeout: 48
+12-27 10:52:01.431  9550  9550 I Choreographer: Skipped 43 frames!  The application may be doing too much work on its main thread.
+12-27 10:52:01.431   550   567 W ziparchive: Unable to open '/data/app/~~Gh7XKGMCWTW1Zf13ebbgCg==/dev.tapnaut.samplecalls-ThhrJUuSZSS5Cbju5LW4jw==/base.dm': No such file or directory
+12-27 10:52:01.432   550   567 I ActivityTaskManager: Displayed dev.tapnaut.samplecalls/.MainActivity for user 0: +1s217ms
+12-27 10:52:01.440   919   919 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-27 10:52:01.446  3898  3936 I ImeTracker: com.google.android.apps.nexuslauncher:b0b02904: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-27 10:52:01.447   550  1903 I ImeTracker: com.google.android.apps.nexuslauncher:b0b02904: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-27 10:52:01.455   919   985 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@f2daee2
+12-27 10:52:01.456   550  1903 D CoreBackPreview: Window{68bf0a8 u0 Splash Screen dev.tapnaut.samplecalls EXITING}: Setting back callback null
+12-27 10:52:01.457   550  1903 W InputManager-JNI: Input channel object '68bf0a8 Splash Screen dev.tapnaut.samplecalls (client)' was disposed without first being removed with the input manager!
+12-27 10:52:01.459  3898  3977 D OneSearchSuggestProvider: Shut down the binder channel
+12-27 10:52:01.460  3898  3911 I IPCThreadState: oneway function results for code 2 on binder at 0x723160b7cca0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-27 10:52:01.467   550  1903 D CompatibilityChangeReporter: Compat change id reported: 214016041; UID 10192; state: ENABLED
+12-27 10:52:01.467   550  1903 I ImeTracker: dev.tapnaut.samplecalls:80d2bcd9: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-27 10:52:01.467   550  1903 I ImeTracker: dev.tapnaut.samplecalls:80d2bcd9: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-27 10:52:01.483  9550  9564 I OpenGLRenderer: Davey! duration=747ms; Flags=1, FrameTimelineVsyncId=46862, IntendedVsync=434106375052, Vsync=434106375052, InputEventId=0, HandleInputStart=434107871415, AnimationStart=434107871892, PerformTraversalsStart=434107872159, DrawStart=434301180823, FrameDeadline=434123041718, FrameInterval=434107856604, FrameStartTime=16666666, SyncQueued=434309473723, SyncStart=434313056224, IssueDrawCommandsStart=434314892914, SwapBuffers=434705171637, FrameCompleted=434857770971, DequeueBufferDuration=3474, QueueBufferDuration=402525, GpuCompleted=434857770971, SwapBuffersCompleted=434835581570, DisplayPresentTime=0, CommandSubmissionCompleted=434705171637, 
+12-27 10:52:01.487  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227 
+12-27 10:52:01.487  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-27 10:52:01.487  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=dev.tapnaut.samplecalls fieldId=0 fieldName=null extras=null}, false)
+12-27 10:52:01.488  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-27 10:52:01.490  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-27 10:52:01.507  9550  9563 I OpenGLRenderer: Davey! duration=771ms; Flags=0, FrameTimelineVsyncId=46876, IntendedVsync=434123041718, Vsync=434839708356, InputEventId=0, HandleInputStart=434848045289, AnimationStart=434848046271, PerformTraversalsStart=434848194941, DrawStart=434848531517, FrameDeadline=434889708354, FrameInterval=434847035929, FrameStartTime=16666666, SyncQueued=434849809862, SyncStart=434850337141, IssueDrawCommandsStart=434850453321, SwapBuffers=434854458220, FrameCompleted=434895118958, DequeueBufferDuration=4009, QueueBufferDuration=237901, GpuCompleted=434895118958, SwapBuffersCompleted=434874309922, DisplayPresentTime=0, CommandSubmissionCompleted=434854458220, 
+12-27 10:52:01.519   919  1004 D EGL_emulation: app_time_stats: avg=493.81ms min=22.88ms max=775.24ms count=3
+12-27 10:52:02.421     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9588 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:02.068   500   917 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-27 10:52:02.178  1789  2240 W MediaProvider: isAppCloneUserPair for user 0: false
+12-27 10:52:02.222  9592  9592 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-27 10:52:02.227  9592  9597 D CCodec  : allocate(c2.android.avc.encoder)
+12-27 10:52:02.237  9592  9597 I Codec2Client: Available Codec2 services: "default" "software"
+12-27 10:52:02.248  9592  9597 I CCodec  : setting up 'default' as default (vendor) store
+12-27 10:52:02.276   500  5784 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--004) for field values of struct #Param::CoreIndex(F-12004)
+12-27 10:52:02.276   500  5784 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+12-27 10:52:02.276   500  5784 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--004) for field values of struct #Param::CoreIndex(F-12004)
+12-27 10:52:02.276   500  5784 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+12-27 10:52:02.291  9592  9597 I CCodec  : Created component [c2.android.avc.encoder]
+12-27 10:52:02.304  9592  9597 D CCodecConfig: read media type: video/avc
+12-27 10:52:02.351  6927  9161 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 435 [CONTEXT service_id=218 ]
+12-27 10:52:02.365  6927  9477 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 65 uptime_millis: 65 exec_start_elapsed_seconds: 435 [CONTEXT service_id=218 ]
+12-27 10:52:02.382  9592  9597 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-27 10:52:02.402  9592  9597 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-27 10:52:02.403  9592  9597 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-27 10:52:02.403  9592  9597 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-27 10:52:02.403  9592  9597 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-27 10:52:02.404  9592  9597 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-27 10:52:02.404  9592  9597 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-27 10:52:02.419  9592  9597 D ReflectedParamUpdater: ignored struct field coding.gop.values
+12-27 10:52:02.420  9592  9597 D ReflectedParamUpdater: ignored struct field coding.qp.values
+12-27 10:52:02.429  9592  9597 D CCodecConfig: ignoring local param raw.color (0xc2001809) as it is already supported
+12-27 10:52:02.433  9592  9597 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-27 10:52:02.434  9592  9597 D CCodecConfig: c2 config diff is Dict {
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::i32 coded.average-qp.value = 0
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::float coded.frame-rate.value = 1
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::u32 coded.picture-type.value = 0
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::u32 coded.pl.level = 20492
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::u32 coded.pl.profile = 20481
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 0
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 0
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::u32 coded.vui.color.range = 0
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 0
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::u32 coding.intra-refresh.mode = 0
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::float coding.intra-refresh.period = 0
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::u32 coding.request-sync-frame.value = 0
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::i64 coding.sync-frame-interval.value = 1000000
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   string input.media-type.value = "video/raw"
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   string output.media-type.value = "video/avc"
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::u32 raw.color.matrix = 0
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::u32 raw.color.primaries = 0
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::u32 raw.color.range = 0
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::u32 raw.color.transfer = 0
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::u32 raw.size.height = 16
+12-27 10:52:02.434  9592  9597 D CCodecConfig:   c2::u32 raw.size.width = 16
+12-27 10:52:02.434  9592  9597 D CCodecConfig: }
+12-27 10:52:02.434  9592  9597 W ColorUtils: expected specified color aspects (0:0:0:0)
+12-27 10:52:02.441   550  2442 D WindowManager: captureDisplay
+12-27 10:52:02.479  9592  9592 D CodecSeeding: Seed: codec c2.android.avc.encoder, mediatype video/avc, overrideable 1
+12-27 10:52:02.479  9592  9592 D CodecProperties: setTuningValue(vq-target-bpp,0)
+12-27 10:52:02.479  9592  9592 D CodecProperties: setTuningValue(vq-target-bpp-1080p,1.90)
+12-27 10:52:02.479  9592  9592 D CodecProperties: setTuningValue(vq-target-bpp-720p,2.25)
+12-27 10:52:02.479  9592  9592 D CodecProperties: setTuningValue(vq-target-bpp-540p,2.65)
+12-27 10:52:02.479  9592  9592 D CodecProperties: setTuningValue(vq-target-bpp-480p,3.00)
+12-27 10:52:02.479  9592  9592 D CodecProperties: setTuningValue(vq-target-bpp-320x240,0)
+12-27 10:52:02.479  9592  9592 D CodecProperties: setTuningValue(vq-target-qpmax,-1)
+12-27 10:52:02.479  9592  9592 D CodecProperties: setTuningValue(vq-target-qpmax-1080p,45)
+12-27 10:52:02.479  9592  9592 D CodecProperties: setTuningValue(vq-target-qpmax-720p,43)
+12-27 10:52:02.479  9592  9592 D CodecProperties: setTuningValue(vq-target-qpmax-540p,42)
+12-27 10:52:02.479  9592  9592 D CodecProperties: setTuningValue(vq-target-qpmax-480p,38)
+12-27 10:52:02.480  9592  9592 D CodecProperties: setTuningValue(vq-bitrate-phaseout,1.75)
+12-27 10:52:02.480  9592  9592 D CodecProperties: setTuningValue(vq-boost-missing-qp,0.20)
+12-27 10:52:02.480  9592  9592 D CodecProperties: setFeatureValue(intra-refresh,0)
+12-27 10:52:02.480  9592  9592 D CodecProperties: setFeatureValue(qp-bounds,0)
+12-27 10:52:02.480  9592  9592 D CodecProperties: setFeatureValue(_vq_eligible.device,1)
+12-27 10:52:02.480  9592  9592 D CodecProperties: setFeatureValue(_quality.target,1)
+12-27 10:52:02.480  9592  9592 D CodecSeeding: Seed: codec c2.android.avc.encoder, mediatype video/avc, overrideable 0
+12-27 10:52:02.480  9592  9592 D VQApply : minquality: 1080x2400 outside of shaping range
+12-27 10:52:02.480  9592  9592 D MediaCodec: shapeMediaFormat: deltas(1): AMessage(what = 0x00000000) = {
+12-27 10:52:02.480  9592  9592 D MediaCodec:     int32_t android._encoding-quality-level = 0
+12-27 10:52:02.480  9592  9592 D MediaCodec:   }
+12-27 10:52:02.480  9592  9596 D MediaCodec: flushMediametrics
+12-27 10:52:02.480  9550  9568 D EGL_emulation: app_time_stats: avg=43.03ms min=23.62ms max=138.15ms count=21
+12-27 10:52:02.481  9592  9597 D CCodec  : [c2.android.avc.encoder] buffers are bound to CCodec for this session
+12-27 10:52:02.485  9592  9597 D CCodecConfig: no c2 equivalents for color-format
+12-27 10:52:02.485  9592  9597 D CCodecConfig: no c2 equivalents for max-bframes
+12-27 10:52:02.485  9592  9597 D CCodecConfig: no c2 equivalents for flags
+12-27 10:52:02.485  9592  9597 D CCodecConfig: no c2 equivalents for encoder
+12-27 10:52:02.498  9592  9597 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 20000000
+12-27 10:52:02.498  9592  9597 D CCodecConfig:   c2::float coded.frame-rate.value = 60
+12-27 10:52:02.498  9592  9597 D CCodecConfig:   c2::i64 coding.sync-frame-interval.value = 10000000
+12-27 10:52:02.498  9592  9597 D CCodecConfig:   c2::u32 raw.size.height = 2400
+12-27 10:52:02.498  9592  9597 D CCodecConfig:   c2::u32 raw.size.width = 1080
+12-27 10:52:02.498  9592  9597 W ColorUtils: expected specified color aspects (0:0:0:0)
+12-27 10:52:02.516  9592  9597 D CCodec  : encoding statistics level = 0
+12-27 10:52:02.516  9592  9597 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-27 10:52:02.516  9592  9597 D CCodec  :   Rect crop(0, 0, 1079, 2399)
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t color-standard = 0
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t color-range = 0
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t color-transfer = 0
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t frame-rate = 60
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t height = 2400
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t intra-refresh-period = 0
+12-27 10:52:02.516  9592  9597 D CCodec  :   string mime = "video/raw"
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t video-qp-average = 0
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t width = 1080
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t android._dataspace = 0
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t using-sw-read-often = 1
+12-27 10:52:02.516  9592  9597 D CCodec  :   int64_t android._C2MemoryUsage = 1
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t color-format = 2130708361
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t android._color-format = 2130708361
+12-27 10:52:02.516  9592  9597 D CCodec  : }
+12-27 10:52:02.516  9592  9597 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t bitrate = 20000000
+12-27 10:52:02.516  9592  9597 D CCodec  :   Rect crop(0, 0, 1079, 2399)
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t color-standard = 0
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t color-range = 0
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t color-transfer = 0
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t frame-rate = 60
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t height = 2400
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t intra-refresh-period = 0
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t level = 4096
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t max-bitrate = 20000000
+12-27 10:52:02.516  9592  9597 D CCodec  :   string mime = "video/avc"
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t profile = 65536
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t video-qp-average = 0
+12-27 10:52:02.516  9592  9597 D CCodec  :   int32_t width = 1080
+12-27 10:52:02.516  9592  9597 D CCodec  : }
+12-27 10:52:02.517  9592  9597 I CCodecConfig: query failed after returning 13 values (BAD_INDEX)
+12-27 10:52:02.517  9592  9597 D CCodecConfig: c2 config diff is   c2::u32 coded.pl.level = 20494
+12-27 10:52:02.517  9592  9597 W ColorUtils: expected specified color aspects (0:0:0:0)
+12-27 10:52:02.558  9592  9597 D CCodec  : input format changed to AMessage(what = 0x00000000) = {
+12-27 10:52:02.558  9592  9597 D CCodec  :   Rect crop(0, 0, 1079, 2399)
+12-27 10:52:02.558  9592  9597 D CCodec  :   int32_t color-standard = 1
+12-27 10:52:02.558  9592  9597 D CCodec  :   int32_t color-range = 2
+12-27 10:52:02.558  9592  9597 D CCodec  :   int32_t color-transfer = 3
+12-27 10:52:02.558  9592  9597 D CCodec  :   int32_t frame-rate = 60
+12-27 10:52:02.558  9592  9597 D CCodec  :   int32_t height = 2400
+12-27 10:52:02.558  9592  9597 D CCodec  :   int32_t intra-refresh-period = 0
+12-27 10:52:02.558  9592  9597 D CCodec  :   string mime = "video/raw"
+12-27 10:52:02.558  9592  9597 D CCodec  :   int32_t video-qp-average = 0
+12-27 10:52:02.558  9592  9597 D CCodec  :   int32_t width = 1080
+12-27 10:52:02.558  9592  9597 D CCodec  :   int32_t android._dataspace = 260
+12-27 10:52:02.558  9592  9597 D CCodec  :   int32_t using-sw-read-often = 1
+12-27 10:52:02.558  9592  9597 D CCodec  :   int64_t android._C2MemoryUsage = 1
+12-27 10:52:02.558  9592  9597 D CCodec  :   int32_t color-format = 2130708361
+12-27 10:52:02.558  9592  9597 D CCodec  :   int32_t android._color-format = 2130708361
+12-27 10:52:02.558  9592  9597 D CCodec  : }
+12-27 10:52:02.559  9592  9597 D GraphicBufferSource: setting dataspace: 0x104, acquired=0
+12-27 10:52:02.559  9592  9597 D CCodec  : ISConfig not changed
+12-27 10:52:02.559  9592  9597 W Codec2Client: query -- param skipped: index = 1342179345.
+12-27 10:52:02.559  9592  9597 W Codec2Client: query -- param skipped: index = 2415921170.
+12-27 10:52:02.559  9592  9597 D CCodecBufferChannel: [c2.android.avc.encoder#760] Using basic input block pool with poolID 1 => got 1 - OK (0)
+12-27 10:52:02.560  9592  9597 D C2Store : Using DMABUF Heaps
+12-27 10:52:02.572  9592  9597 I CCodecBufferChannel: [c2.android.avc.encoder#760] Created output block pool with allocatorID 16 => poolID 37 - OK
+12-27 10:52:02.575  9592  9597 D CCodecBufferChannel: [c2.android.avc.encoder#760] Configured output block pool ids 37 => OK
+12-27 10:52:02.577   494   494 W ResourceManagerService: Ignoring request to add new resource entry with value <= 0
+12-27 10:52:02.595  1789  6366 I MediaProvider: Deleted 0 0 0 1 0 0 0 items on external_primary due to com.android.shell
+12-27 10:52:02.615   423   423 W SurfaceFlinger: Invalid layer stack -1
+12-27 10:52:02.626  1789  8195 W MediaProvider: isAppCloneUserPair for user 0: false
+12-27 10:52:02.628  9592  9592 D MPEG4Writer: PreAllocation enabled
+12-27 10:52:03.146     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-27 10:52:02.669   156   156 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-27 10:52:02.669  9592  9604 I Gralloc4: mapper 4.x is not supported
+12-27 10:52:02.728  9592  9604 D GraphicBufferSource: got buffer with new dataSpace #104
+12-27 10:52:02.729  9592  9604 D C2OMXNode: dataspace changed to 0x104 pixel format: 0x1
+12-27 10:52:02.729   156   156 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-27 10:52:02.738   500  9602 D SimpleC2Component: Using output block pool with poolID 37 => got 37 - 0
+12-27 10:52:02.738   500  9602 D SimpleC2Component: applied 2 configUpdates => BAD_INDEX (6)
+12-27 10:52:02.738   500  9602 D C2SoftAvcEnc: Params width 1080 height 2400 level 50 colorFormat 0 bframes 0
+12-27 10:52:02.756  6927  8129 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 436 [CONTEXT service_id=218 ]
+12-27 10:52:02.826  6927  8129 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 53 uptime_millis: 53 exec_start_elapsed_seconds: 436 [CONTEXT service_id=218 ]
+12-27 10:52:02.859   500  9602 E C2SoftAvcEnc: Unable to set air params = 0x1ad
+12-27 10:52:02.988  3898  3898 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=2101.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=436321, downTime=436321, deviceId=-1, source=0x1002, displayId=0, eventId=-963704477 }
+12-27 10:52:03.068   550  3689 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-27 10:52:03.082  3898  3898 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=2101.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=436494, downTime=436321, deviceId=-1, source=0x1002, displayId=0, eventId=-360268435 }
+12-27 10:52:03.109   550  2126 W FillRequestEventLogger: Couldn't find packageName: com.google.android.inputmethod.latin
+12-27 10:52:03.137  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227 
+12-27 10:52:03.143  9550  9550 D CompatibilityChangeReporter: Compat change id reported: 163400105; UID 10192; state: ENABLED
+12-27 10:52:03.144  9550  9550 I ImeTracker: dev.tapnaut.samplecalls:e3e0f30d: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+12-27 10:52:03.145  9550  9550 D InputMethodManager: showSoftInput() view=android.widget.EditText{f6642ae VFED..CL. .F.P..ID 48,1767-1032,1885 aid=1073741825} flags=0 reason=SHOW_SOFT_INPUT
+12-27 10:52:03.146  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-27 10:52:03.146  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x20001(Normal) imeOptions=0x44000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=non-empty label=null packageName=dev.tapnaut.samplecalls fieldId=-1 fieldName=null extras=null}, false)
+12-27 10:52:03.146  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-27 10:52:03.157  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-27 10:52:03.166   550   550 D AutofillInlineSuggestionsRequestSession: onCreateInlineSuggestionsRequestLocked called: 1073741825@315891980
+12-27 10:52:03.172  9550  9550 I AssistStructure: Flattened final assist data: 3680 bytes, containing 1 windows, 35 views
+12-27 10:52:03.172   550  1927 D AutofillSession: createPendingIntent for request 5
+12-27 10:52:03.172   550  1927 D ContentCapturePerUserService: Notified activity assist data for activity: Token{333bc45 ActivityRecord{8bc58af u0 dev.tapnaut.samplecalls/.MainActivity t15}} without a session Id
+12-27 10:52:03.212  1676  1676 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-27 10:52:03.213  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x20001(Normal) imeOptions=0x44000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=non-empty label=null packageName=dev.tapnaut.samplecalls fieldId=-1 fieldName=null extras=null}, false)
+12-27 10:52:03.230  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-27 10:52:03.231  1676  1763 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-27 10:52:03.255  1676  1676 W ModuleManager: ModuleManager.loadModule():450 Module erj is not available
+12-27 10:52:03.257  1676  1676 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+12-27 10:52:03.275  1676  1763 W MetricsManager: MetricsManager.addProcessorImpl():614 Processor dzr@620d2a4 already exists.
+12-27 10:52:03.275  1676  1676 I LatinIme: LatinIme.<init>():328 Language = en-US
+12-27 10:52:03.286  1676  1676 I Delight5Facilitator: Delight5Facilitator.initializeForIme():777 initializeForIme() : Locale = [en_US], layout = qwerty
+12-27 10:52:03.292  1676  1676 I Delight5Facilitator: Delight5Facilitator.resetDecoder():954 resetDecoder() : Locale = [en_US]
+12-27 10:52:03.299  1676  1676 I Delight5Decoder: Delight5DecoderWrapper.createOrResetDecoder():341 Decoder reset
+12-27 10:52:03.325  1676  1676 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x20001(Normal) imeOptions=0x44000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=non-empty label=null packageName=dev.tapnaut.samplecalls fieldId=-1 fieldName=null extras=null, IncognitoMode = false, DeviceLocked = false
+12-27 10:52:03.326  1676  2054 I MainLanguageModelLoader: MainLanguageModelLoader.call():145 Running LM loader for [en_US]
+12-27 10:52:03.331  1676  1676 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+12-27 10:52:03.334  1676  1676 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+12-27 10:52:03.343  1676  9612 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():205 maybeScheduleAutoPackDownloadForFallback()
+12-27 10:52:03.343  1676  9612 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():195 maybeScheduleAutoPackDownload() for language tag en-US
+12-27 10:52:03.351  1676  1676 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1003 inline flag updated to:false
+12-27 10:52:03.363  1676  1676 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=false)
+12-27 10:52:03.370  1676  1676 I KeyboardManager: KeyboardManager.requestKeyboard():146 Creating keyboard prime, imeId=ime_english_united_states, cacheKey=theme_border_bottom4dp_stylesheet_noshadow_gsans_pillkey_silkpopup_refinedkp_materiallight_phone
+12-27 10:52:03.374  1676  1676 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-27 10:52:03.375  1676  1676 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-27 10:52:03.375  1676  1676 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+12-27 10:52:03.375  1676  1676 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-27 10:52:03.376  1676  1676 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-27 10:52:03.376  1676  1676 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-27 10:52:03.379  1676  2027 I DataFileManager: DataFileManager.addDataWithoutNotify():162 data en-840 already exists
+12-27 10:52:03.382  1676  2027 I DataFileManager: DataFileManager.addDataWithoutNotify():162 data en-US already exists
+12-27 10:52:03.385  1676  2027 I DataFileManager: DataFileManager.addDataWithoutNotify():162 data en-US already exists
+12-27 10:52:03.387  9592  9597 D CCodecConfig: c2 config diff is   Buffer coded.init-data.value = {
+12-27 10:52:03.387  9592  9597 D CCodecConfig:     00000000:  00 00 00 01 67 42 c0 32  8d 68 04 40 12 de 5e 42  ....gB.2.h.@..^B
+12-27 10:52:03.387  9592  9597 D CCodecConfig:     00000010:  02 02 02 0f 08 84 6a 00  00 00 01 68 ce 01 a8 35  ......j....h...5
+12-27 10:52:03.387  9592  9597 D CCodecConfig:     00000020:  c8                                                .
+12-27 10:52:03.387  9592  9597 D CCodecConfig:   }
+12-27 10:52:03.388  9592  9592 D MPEG4Writer: fpathconf _PC_FILESIZEBITS:64
+12-27 10:52:03.388  9592  9592 D MPEG4Writer: File size limit set to 4503599627370495 bytes implicitly
+12-27 10:52:03.389  9592  9592 D MPEG4Writer: MP4WtrCtrlHlpLooper Started
+12-27 10:52:03.389  9592  9592 I MPEG4Writer: limits: 4503599627370495/0 bytes/us, bit rate: -1 bps and the estimated moov size 3192 bytes
+12-27 10:52:03.389  1676  2054 I DelightDataFileManagerLanguageModelProvider: DelightDataFileManagerLanguageModelProvider.fetchLanguageModel():73 find data en-840 delight
+12-27 10:52:03.389  1676  1676 I FeaturePermissionsManager: FeaturePermissionsManager.disableFeaturesWithDeniedPermissions():780 disableFeaturesWithDeniedPermissions() : Disable import_user_contacts
+12-27 10:52:03.390  1676  9616 I JobSchedulerImpl: JobSchedulerImpl.cancel():125 Cancel task: DlamTrainingTask. Not pending.
+12-27 10:52:03.391  1676  1676 I FeaturePermissionsManager: FeaturePermissionsManager.onPreferenceChanged():551 Disable FeatureInfo : Description = 2132019058 : Permissions=[android.permission.READ_CONTACTS] : Listeners=[hbz@6ac8db2, cih@450c103]
+12-27 10:52:03.392  1676  1676 W FDL     : FDL logging failed. Add a dependency for Firebase Analytics to your app to enable logging of Dynamic Link events.
+12-27 10:52:03.394  1676  1676 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():383 No private IME option set to start voice input.
+12-27 10:52:03.395   550  2438 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsSessionInvalidated() called.
+12-27 10:52:03.403  1676  1676 D CompatibilityChangeReporter: Compat change id reported: 210923482; UID 10142; state: ENABLED
+12-27 10:52:03.427   550  2126 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 9, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 110x116, maxSize = 630x116, style = Bundle[mParcelledData.dataSize=2816] }, InlinePresentationSpec { minSize = 110x116, maxSize = 630x116, style = Bundle[mParcelledData.dataSize=2816] }, InlinePresentationSpec { minSize = 110x116, maxSize = 630x116, style = Bundle[mParcelledData.dataSize=2816] }, InlinePresentationSpec { minSize = 110x116, maxSize = 630x116, style = Bundle[mParcelledData.dataSize=2816] }, InlinePresentationSpec { minSize = 110x116, maxSize = 630x116, style = Bundle[mParcelledData.dataSize=2816] }, InlinePresentationSpec { minSize = 110x116, maxSize = 630x116, style = Bundle[mParcelledData.dataSize=2816] }, InlinePresentationSpec { minSize = 110x116, maxSize = 630x116, style = Bundle[mParcelledData.dataSize=2816] }, InlinePresentationSpec { minSize = 110x116, maxSize = 630x116, style = Bundle[mParcelledData.dataSize=2816] }, InlinePresentationSpec { minSize = 110x116, maxSize = 630x116, style = Bundle[mParcelledData.dataSize=2816] }], hostPackageName = com.google.android.inputmethod.latin, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@afd1bcd, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-27 10:52:03.435  1676  2054 I LmManager: LmManager.asyncUpdateEnabledLanguageModels():90 asyncUpdateEnabledLanguageModels()
+12-27 10:52:03.441  1676  2054 I SuperDelight: SuperDelightManager.initializeDelightSuperpacks():340 initializeDelightSuperpacks()
+12-27 10:52:03.443  1676  2054 I SuperDelight: SuperDelightManager.getDelightMetadataUriAndVersion():1011 getDelightMetadataUriAndVersion(): Phenotype : 2023020919 : https://www.gstatic.com/android/keyboard/dictionarypack/Omei-normal/metadata.json
+12-27 10:52:03.444  1676  2054 I SuperDelight: SuperDelightAppsSuperpacksManager.initializeDelightAppsSuperpacks():92 initializeDelightAppsSuperpacks()
+12-27 10:52:03.444  1676  9614 I SuperDelight: SuperDelightManager.lambda$registerAndUpgradeSuperpacks$5():476 SuperDelightManager#registerAndUpgradeSuperpacks(delight): current 2023020919, required 2023020919
+12-27 10:52:03.445  1676  9615 I SuperDelight: SuperDelightManager.initializeBundledDelightSuperpacks():376 initializeBundledDelightSuperpacks()
+12-27 10:52:03.446  1676  2027 I SP      : Registering bundled_delight.2022101700, url: null, constraints: *:*:*:*, flags: *, requested: 2022101700, current: 2022101700
+12-27 10:52:03.447  1676  9615 I SuperDelight: SuperDelightManager.lambda$syncDownloadableLanguageModels$8():568 SuperDelightManager#syncDownloadableLanguageModels(delight): [OnDevice] Syncing for version 2023020919
+12-27 10:52:03.447  1676  9614 I SuperDelight: SuperDelightManager.lambda$syncBundledLanguageModels$16():774 SuperDelightManager#syncBundledLanguageModels(): Syncing for version 2022101700
+12-27 10:52:03.448  1676  2054 I SuperDelight: SuperDelightManager.initializeOverridesSuperpacks():402 initializeOverridesSuperpacks()
+12-27 10:52:03.449  9592  9619 I MPEG4Writer: setStartTimestampUs: 436144718
+12-27 10:52:03.449  9592  9619 I MPEG4Writer: Earliest track starting time: 436144718
+12-27 10:52:03.450   423   669 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10142 pid=0
+12-27 10:52:03.450   423   669 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10142 => denied (211 us)
+12-27 10:52:03.450  7019  7019 D BoundBrokerSvc: onBind: Intent { act=com.google.firebase.dynamiclinks.service.START pkg=com.google.android.gms }
+12-27 10:52:03.450  7019  7019 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.firebase.dynamiclinks.service.START pkg=com.google.android.gms }
+12-27 10:52:03.450  1676  2027 I SuperDelight: SuperDelightBundledSlicingStrategy.getSlices():39 BundledSlicing#getSlices() : Locale = [en_US]
+12-27 10:52:03.452  1676  2027 I SuperDelight: SuperDelightBundledSlicingStrategy.getSlices():65 BundledSlicing#getSlices(): result {slices=[bundled_delight:main_en_us_2022051700_2], last batch=true, sync metadata=false}
+12-27 10:52:03.453  1676  2027 I SP      : Syncing bundled_delight (2022101700) with slices: [main_en_us_2022051700_2], metadata: false
+12-27 10:52:03.454   423   899 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10142 pid=1676
+12-27 10:52:03.454   423   899 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10142 => denied (4297 us)
+12-27 10:52:03.454   423   669 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10142 pid=0
+12-27 10:52:03.454   423   669 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10142 => denied (4481 us)
+12-27 10:52:03.454   423   669 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10142 pid=0
+12-27 10:52:03.454   423   669 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10142 => denied (93 us)
+12-27 10:52:03.461  1676  9615 I SuperDelight: SuperDelightManager.lambda$syncOverridesLanguageModels$14():689 SuperDelightManager#syncOverridesLanguageModels(): Superpack delight_overrides not found or negative version provided
+12-27 10:52:03.462   423   899 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10142 pid=1676
+12-27 10:52:03.462   423   899 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10142 => denied (7624 us)
+12-27 10:52:03.466  6927  6927 I GmsCoreXrpcWrapper: Returning a channel provider with trafficStatsTag=18692 trafficStatsUid=-1
+12-27 10:52:03.468  1676  2054 I DelightDataFileManagerLanguageModelProvider: DelightDataFileManagerLanguageModelProvider.fetchLanguageModel():73 find data en-US delight
+12-27 10:52:03.468  1676  9614 I SuperDelight: SuperDelightManager.initializeBundledDelightSuperpacks():376 initializeBundledDelightSuperpacks()
+12-27 10:52:03.471  1676  2054 I LmManager: LmManager.asyncUpdateEnabledLanguageModels():90 asyncUpdateEnabledLanguageModels()
+12-27 10:52:03.471  1676  2054 I SuperDelight: SuperDelightManager.initializeDelightSuperpacks():340 initializeDelightSuperpacks()
+12-27 10:52:03.471  1676  2054 I SuperDelight: SuperDelightManager.getDelightMetadataUriAndVersion():1011 getDelightMetadataUriAndVersion(): Phenotype : 2023020919 : https://www.gstatic.com/android/keyboard/dictionarypack/Omei-normal/metadata.json
+12-27 10:52:03.471  1676  2054 I SuperDelight: SuperDelightAppsSuperpacksManager.initializeDelightAppsSuperpacks():92 initializeDelightAppsSuperpacks()
+12-27 10:52:03.471  1676  2054 I SuperDelight: SuperDelightManager.initializeOverridesSuperpacks():402 initializeOverridesSuperpacks()
+12-27 10:52:03.472  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():649 loadLanguageModel() : 1, version [2022102600]
+12-27 10:52:03.508  1676  1909 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-27 10:52:03.519   550  2136 D ActivityManager: sync unfroze 1799 com.google.process.gservices for 7
+12-27 10:52:03.530  9550  9568 D EGL_emulation: app_time_stats: avg=42.88ms min=18.37ms max=82.48ms count=14
+12-27 10:52:03.533   550  1910 D CoreBackPreview: Window{758c125 u0 dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@723920c, mPriority=0, mIsAnimationCallback=false}
+12-27 10:52:03.593  1676  1909 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-27 10:52:03.657  1676  1909 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-27 10:52:03.714  2817  2817 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.lambda$new$0:152 Stopping service [CONTEXT enable_persistent_logger=true ]
+12-27 10:52:03.715  2817  2817 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.finishJobAsync:461 finishing Job [CONTEXT enable_persistent_logger=true ]
+12-27 10:52:03.715  2817  2817 I DialerTaskSchedulerJobService: com.android.voicemail.impl.scheduling.TaskSchedulerJobService.finishAsync:195 finishing job [CONTEXT enable_persistent_logger=true ]
+12-27 10:52:03.740  1676  2054 I MainLanguageModelLoader: MainLanguageModelLoader.updateLmAvailableState():392 updateLmAvailableState(): locale? en_US prevState? UNKNOWN
+12-27 10:52:03.741  1676  2054 I MainLanguageModelLoader: MainLanguageModelLoader.updateLmAvailableState():428 updateLmAvailableState(): locale? en_US newState? AVAILABLE
+12-27 10:52:03.741  1676  2054 I Delight5Facilitator: BlocklistLoader.call():37 Running blocklist loader
+12-27 10:52:03.750  1676  2054 I Delight5Facilitator: ContactsLanguageModelLoader.call():35 Running contacts language model loader
+12-27 10:52:03.750  1676  2054 I Delight5Facilitator: ContactsLanguageModelLoader.call():47 Contacts language model is unloaded: preferences=false, deviceLocked=false
+12-27 10:52:03.750  1676  2054 I Delight5Facilitator: PersonalLanguageModelLoader.call():44 Running personal language model loader
+12-27 10:52:03.751  1676  2054 I Delight5Facilitator: UserHistoryLanguageModelLoader.call():82 Running user history language model loader
+12-27 10:52:03.751  1676  2054 I EmojiShortcutsLoader: EmojiShortcutsLoader.getEmojiShortcuts():117 Reading en_US emoji shortcuts
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: Failed to get synced settings field. [CONTEXT service_id=177 ]
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: java.util.concurrent.TimeoutException: Waited 100 milliseconds (plus 13 milliseconds, 252491 nanoseconds delay) for dlnx@b705dfd[status=PENDING, info=[inputFuture=[dlnx@a294af2[status=PENDING, setFuture=[dlny@196d543[status=PENDING, info=[inputFuture=[dlnx@70567c0[status=PENDING, setFuture=[dlqg@169dcf9[status=PENDING, info=[delegate=[dlrt@cfd243e[status=PENDING, setFuture=[dlnx@ec7829f[status=PENDING, setFuture=[dlqg@ab93fec[status=PENDING, info=[delegate=[dlrt@ee24fb5[status=PENDING, setFuture=[dlpj@5a3464a[status=PENDING, info=[futures=[dlnx@d2ba9bb[status=PENDING, setFuture=[dlnx@af06ed8[status=PENDING, setFuture=[dlnx@d353231[status=PENDING, info=[function=[propagating=[cwri@7d77d16]]]]]]]]]]]]]]]]]]]]]]]]]], function=[uon@3e12697]]]]]], function=[uol@69a084]]]
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: 	at dlnv.get(:com.google.android.gms@231818047@23.18.18 (190800-535401451):30)
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: 	at upg.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: 	at umx.av(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: 	at umx.E(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: 	at ukf.E(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: 	at ucl.onFillRequest(:com.google.android.gms@231818047@23.18.18 (190800-535401451):17)
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: 	at android.service.autofill.AutofillService$1$$ExternalSyntheticLambda4.accept(Unknown Source:8)
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: 	at com.android.internal.util.function.pooled.PooledLambdaImpl.doInvoke(PooledLambdaImpl.java:310)
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: 	at com.android.internal.util.function.pooled.PooledLambdaImpl.invoke(PooledLambdaImpl.java:204)
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: 	at com.android.internal.util.function.pooled.OmniFunction.run(OmniFunction.java:87)
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: 	at android.os.Looper.loop(Looper.java:294)
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: 	at java.lang.reflect.Method.invoke(Native Method)
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-27 10:52:03.777  6927  6927 E SettingsProtoDataStore: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-27 10:52:03.820  2817  2817 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor$JobFinishedPoller.run:189 JobFinishedPoller.run Job finished [CONTEXT enable_persistent_logger=true ]
+12-27 10:52:03.821  2817  2817 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.terminate:287 terminated [CONTEXT enable_persistent_logger=true ]
+12-27 10:52:03.829  1676  2760 I tflite  : Initialized TensorFlow Lite runtime.
+12-27 10:52:03.868   550   649 D ActivityManager: freezing 7128 com.google.android.gms.ui
+12-27 10:52:03.869  1676  1676 D CompatibilityChangeReporter: Compat change id reported: 171228096; UID 10142; state: ENABLED
+12-27 10:52:03.938  1676  1909 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-27 10:52:04.035   550  2430 D ActivityManager: sync unfroze 7128 com.google.android.gms.ui for 6
+12-27 10:52:04.037   550  2430 D OomAdjuster: Not killing cached processes
+12-27 10:52:04.049   550   550 W AccessibilityManagerService:  wait for adding window timeout: 33
+12-27 10:52:04.120  6927  6927 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-27 10:52:04.160  1676  9615 I SuperDelight: SuperDelightManager$2.onSuccess():635 delight_overrides sync success, adding to data file manager
+12-27 10:52:04.161  1676  9614 I SuperDelight: SuperDelightManager.lambda$registerAndUpgradeSuperpacks$5():476 SuperDelightManager#registerAndUpgradeSuperpacks(delight): current 2023020919, required 2023020919
+12-27 10:52:04.171  1676  9615 I SuperDelight: SuperDelightManager.lambda$syncOverridesLanguageModels$14():689 SuperDelightManager#syncOverridesLanguageModels(): Superpack delight_overrides not found or negative version provided
+12-27 10:52:04.175  1676  2027 I SP      : Registering bundled_delight.2022101700, url: null, constraints: *:*:*:*, flags: *, requested: 2022101700, current: 2022101700
+12-27 10:52:04.254  1676  9615 I SuperDelight: SuperDelightManager.lambda$syncDownloadableLanguageModels$8():568 SuperDelightManager#syncDownloadableLanguageModels(delight): [OnDevice] Syncing for version 2023020919
+12-27 10:52:04.255  1676  9614 I SuperDelight: SuperDelightManager$2.onSuccess():635 delight_overrides sync success, adding to data file manager
+12-27 10:52:04.258  1676  2027 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():68 DownloadSlicing#getSlices() : Locale = [en_US]
+12-27 10:52:04.261  1676  2027 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():125 DownloadSlicing#getSlices(): result {slices=[{delight:main_en_840_2022102600_1, m:*:*:*, fg}], last batch=true, sync metadata=false}
+12-27 10:52:04.270  1676  1676 I KeyboardViewHelper: KeyboardViewHelper.getView():170 Get view with height ratio:1.000000
+12-27 10:52:04.288  1676  2027 I SP      : Syncing delight (2023020919) with slices: [{main_en_840_2022102600_1, m:*:*:*, fg}], metadata: false
+12-27 10:52:04.453   919   919 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-27 10:52:04.937     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-27 10:52:04.465   156   156 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-27 10:52:04.466  1676  1909 I Gralloc4: mapper 4.x is not supported
+12-27 10:52:04.571  9550  9568 D EGL_emulation: app_time_stats: avg=27.57ms min=5.08ms max=60.71ms count=17
+12-27 10:52:04.649  1676  2760 E native  : E0000 00:00:1798368724.649586    2760 scoped-file.cc:106] open() failed for /data/user/0/com.google.android.inputmethod.latin/files/personal/adapt_state.en.dat: No such file or directory [2]
+12-27 10:52:04.664  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():671 Loaded main LM 1.en
+12-27 10:52:04.691  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():649 loadLanguageModel() : 7, version [n/a]
+12-27 10:52:04.692  1676  2760 I native  : I0000 00:00:1798368724.692353    2760 blocklist-assembly.cc:121] LoadBlocklist en
+12-27 10:52:04.692  1676  2760 E native  : E0000 00:00:1798368724.692596    2760 scoped-file.cc:106] open() failed for /data/user/0/com.google.android.inputmethod.latin/files/personal/blacklist.en_us.list: No such file or directory [2]
+12-27 10:52:04.692  1676  2760 I native  : I0000 00:00:1798368724.692942    2760 blocklist.cc:224] No blocklist file for a language. (This is OK if the language is loaded for the first time.) /data/user/0/com.google.android.inputmethod.latin/files/personal/blacklist.en_us.list
+12-27 10:52:04.693  1676  2760 E native  : E0000 00:00:1798368724.693092    2760 android-decoder-jni.cc:476] Failed to load dynamic LM from /data/user/0/com.google.android.inputmethod.latin/files/personal/blacklist.en_us.list
+12-27 10:52:04.693  1676  2760 W Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():697 Failed to load dynamic LM 7.en
+12-27 10:52:04.693  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():649 loadLanguageModel() : 4, version [n/a]
+12-27 10:52:04.700  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():690 Loaded dynamic LM 4.en
+12-27 10:52:04.706  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():649 loadLanguageModel() : 3, version [n/a]
+12-27 10:52:04.711   919   919 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-27 10:52:04.725  1676  2760 W native  : W0000 00:00:1798368724.725156    2760 dynamic-lm.cc:768] Cannot load dynamic lm from /data/user/0/com.google.android.inputmethod.latin/files/personal/userhistory/UserHistory.en_US.dict, openBuffer failed.
+12-27 10:52:04.743   550   649 D ActivityManager: freezing 4262 com.google.android.projection.gearhead:shared
+12-27 10:52:04.768  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():690 Loaded dynamic LM 3.en
+12-27 10:52:04.952   550  2430 W ProcessStats: Tracking association SourceState{e2af02b com.google.android.inputmethod.latin/10142 BFgs #13636} whose proc state 4 is better than process ProcessState{12496e3 com.google.android.gms.persistent/10128 pkg=com.google.android.gms} proc state 9 (812 skipped)
+12-27 10:52:04.970  7019  7019 D BoundBrokerSvc: onBind: Intent { act=com.google.android.mdd.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-27 10:52:04.970  7019  7019 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.mdd.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-27 10:52:04.979  1676  1676 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+12-27 10:52:04.979  1676  1676 I SoftKeyboardView: SoftKeyboardView.setMaxHeight():731 Set max keyboard height:1804.
+12-27 10:52:05.030  6927  7211 I FontLog : Updating from directory version 0 to 25 from disk [CONTEXT service_id=132 ]
+12-27 10:52:05.051  6927  6987 I FontLog : Using directory in FlatBuffer format [CONTEXT service_id=132 ]
+12-27 10:52:05.053  6927  7211 I FontLog : Received query Google Sans Text, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-27 10:52:05.054  6927  7211 I FontLog : Query [Google Sans Text] resolved to {Google Sans Text, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-27 10:52:05.078  1676  1676 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-27 10:52:05.078  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_OPTIONAL
+12-27 10:52:05.078  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-27 10:52:05.078  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = BODY, shownType = SHOW_MANDATORY
+12-27 10:52:05.078  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-27 10:52:05.078  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = FLOATING_CANDIDATES, shownType = HIDE
+12-27 10:52:05.078  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
+12-27 10:52:05.085  1676  1676 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-27 10:52:05.093  1676  1676 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-27 10:52:05.092  6927  7211 I FontLog : Font PFD returned from cache for {Google Sans Text, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-27 10:52:05.097  6927  7211 I FontLog : Fetch {Google Sans Text, wdth 100.0, wght 400, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-27 10:52:05.105  6927  7211 I FontLog : Pulling font file for id = 1, cache size = 1 [CONTEXT service_id=132 ]
+12-27 10:52:05.107  1676  1676 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-27 10:52:05.107  1676  1676 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+12-27 10:52:05.113  6927  7211 I FontLog : Received query Google Sans Text, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-27 10:52:05.117  6927  7211 I FontLog : Query [Google Sans Text] resolved to {Google Sans Text, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-27 10:52:05.117  6927  7211 I FontLog : Font PFD returned from cache for {Google Sans Text, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-27 10:52:05.119  6927  7211 I FontLog : Fetch {Google Sans Text, wdth 100.0, wght 400, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-27 10:52:05.123  6927  7211 I FontLog : Pulling font file for id = 2, cache size = 2 [CONTEXT service_id=132 ]
+12-27 10:52:05.125  6927  7211 I FontLog : Received query Google Sans Text:500, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-27 10:52:05.129  6927  7211 I FontLog : Query [Google Sans Text:500] resolved to {Google Sans Text, wdth 100.0, wght 500, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-27 10:52:05.129  6927  7211 I FontLog : Font PFD returned from cache for {Google Sans Text, wdth 100.0, wght 500, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-27 10:52:05.130  6927  7211 I FontLog : Fetch {Google Sans Text, wdth 100.0, wght 500, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-27 10:52:05.131  1676  1676 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-27 10:52:05.132   550   550 W FillRequestEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-27 10:52:05.132   550   550 W FillResponseEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-27 10:52:05.132   550   550 D AutofillSession: clearPendingIntentLocked
+12-27 10:52:05.132   550   550 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsResponseLocked called for:1073741825@315891980
+12-27 10:52:05.132   550   550 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-27 10:52:05.132   550   550 D AutofillInlineSuggestionsRequestSession: Send inline response: 0
+12-27 10:52:05.134   550   568 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-27 10:52:05.134  1703  1703 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:315891980
+12-27 10:52:05.176  6927  6953 I FontLog : Pulling font file for id = 3, cache size = 3 [CONTEXT service_id=132 ]
+12-27 10:52:05.619  1676  2054 I EmojiShortcutsLoader: EmojiShortcutsLoader.getEmojiShortcuts():134 Read en_US emoji shortcuts successfully.
+12-27 10:52:05.629  9550  9568 D EGL_emulation: app_time_stats: avg=33.83ms min=5.43ms max=60.19ms count=17
+12-27 10:52:05.807  1676  2027 I SP      : Sync for bundled_delight succeeded in 2357 ms: no changes
+12-27 10:52:05.813  1676  9614 I SuperDelight: SuperDelightManager.lambda$syncBundledLanguageModels$16():774 SuperDelightManager#syncBundledLanguageModels(): Syncing for version 2022101700
+12-27 10:52:05.885  1676  2027 I SP      : GC for 'bundled_delight' (10) with ttl of 0 ms took 78 ms (0/78/0)
+12-27 10:52:05.886  1676  2027 I LmManager: LmManager$1.onSuccess():76 Bundled delight sync success
+12-27 10:52:05.916  1676  2027 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():68 DownloadSlicing#getSlices() : Locale = [en_US]
+12-27 10:52:06.081  1676  2054 I EmojiShortcutsLoader: EmojiShortcutsLoader.call():63 1 emoji shortcut maps loaded.
+12-27 10:52:06.091  1676  2054 I EmojiShortcutsLoader: EmojiShortcutsLoader.call():72 Finished loading emoji shortcuts
+12-27 10:52:06.091  1676  2054 I Delight5Facilitator: EmailLanguageModelLoader.call():30 Running email language model loader
+12-27 10:52:06.092  1676  2054 I Delight5Facilitator: KeyCorrectionTfliteModelLoader.call():29 Running Key Correction Tflite Model loader
+12-27 10:52:06.092  1676  2054 I Delight5Facilitator: RankingModelLoader.call():28 Running Ranking Model loader
+12-27 10:52:06.103  1676  2027 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():125 DownloadSlicing#getSlices(): result {slices=[{delight:main_en_840_2022102600_1, m:*:*:*, fg}], last batch=true, sync metadata=false}
+12-27 10:52:06.114  1676  1676 W PlayCore: UID: [10142]  PID: [1676] SplitInstallInfoProvider : No metadata found in AndroidManifest.
+12-27 10:52:06.115  1676  1676 I Environment: Environment.isPackageInstalled():237 com.bitstrips.imoji is not installed
+12-27 10:52:06.200  1676  2027 I SP      : Syncing delight (2023020919) with slices: [{main_en_840_2022102600_1, m:*:*:*, fg}], metadata: false
+12-27 10:52:06.210  1676  9614 I SuperDelight: SuperDelightManager$2.onSuccess():635 bundled_delight sync success, adding to data file manager
+12-27 10:52:06.210  1676  9614 I DataFileManager: DataFileManager.addDataWithoutNotify():162 data en-US already exists
+12-27 10:52:06.250  1676  1687 I putmethod.latin: Background concurrent copying GC freed 229495(8306KB) AllocSpace objects, 15(736KB) LOS objects, 49% free, 22MB/45MB, paused 4.608ms,21us total 1.609s
+12-27 10:52:06.298  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[8]
+12-27 10:52:06.299  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_840_2022102600_1[4]
+12-27 10:52:06.299  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022051700_2[6]
+12-27 10:52:06.302  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022051700_2[6]
+12-27 10:52:06.308  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[8]
+12-27 10:52:06.308  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_840_2022102600_1[4]
+12-27 10:52:06.308  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[8]
+12-27 10:52:06.308  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_840_2022102600_1[4]
+12-27 10:52:06.339  1676  2054 I CrankEngineLocales: CrankEngineLocales.getLocaleToUseForCrankEngine():66 Using locale en_US for emoji prediction
+12-27 10:52:06.340  1676  2054 I CrankEngineLocales: CrankEngineLocales.getLocaleToUseForCrankEngine():66 Using locale en_US for emoji prediction
+12-27 10:52:06.340  1676  2054 I CrankEngineLocales: CrankEngineLocales.getLocaleToUseForCrankEngine():66 Using locale en_US for emoji prediction
+12-27 10:52:06.424  1676  2027 I SuperDelight: SuperDelightBundledSlicingStrategy.getSlices():39 BundledSlicing#getSlices() : Locale = [en_US]
+12-27 10:52:06.427  1676  2027 I SuperDelight: SuperDelightBundledSlicingStrategy.getSlices():65 BundledSlicing#getSlices(): result {slices=[bundled_delight:main_en_us_2022051700_2], last batch=true, sync metadata=false}
+12-27 10:52:06.427  1676  2027 I SP      : Syncing bundled_delight (2022101700) with slices: [main_en_us_2022051700_2], metadata: false
+12-27 10:52:06.428  1676  2027 I SP      : Registering kc_tflite_model.20220919, url: https://www.gstatic.com/android/keyboard/kc_triggering_model/superpacks-manifest-20220805_235142.json, constraints: W:*:*:*, flags: bg, requested: 20220919, current: -1
+12-27 10:52:06.429  1676  2027 I SP      : Registering kc_tflite_model.20220919, url: https://www.gstatic.com/android/keyboard/kc_triggering_model/superpacks-manifest-20220805_235142.json, constraints: W:*:*:*, flags: bg, requested: 20220919, current: -1
+12-27 10:52:06.429  1676  2027 I SP      : Registering kc_tflite_model.20220919, url: https://www.gstatic.com/android/keyboard/kc_triggering_model/superpacks-manifest-20220805_235142.json, constraints: W:*:*:*, flags: bg, requested: 20220919, current: -1
+12-27 10:52:06.432  1676  2027 I SP      : GC for 'delight' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-27 10:52:06.432  1676  9615 I AbstractSyncResultCallback: AbstractSyncResultCallback.onFailure():36 onFailure(): delight.sync cancelled; expected if new request supersedes pending one.
+12-27 10:52:06.666  1676  1676 I putmethod.latin: Explicit concurrent copying GC freed 374829(12MB) AllocSpace objects, 40(1728KB) LOS objects, 49% free, 10MB/21MB, paused 27us,22us total 207.517ms
+12-27 10:52:06.679  9550  9568 D EGL_emulation: app_time_stats: avg=36.84ms min=12.05ms max=81.49ms count=16
+12-27 10:52:06.732  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022051700_2[6]
+12-27 10:52:06.732  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022051700_2[6]
+12-27 10:52:06.754  1676  1676 I Choreographer: Skipped 197 frames!  The application may be doing too much work on its main thread.
+12-27 10:52:06.781  1676  2027 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 1 candidates
+12-27 10:52:06.804  1676  1676 I AndroidIME: KeyboardViewManager.updateKeyboardBackgroundFrameVisibility():357 Set background frame visibility. old:8, new:8
+12-27 10:52:06.854  1676  2027 I SP      : Scheduling: download registered, 0 started, 0 paused, 1 scheduled, 1 pending: manifests:kc_tflite_model-20220919 * {W:b:u:l, bg}
+12-27 10:52:06.860  1676  2027 I AbstractSyncResultCallback: AbstractSyncResultCallback.onFailure():36 onFailure(): delight.sync cancelled; expected if new request supersedes pending one.
+12-27 10:52:06.861  1676  2027 I SP      : Registering next-word-predictor.20230317, url: https://www.gstatic.com/android/keyboard/next_word_predictor/prod/superpacks-manifest-20230309_154225.json, constraints: *:*:*:*, flags: *, requested: 20230317, current: -1
+12-27 10:52:06.861  1676  9656 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-27 10:52:06.864  1676  2027 I SuperpacksManagerImpl: SuperpacksManagerImpl$3$1.onFailure():577 kc_tflite_model.registerManifest() cancelled
+12-27 10:52:06.864  1676  2027 I SuperpacksManagerImpl: SuperpacksManagerImpl$3$1.onFailure():577 kc_tflite_model.registerManifest() cancelled
+12-27 10:52:06.876  1676  9614 I SuperDelight: SuperDelightManager$2.onSuccess():635 delight sync success, adding to data file manager
+12-27 10:52:06.879  1676  9614 I DataFileManager: DataFileManager.addDataWithoutNotify():162 data en-840 already exists
+12-27 10:52:06.906  1676  9614 I DataFileManager: DataFileManager.addDataWithoutNotify():162 data en-US already exists
+12-27 10:52:06.912  1676  2054 I CrankEngineLocales: CrankEngineLocales.getLocaleToUseForCrankEngine():66 Using locale en_US for emoji prediction
+12-27 10:52:06.913  1676  2054 I CrankEngineLocales: CrankEngineLocales.getLocaleToUseForCrankEngine():66 Using locale en_US for emoji prediction
+12-27 10:52:07.216  1676  2027 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/next_word_predictor/prod/superpacks-manifest-20230309_154225.json to next-word-predictor-20230317.fetched (constraints: m:b:u:l)
+12-27 10:52:07.233  1676  2027 I SuperDelight: SuperDelightMergingStrategy.merge():55 SuperDelightMergingStrategy#merge(): selected[[main_en_840_2022102600_1, main_en_us_2022101700_1]] synced[[main_en_840_2022102600_1]]
+12-27 10:52:07.265  1676  2027 I SP      : Registering expressive_concepts_triggering.2022062400, url: https://www.gstatic.com/android/keyboard/modelpack/expressive_concepts_triggering/2022062400/superpacks_manifest.json, constraints: *:*:*:*, flags: *, requested: 2022062400, current: -1
+12-27 10:52:07.265  1676  2027 I SP      : Sync for delight succeeded in 1362 ms: no changes
+12-27 10:52:07.268  1676  2027 I SP      : GC for 'delight' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-27 10:52:07.571   919   919 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-27 10:52:07.650  1676  2027 I SP      : Sync for bundled_delight succeeded in 1356 ms: no changes
+12-27 10:52:07.662  1789  2058 D PickerSyncController: syncAllMedia
+12-27 10:52:07.662  1789  2058 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+12-27 10:52:07.662  1789  2058 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+12-27 10:52:07.699  1789  2058 D PickerSyncController:    Latest ID/Gen=1407:fa5b11b2-b420-4c53-925d-665cb21cf951:external_primary/116
+12-27 10:52:07.699  1789  2058 D PickerSyncController:    Cached ID/Gen=1407:fa5b11b2-b420-4c53-925d-665cb21cf951:external_primary/99
+12-27 10:52:07.699  1789  2058 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=99, latest=Bundle[{last_media_sync_generation=116, media_collection_id=1407:fa5b11b2-b420-4c53-925d-665cb21cf951:external_primary}]}
+12-27 10:52:07.699  1789  2058 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+12-27 10:52:07.706   358  9668 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10142 0}
+12-27 10:52:07.717   358  9669 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-27 10:52:07.766   358  9670 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-27 10:52:07.787  1789  2058 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=99}]. Result count: 0. Cursor count: 0
+12-27 10:52:07.807  1789  2058 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+12-27 10:52:07.849  1789  2058 W PickerDbFacade: Unable to promote cloud media with localId: 1000000019
+12-27 10:52:07.849  1789  2058 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=99}]. Result count: 0. Cursor count: 1
+12-27 10:52:07.849  1789  2058 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+12-27 10:52:07.849  1789  2058 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+12-27 10:52:07.849  1789  2058 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+12-27 10:52:07.850  1789  2058 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+12-27 10:52:07.850  1789  2058 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+12-27 10:52:07.850  1789  2058 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+12-27 10:52:07.850  1789  2058 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+12-27 10:52:07.850  1789  2058 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+12-27 10:52:07.850  1789  2058 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+12-27 10:52:07.850  1789  2058 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+12-27 10:52:07.865   358  9669 I resolv  : res_nsend: used send_dg 257 terrno: 0
+12-27 10:52:07.865   358  9669 I resolv  : doQuery: rcode=0, ancount=8, return value=257
+12-27 10:52:07.866   358  9670 I resolv  : res_nsend: used send_dg 161 terrno: 0
+12-27 10:52:07.866   358  9670 I resolv  : doQuery: rcode=0, ancount=8, return value=161
+12-27 10:52:07.893  9550  9568 D EGL_emulation: app_time_stats: avg=82.39ms min=14.19ms max=301.08ms count=11
+12-27 10:52:07.924  1676  9655 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[InputMethod]#0) as ready
+12-27 10:52:07.925  1676  9655 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[InputMethod]#1) as ready
+12-27 10:52:07.926   550  1904 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10142 pid=0
+12-27 10:52:07.926   550  1904 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10142 => denied (451 us)
+12-27 10:52:07.927   550  1904 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10142 pid=0
+12-27 10:52:07.927  1676  9663 D TrafficStats: tagSocket(107) with statsTag=0xffffffff, statsUid=-1
+12-27 10:52:07.934   550  1904 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10142 => denied (7807 us)
+12-27 10:52:07.935   550  1904 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10142 pid=0
+12-27 10:52:07.936  1676  2027 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/expressive_concepts_triggering/2022062400/superpacks_manifest.json to expressive_concepts_triggering-2022062400.fetched (constraints: m:b:u:l)
+12-27 10:52:07.944   550  1904 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10142 => denied (9191 us)
+12-27 10:52:08.023  1676  2027 I SP      : GC for 'bundled_delight' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-27 10:52:08.045  1676  2027 I LmManager: LmManager$1.onSuccess():76 Bundled delight sync success
+12-27 10:52:08.046  1676  9614 I SuperDelight: SuperDelightManager$2.onSuccess():635 delight sync success, adding to data file manager
+12-27 10:52:08.046  1676  9614 I DataFileManager: DataFileManager.addDataWithoutNotify():162 data en-840 already exists
+12-27 10:52:08.046  1676  9614 I DataFileManager: DataFileManager.addDataWithoutNotify():162 data en-US already exists
+12-27 10:52:08.050  1676  9615 I SuperDelight: SuperDelightManager$2.onSuccess():635 bundled_delight sync success, adding to data file manager
+12-27 10:52:08.050  1676  9615 I DataFileManager: DataFileManager.addDataWithoutNotify():162 data en-US already exists
+12-27 10:52:08.132  9550  9550 D InsetsController: show(ime(), fromIme=true)
+12-27 10:52:08.139  1676  2054 I CrankEngineLocales: CrankEngineLocales.getLocaleToUseForCrankEngine():66 Using locale en_US for emoji prediction
+12-27 10:52:08.145  1676  2054 I CrankEngineLocales: CrankEngineLocales.getLocaleToUseForCrankEngine():66 Using locale en_US for emoji prediction
+12-27 10:52:08.146  1676  2027 I SP      : Registering transformer_expression.2023012522, url: https://www.gstatic.com/android/keyboard/modelpack/transformer_expression/2023012522/superpacks_manifest.json, constraints: *:*:*:*, flags: *, requested: 2023012522, current: -1
+12-27 10:52:08.157  1676  2054 I Delight5Facilitator: ContactsLanguageModelLoader.call():35 Running contacts language model loader
+12-27 10:52:08.164  1676  2054 I Delight5Facilitator: ContactsLanguageModelLoader.call():47 Contacts language model is unloaded: preferences=false, deviceLocked=false
+12-27 10:52:08.232  1676  2027 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/transformer_expression/2023012522/superpacks_manifest.json to transformer_expression-2023012522.fetched (constraints: m:b:u:l)
+12-27 10:52:08.388   500  9602 D BufferPoolAccessor2.0: bufferpool2 0x7e05622327b8 : 1(3888000 size) total buffers - 1(3888000 size) used buffers - 8/9 (recycle/alloc) - 1/9 (fetch/transfer)
+12-27 10:52:08.525  9550  9550 I ImeTracker: dev.tapnaut.samplecalls:e3e0f30d: onShown
+12-27 10:52:08.783  3407  3407 I ProvidersCache: Updating roots due to change on user 0at content://com.android.providers.media.documents/root
+12-27 10:52:09.079   550  1927 D OomAdjuster: Not killing cached processes
+12-27 10:52:09.211  1676  1676 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-27 10:52:09.212  1676  1676 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-27 10:52:09.215  1676  1676 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-27 10:52:09.221  1676  1676 I Choreographer: Skipped 145 frames!  The application may be doing too much work on its main thread.
+12-27 10:52:09.222  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():457 setKeyboardLayout()
+12-27 10:52:09.225  1676  9654 W JobInfoUtil: JobInfoUtil.setJobInfo():56 The max execution delay will be ignored for periodic task: daily_ping_task
+12-27 10:52:09.230  1676  9654 I JobSchedulerImpl: JobSchedulerImpl.schedule():91 Schedule task: daily_ping_task (id=-1305128564). Success.
+12-27 10:52:09.234  9550  9568 D EGL_emulation: app_time_stats: avg=84.45ms min=6.32ms max=312.02ms count=12
+12-27 10:52:09.301  1676  1763 I LstmExtension: LstmExtension.onCreate():110 onCreate(): Finished in 0 ms
+12-27 10:52:09.312  7019  7019 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-27 10:52:09.313  7019  7019 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-27 10:52:09.333  1676  1676 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+12-27 10:52:09.334  1676  1676 I AndroidIME: KeyboardViewManager.saveKeyboardBottomGap():282 realScreenHeight: 0 screenHeightInInches: 5.714286
+12-27 10:52:09.334  1676  1676 I AndroidIME: keyboardHolderHeight: 757 navigationHeight: 126
+12-27 10:52:09.334  1676  1676 I AndroidIME: getKeyboardBodyViewHolderPaddingBottom(): 0 getKeyboardBottomGapFromScreen(): 0
+12-27 10:52:09.334  1676  1676 I AndroidIME: keyboardBottomGap: 126 bodyViewHolderBottomPadding: 0
+12-27 10:52:09.334  1676  1676 I AndroidIME: decorViewStableInsetBottom: 126 updated: true
+12-27 10:52:09.342  1676  1763 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-27 10:52:09.364  1676  1930 I OpenGLRenderer: Davey! duration=5763ms; Flags=1, FrameTimelineVsyncId=47407, IntendedVsync=436873041608, Vsync=440156374810, InputEventId=0, HandleInputStart=440176429150, AnimationStart=440176429953, PerformTraversalsStart=440176430151, DrawStart=440227887753, FrameDeadline=436889708274, FrameInterval=440170809436, FrameStartTime=16666666, SyncQueued=440500993644, SyncStart=440501305652, IssueDrawCommandsStart=440507760646, SwapBuffers=442322356529, FrameCompleted=442637174530, DequeueBufferDuration=8931, QueueBufferDuration=540781, GpuCompleted=442637174530, SwapBuffersCompleted=442579404531, DisplayPresentTime=7308039748258985059, CommandSubmissionCompleted=442322356529, 
+12-27 10:52:09.364  1676  1676 W AndroidSpellCheckerService: AndroidSpellCheckerService.initialize():82 initialize...
+12-27 10:52:09.364  1676  1676 I ShortcutsDataManager: ShortcutsDataManager.onContentChanged():70 onContentChanged()
+12-27 10:52:09.364  1676  1676 I ContactsDataManager: ContactsDataManager.onContentChanged():156 onContentChanged()
+12-27 10:52:09.364  1676  1676 W AndroidSpellCheckerService: AndroidSpellCheckerService.initialize():94 initialize...done
+12-27 10:52:09.369  7019  7019 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-27 10:52:09.372  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():457 setKeyboardLayout()
+12-27 10:52:09.378  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x20001(Normal) imeOptions=0x44000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=3 initialSelEnd=3 initialCapsMode=0x1000 hintText=non-empty label=null packageName=dev.tapnaut.samplecalls fieldId=-1 fieldName=null extras=null}, true)
+12-27 10:52:09.378  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-27 10:52:09.379  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-27 10:52:09.379  1676  1676 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-27 10:52:09.379  1676  1676 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{INPUT_SESSION=1798368723157, INPUT_VIEW_SESSION=1798368723214, TRAINING_CACHE_SESSION=1798368723326, IME_SESSION=1798368723259}], ending it now.
+12-27 10:52:09.379  1676  1676 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{INPUT_SESSION=1798368723157, INPUT_VIEW_SESSION=1798368723214, TRAINING_CACHE_SESSION=1798368723326, IME_SESSION=1798368723259}], ending it now.
+12-27 10:52:09.380  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x20001(Normal) imeOptions=0x44000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=3 initialSelEnd=3 initialCapsMode=0x1000 hintText=non-empty label=null packageName=dev.tapnaut.samplecalls fieldId=-1 fieldName=null extras=null}, true)
+12-27 10:52:09.380  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-27 10:52:09.382  1676  1763 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-27 10:52:09.387  1676  1930 I OpenGLRenderer: Davey! duration=2558ms; Flags=0, FrameTimelineVsyncId=47894, IntendedVsync=440206374808, Vsync=442623041378, InputEventId=0, HandleInputStart=442641549393, AnimationStart=442641550023, PerformTraversalsStart=442645380695, DrawStart=442645842162, FrameDeadline=442656374710, FrameInterval=442637549308, FrameStartTime=16666666, SyncQueued=442645942348, SyncStart=442649758917, IssueDrawCommandsStart=442655407416, SwapBuffers=442657631636, FrameCompleted=442768831610, DequeueBufferDuration=3333, QueueBufferDuration=175254, GpuCompleted=442768831610, SwapBuffersCompleted=442716144712, DisplayPresentTime=7074637188982010479, CommandSubmissionCompleted=442657631636, 
+12-27 10:52:09.397  1676  1676 W ModuleManager: ModuleManager.loadModule():450 Module erj is not available
+12-27 10:52:09.433  7019  7019 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-27 10:52:09.433  7019  7019 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-27 10:52:09.464  7019  7019 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-27 10:52:09.543  1676  1676 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1451 IPC IC_GET_SURROUNDING_TEXT took 145 ms
+12-27 10:52:09.544  1676  1676 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+12-27 10:52:09.545  1676  1676 I InputBundle: InputBundle.consumeEvent():923 Skip consuming an event as keyboard status is 0
+12-27 10:52:09.552  1676  1676 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+12-27 10:52:09.552  1676  1676 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+12-27 10:52:09.552  1676  1676 E native  : E0000 00:00:1798368729.552705    1676 key-correction-manager.cc:322] User feature cache is not ready for key correction!
+12-27 10:52:09.553  1676  1676 I AndroidIME: AbstractIme.onDeactivate():207 LatinIme.onDeactivate()
+12-27 10:52:09.553  1676  1676 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+12-27 10:52:09.555  1676  1763 W ModuleManager: ModuleManager.loadModule():450 Module jjj is not available
+12-27 10:52:09.555  1676  1763 I NebulaeTrainingCacheMetricsProcessor: NebulaeTrainingCacheMetricsProcessor.processEndSession():447 No input action collection in this session, skip logging.
+12-27 10:52:09.557  1676  1676 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x20001(Normal) imeOptions=0x44000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=3 initialSelEnd=3 initialCapsMode=0x1000 hintText=non-empty label=null packageName=dev.tapnaut.samplecalls fieldId=-1 fieldName=null extras=null, IncognitoMode = false, DeviceLocked = false
+12-27 10:52:09.561  1676  1676 I Delight5Facilitator: Delight5Facilitator.initializeForIme():777 initializeForIme() : Locale = [en_US], layout = qwerty
+12-27 10:52:09.562  1676  1676 I Delight5Facilitator: Delight5Facilitator.resetDecoder():954 resetDecoder() : Locale = [en_US]
+12-27 10:52:09.563  1676  1676 I Delight5Decoder: Delight5DecoderWrapper.createOrResetDecoder():341 Decoder reset
+12-27 10:52:09.658   919  1004 D EGL_emulation: app_time_stats: avg=4454.70ms min=971.40ms max=7938.00ms count=2
+12-27 10:52:09.685   550   649 D ActivityManager: freezing 2939 com.android.chrome
+12-27 10:52:09.686   550   649 D ActivityManager: freezing 3407 com.google.android.documentsui
+12-27 10:52:10.255     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9696 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:09.833  1676  1676 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+12-27 10:52:09.834  1676  1676 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+12-27 10:52:09.840  1676  9612 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():205 maybeScheduleAutoPackDownloadForFallback()
+12-27 10:52:09.840  1676  9612 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():195 maybeScheduleAutoPackDownload() for language tag en-US
+12-27 10:52:09.840  1676  1676 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1003 inline flag updated to:false
+12-27 10:52:09.843  1676  2054 I MainLanguageModelLoader: MainLanguageModelLoader.call():145 Running LM loader for [en_US]
+12-27 10:52:09.844  1676  2054 I DelightDataFileManagerLanguageModelProvider: DelightDataFileManagerLanguageModelProvider.fetchLanguageModel():73 find data en-840 delight
+12-27 10:52:09.844  1676  2054 I LmManager: LmManager.asyncUpdateEnabledLanguageModels():90 asyncUpdateEnabledLanguageModels()
+12-27 10:52:09.844  1676  2054 I SuperDelight: SuperDelightManager.initializeDelightSuperpacks():340 initializeDelightSuperpacks()
+12-27 10:52:09.849  1676  1676 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+12-27 10:52:09.851  1676  9614 I SuperDelight: SuperDelightManager.initializeBundledDelightSuperpacks():376 initializeBundledDelightSuperpacks()
+12-27 10:52:09.851  1676  2054 I SuperDelight: SuperDelightManager.getDelightMetadataUriAndVersion():1011 getDelightMetadataUriAndVersion(): Phenotype : 2023020919 : https://www.gstatic.com/android/keyboard/dictionarypack/Omei-normal/metadata.json
+12-27 10:52:09.851  1676  2054 I SuperDelight: SuperDelightAppsSuperpacksManager.initializeDelightAppsSuperpacks():92 initializeDelightAppsSuperpacks()
+12-27 10:52:09.851  1676  2054 I SuperDelight: SuperDelightManager.initializeOverridesSuperpacks():402 initializeOverridesSuperpacks()
+12-27 10:52:09.851  1676  2054 I DelightDataFileManagerLanguageModelProvider: DelightDataFileManagerLanguageModelProvider.fetchLanguageModel():73 find data en-US delight
+12-27 10:52:09.852  1676  2054 I LmManager: LmManager.asyncUpdateEnabledLanguageModels():90 asyncUpdateEnabledLanguageModels()
+12-27 10:52:09.852  1676  2054 I SuperDelight: SuperDelightManager.initializeDelightSuperpacks():340 initializeDelightSuperpacks()
+12-27 10:52:09.852  1676  2054 I SuperDelight: SuperDelightManager.getDelightMetadataUriAndVersion():1011 getDelightMetadataUriAndVersion(): Phenotype : 2023020919 : https://www.gstatic.com/android/keyboard/dictionarypack/Omei-normal/metadata.json
+12-27 10:52:09.852  1676  2054 I SuperDelight: SuperDelightAppsSuperpacksManager.initializeDelightAppsSuperpacks():92 initializeDelightAppsSuperpacks()
+12-27 10:52:09.852  1676  2054 I SuperDelight: SuperDelightManager.initializeOverridesSuperpacks():402 initializeOverridesSuperpacks()
+12-27 10:52:09.852  1676  2054 I MainLanguageModelLoader: MainLanguageModelLoader.updateLmAvailableState():392 updateLmAvailableState(): locale? en_US prevState? AVAILABLE
+12-27 10:52:09.852  1676  2054 I MainLanguageModelLoader: MainLanguageModelLoader.updateLmAvailableState():428 updateLmAvailableState(): locale? en_US newState? AVAILABLE
+12-27 10:52:09.852  1676  2054 I Delight5Facilitator: BlocklistLoader.call():37 Running blocklist loader
+12-27 10:52:09.852  1676  2054 I Delight5Facilitator: ContactsLanguageModelLoader.call():35 Running contacts language model loader
+12-27 10:52:09.852  1676  2054 I Delight5Facilitator: ContactsLanguageModelLoader.call():47 Contacts language model is unloaded: preferences=false, deviceLocked=false
+12-27 10:52:09.853  1676  2054 I Delight5Facilitator: PersonalLanguageModelLoader.call():44 Running personal language model loader
+12-27 10:52:09.853  1676  2054 I Delight5Facilitator: UserHistoryLanguageModelLoader.call():82 Running user history language model loader
+12-27 10:52:09.861   550   649 D ActivityManager: freezing 922 com.google.android.permissioncontroller
+12-27 10:52:09.878  1676  1676 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+12-27 10:52:09.878  1676  1676 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-27 10:52:09.878  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_OPTIONAL
+12-27 10:52:09.878  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-27 10:52:09.878  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = BODY, shownType = SHOW_MANDATORY
+12-27 10:52:09.878  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-27 10:52:09.878  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = FLOATING_CANDIDATES, shownType = HIDE
+12-27 10:52:09.878  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
+12-27 10:52:09.879  1676  1676 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+12-27 10:52:09.880  1676  1676 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-27 10:52:09.881  1676  1676 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-27 10:52:09.881  1676  1676 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-27 10:52:09.881  1676  1676 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+12-27 10:52:09.881  1676  1676 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-27 10:52:09.881  1676  1676 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+12-27 10:52:09.881  1676  1676 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-27 10:52:09.886  1676  1676 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+12-27 10:52:09.886  1676  1676 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-27 10:52:09.888  1676  1676 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():383 No private IME option set to start voice input.
+12-27 10:52:09.892  1676  1676 W InputContextProxyV4: InputContextProxyV4.applyClientDiffInternal():897 Ignore [FetchSuggestions] diff due to stale request: 3<5, inputStateId=2, lastInputStateId=1
+12-27 10:52:09.914  1676  1676 I Choreographer: Skipped 40 frames!  The application may be doing too much work on its main thread.
+12-27 10:52:09.923  1676  1676 I LstmExtension: LstmExtension.onCreateServiceInternal():120 onCreateServiceInternal()
+12-27 10:52:09.923  1676  1676 I LstmExtension: LstmExtension.onCreateServiceInternal():127 onCreateServiceInternal(): Finished in 0 ms
+12-27 10:52:09.923  1676  1676 I SpBackgroundTask: SuperpacksBackgroundJobService.onStartJob():23 onStartJob: android.app.job.JobParameters@f2d629b
+12-27 10:52:09.924  1676  1676 I SP      : ====> Starting job {W:b:u:l, bg}
+12-27 10:52:09.926  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():649 loadLanguageModel() : 1, version [2022102600]
+12-27 10:52:09.945  1676  9615 I SuperDelight: SuperDelightManager.initializeBundledDelightSuperpacks():376 initializeBundledDelightSuperpacks()
+12-27 10:52:09.971  1676  1676 I ShortcutsDataManager: AbstractContentDataManager.startImportContentTask():234 startImportContentTask()
+12-27 10:52:09.977  1676  1676 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-27 10:52:09.978  1676  1676 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-27 10:52:09.978  1676  1676 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-27 10:52:09.981   178  9513 I keystore2: system/security/keystore2/src/watchdog.rs:319 - Watchdog thread idle -> terminating. Have a great day.
+12-27 10:52:10.012  1676  2059 I ShortcutsDataManager: AbstractContentDataManager$ImportContentTask.doInBackground():248 doInBackground()
+12-27 10:52:10.012  1676  2059 I PersonalDictionaryDataHandler: PersonalDictionaryDataHandler.beginProcess():111 LanguageTags = [en-US]
+12-27 10:52:10.031  6927  7211 I FontLog : Received query Noto Color Emoji Compat, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-27 10:52:10.031  6927  7211 I FontLog : Query [Noto Color Emoji Compat] resolved to {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-27 10:52:10.032  6927  7211 I FontLog : Fetch {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-27 10:52:10.034   550   628 D ActivityManager: sync unfroze 1603 android.process.acore for 7
+12-27 10:52:10.082  1676  2059 I ShortcutsDataManager: AbstractContentDataManager.importRecords():338 importRecords() : Success : Count = 0
+12-27 10:52:10.098  1676  1676 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-27 10:52:10.146  7019  7019 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-27 10:52:10.146  7019  7019 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-27 10:52:10.183  1676  2054 I EmojiShortcutsLoader: EmojiShortcutsLoader.getEmojiShortcuts():117 Reading en_US emoji shortcuts
+12-27 10:52:10.237  9550  9568 D EGL_emulation: app_time_stats: avg=76.41ms min=46.77ms max=145.08ms count=9
+12-27 10:52:10.250  7019  7019 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-27 10:52:10.279  1676  2059 I ShortcutsDataManager: AbstractContentDataManager.importContentData():288 importContentData() : Ending import process
+12-27 10:52:10.293  1676  1930 I OpenGLRenderer: Davey! duration=871ms; Flags=0, FrameTimelineVsyncId=48185, IntendedVsync=442656374710, Vsync=443323041350, InputEventId=0, HandleInputStart=443330690432, AnimationStart=443330691136, PerformTraversalsStart=443330691406, DrawStart=443334099656, FrameDeadline=442789708038, FrameInterval=443329955330, FrameStartTime=16666666, SyncQueued=443334824649, SyncStart=443337839815, IssueDrawCommandsStart=443338452742, SwapBuffers=443391463425, FrameCompleted=443530727617, DequeueBufferDuration=3855, QueueBufferDuration=363812, GpuCompleted=443530727617, SwapBuffersCompleted=443509374611, DisplayPresentTime=7452159278324792586, CommandSubmissionCompleted=443391463425, 
+12-27 10:52:10.327   550   628 D WindowManager: captureDisplay
+12-27 10:52:10.364  7019  7019 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-27 10:52:10.364  7019  7019 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-27 10:52:10.401  1676  2760 E native  : E0000 00:00:1798368730.401006    2760 scoped-file.cc:106] open() failed for /data/user/0/com.google.android.inputmethod.latin/files/personal/adapt_state.en.dat: No such file or directory [2]
+12-27 10:52:10.410  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():671 Loaded main LM 1.en
+12-27 10:52:10.599  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():649 loadLanguageModel() : 7, version [n/a]
+12-27 10:52:10.599  1676  2760 I native  : I0000 00:00:1798368730.599841    2760 blocklist-assembly.cc:121] LoadBlocklist en
+12-27 10:52:10.600  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():690 Loaded dynamic LM 7.en
+12-27 10:52:10.600  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():649 loadLanguageModel() : 4, version [n/a]
+12-27 10:52:10.600  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():690 Loaded dynamic LM 4.en
+12-27 10:52:10.602  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():649 loadLanguageModel() : 3, version [n/a]
+12-27 10:52:10.602  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():690 Loaded dynamic LM 3.en
+12-27 10:52:10.602  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():457 setKeyboardLayout()
+12-27 10:52:10.604  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.unloadLanguageModel():857 unloadLanguageModel() : 4, version [n/a]
+12-27 10:52:10.617  8119  8143 I app_process: NativeAlloc concurrent copying GC freed 220(48KB) AllocSpace objects, 0(0B) LOS objects, 92% free, 118KB/1654KB, paused 13us,8us total 194.118ms
+12-27 10:52:10.618  7019  7019 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-27 10:52:10.654  8119  8145 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-27 10:52:10.654  8119  8145 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-27 10:52:10.654  8119  8145 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-27 10:52:10.654  8119  8145 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-27 10:52:10.654  8119  8145 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-27 10:52:10.654  8119  8145 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-27 10:52:10.654  8119  8145 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-27 10:52:10.654  8119  8145 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-27 10:52:10.654  8119  8145 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-27 10:52:10.654  8119  8145 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-27 10:52:10.785  6927  7211 I FontLog : Pulling font file for id = 4, cache size = 4 [CONTEXT service_id=132 ]
+12-27 10:52:10.803  6927  7211 I FontLog : Pulling font file for id = 4, cache size = 4 [CONTEXT service_id=132 ]
+12-27 10:52:10.855  1676  2059 I PersonalLanguageModelUpdater: PersonalLanguageModelUpdater$UpdateOperation.performInternal():162 run() : Added 0 words and 0 shortcuts
+12-27 10:52:10.855  1676  2059 I DynamicLanguageModelOperation: DynamicLanguageModelOperation.perform():41 perform() : 4 : cje : Completed
+12-27 10:52:10.870  1676  1676 I ShortcutsDataManager: AbstractContentDataManager$ImportContentTask.onPostExecute():259 onPostExecute() : Result = [2,0]
+12-27 10:52:10.871  1676  1676 I ShortcutsDataManager: ShortcutsDataManager.onImportFinished():80 onImportFinished() : Result = 2 : Count = 0
+12-27 10:52:10.994  1676  2054 I EmojiShortcutsLoader: EmojiShortcutsLoader.getEmojiShortcuts():134 Read en_US emoji shortcuts successfully.
+12-27 10:52:11.091  1676  2054 I EmojiShortcutsLoader: EmojiShortcutsLoader.call():63 1 emoji shortcut maps loaded.
+12-27 10:52:11.098  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_MANDATORY_WITH_ANIMATION
+12-27 10:52:11.122  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-27 10:52:11.167  1676  2054 I EmojiShortcutsLoader: EmojiShortcutsLoader.call():72 Finished loading emoji shortcuts
+12-27 10:52:11.167  1676  2054 I Delight5Facilitator: EmailLanguageModelLoader.call():30 Running email language model loader
+12-27 10:52:11.168  1676  2054 I Delight5Facilitator: KeyCorrectionTfliteModelLoader.call():29 Running Key Correction Tflite Model loader
+12-27 10:52:11.168  1676  2054 I Delight5Facilitator: RankingModelLoader.call():28 Running Ranking Model loader
+12-27 10:52:11.169  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():649 loadLanguageModel() : 4, version [n/a]
+12-27 10:52:11.181  1676  2027 I SP      : Scheduling: job start ({W:b:u:l, bg}), 1 started, 0 paused, 0 scheduled, 1 pending: manifests:kc_tflite_model-20220919 @ * {W:b:u:l, bg}
+12-27 10:52:11.206  1676  2760 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():690 Loaded dynamic LM 4.en
+12-27 10:52:11.277  1676  1909 D EGL_emulation: app_time_stats: avg=495.02ms min=78.87ms max=971.24ms count=4
+12-27 10:52:11.337  9550  9568 D EGL_emulation: app_time_stats: avg=76.56ms min=22.70ms max=195.87ms count=10
+12-27 10:52:11.677  6927  9224 I GMS_MM_Logger: Memory Metric Logging not allowed. Stopping.
+12-27 10:52:11.680  1676  1676 W PlayCore: UID: [10142]  PID: [1676] SplitInstallInfoProvider : No metadata found in AndroidManifest.
+12-27 10:52:11.685  1676  1676 I Environment: Environment.isPackageInstalled():237 com.bitstrips.imoji is not installed
+12-27 10:52:11.714  1676  9615 I SuperDelight: SuperDelightManager.lambda$registerAndUpgradeSuperpacks$5():476 SuperDelightManager#registerAndUpgradeSuperpacks(delight): current 2023020919, required 2023020919
+12-27 10:52:11.714  1676  9615 I SuperDelight: SuperDelightManager.lambda$syncOverridesLanguageModels$14():689 SuperDelightManager#syncOverridesLanguageModels(): Superpack delight_overrides not found or negative version provided
+12-27 10:52:11.719  1676  9615 I SuperDelight: SuperDelightManager.lambda$registerAndUpgradeSuperpacks$5():476 SuperDelightManager#registerAndUpgradeSuperpacks(delight): current 2023020919, required 2023020919
+12-27 10:52:11.720  1676  9615 I SuperDelight: SuperDelightManager.lambda$syncOverridesLanguageModels$14():689 SuperDelightManager#syncOverridesLanguageModels(): Superpack delight_overrides not found or negative version provided
+12-27 10:52:11.723  1676  2027 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/kc_triggering_model/superpacks-manifest-20220805_235142.json to kc_tflite_model-20220919.fetched (constraints: W:b:u:l)
+12-27 10:52:11.727  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022051700_2[8]
+12-27 10:52:11.727  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[12]
+12-27 10:52:11.727  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_840_2022102600_1[8]
+12-27 10:52:11.727  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: 2023011913_en[2]
+12-27 10:52:11.727  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: 2023011913_en[2]
+12-27 10:52:11.727  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[12]
+12-27 10:52:11.727  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_840_2022102600_1[8]
+12-27 10:52:11.752   358  9715 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10142 0}
+12-27 10:52:11.756   358  9719 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-27 10:52:11.756   358  9719 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7135524ab250
+12-27 10:52:11.756   358  9719 I resolv  : doQuery: rcode=0, ancount=8, return value=257
+12-27 10:52:11.760   358  9720 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-27 10:52:11.761   358  9720 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7134c24ac9d0
+12-27 10:52:11.761   358  9720 I resolv  : doQuery: rcode=0, ancount=8, return value=161
+12-27 10:52:11.772  1676  9714 D TrafficStats: tagSocket(159) with statsTag=0xffffffff, statsUid=-1
+12-27 10:52:11.838  1676  2027 I SP      : Registering bundled_delight.2022101700, url: null, constraints: *:*:*:*, flags: *, requested: 2022101700, current: 2022101700
+12-27 10:52:11.839  1676  2027 I SP      : Registering bundled_delight.2022101700, url: null, constraints: *:*:*:*, flags: *, requested: 2022101700, current: 2022101700
+12-27 10:52:11.839  1676  2027 I SP      : Successfully got manifest for next-word-predictor-manifest: manifests:next-word-predictor-20230317
+12-27 10:52:11.840  1676  2054 I CrankEngineLocales: CrankEngineLocales.getLocaleToUseForCrankEngine():66 Using locale en_US for emoji prediction
+12-27 10:52:11.841  1676  2054 I CrankEngineLocales: CrankEngineLocales.getLocaleToUseForCrankEngine():66 Using locale en_US for emoji prediction
+12-27 10:52:11.841  1676  2054 I CrankEngineLocales: CrankEngineLocales.getLocaleToUseForCrankEngine():66 Using locale en_US for emoji prediction
+12-27 10:52:11.909  1676  2027 I SP      : Registering kc_tflite_model.20220919, url: https://www.gstatic.com/android/keyboard/kc_triggering_model/superpacks-manifest-20220805_235142.json, constraints: W:*:*:*, flags: bg, requested: 20220919, current: -1
+12-27 10:52:11.913  1676  2027 I SP      : Registering kc_tflite_model.20220919, url: https://www.gstatic.com/android/keyboard/kc_triggering_model/superpacks-manifest-20220805_235142.json, constraints: W:*:*:*, flags: bg, requested: 20220919, current: -1
+12-27 10:52:11.913  1676  2027 I SP      : Registering kc_tflite_model.20220919, url: https://www.gstatic.com/android/keyboard/kc_triggering_model/superpacks-manifest-20220805_235142.json, constraints: W:*:*:*, flags: bg, requested: 20220919, current: -1
+12-27 10:52:11.919  1676  9615 I SuperDelight: SuperDelightManager$2.onSuccess():635 delight_overrides sync success, adding to data file manager
+12-27 10:52:11.922  1676  9615 I SuperDelight: SuperDelightManager$2.onSuccess():635 delight_overrides sync success, adding to data file manager
+12-27 10:52:11.923  1676  9615 I SuperDelight: SuperDelightManager.lambda$syncDownloadableLanguageModels$8():568 SuperDelightManager#syncDownloadableLanguageModels(delight): [OnDevice] Syncing for version 2023020919
+12-27 10:52:11.923  1676  9615 I SuperDelight: SuperDelightManager.lambda$syncDownloadableLanguageModels$8():568 SuperDelightManager#syncDownloadableLanguageModels(delight): [OnDevice] Syncing for version 2023020919
+12-27 10:52:12.163  1676  1676 I putmethod.latin: Explicit concurrent copying GC freed 109313(4191KB) AllocSpace objects, 9(240KB) LOS objects, 49% free, 11MB/23MB, paused 62us,25us total 216.246ms
+12-27 10:52:12.235  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_840_2022102600_1[8]
+12-27 10:52:12.240  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[12]
+12-27 10:52:12.240  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_840_2022102600_1[8]
+12-27 10:52:12.240  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[12]
+12-27 10:52:12.240  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022051700_2[8]
+12-27 10:52:12.344  9550  9568 D EGL_emulation: app_time_stats: avg=50.77ms min=8.58ms max=115.32ms count=11
+12-27 10:52:12.389  1676  2027 I SP      : Scheduling: download registered, 0 started, 0 paused, 0 scheduled, 1 pending: manifests:kc_tflite_model-20220919 @ {W:b:u:l, bg}
+12-27 10:52:12.389  1676  2027 I SuperpacksManagerImpl: SuperpacksManagerImpl$3$1.onFailure():577 kc_tflite_model.registerManifest() cancelled
+12-27 10:52:12.390  1676  2027 I SuperpacksManagerImpl: SuperpacksManagerImpl$3$1.onFailure():577 kc_tflite_model.registerManifest() cancelled
+12-27 10:52:12.390  1676  2027 I SuperpacksManagerImpl: SuperpacksManagerImpl$3$1.onFailure():577 kc_tflite_model.registerManifest() cancelled
+12-27 10:52:12.391  1676  2027 I SP      : Successfully got manifest for expressive_concepts_triggering-manifest: manifests:expressive_concepts_triggering-2022062400
+12-27 10:52:12.395  1676  9615 I SuperDelight: SuperDelightManager.lambda$syncBundledLanguageModels$16():774 SuperDelightManager#syncBundledLanguageModels(): Syncing for version 2022101700
+12-27 10:52:12.396  1676  9614 I SuperDelight: SuperDelightManager.lambda$syncBundledLanguageModels$16():774 SuperDelightManager#syncBundledLanguageModels(): Syncing for version 2022101700
+12-27 10:52:12.400  1676  2027 I SP      : Successfully got manifest for transformer_expression-manifest: manifests:transformer_expression-2023012522
+12-27 10:52:12.412  1676  2027 I SP      : Syncing next-word-predictor (20230317) with slices: [tflite-nwp-be541314788c7304827a9710c3ac4edb], metadata: false
+12-27 10:52:12.414  1676  2054 I CrankEngineLocales: CrankEngineLocales.getLocaleToUseForCrankEngine():66 Using locale en_US for emoji prediction
+12-27 10:52:12.414  1676  2054 I CrankEngineLocales: CrankEngineLocales.getLocaleToUseForCrankEngine():66 Using locale en_US for emoji prediction
+12-27 10:52:12.514   550  1002 D WifiNl80211Manager: Scan result ready event
+12-27 10:52:12.515   550  1002 D WifiNative: Scan result ready event
+12-27 10:52:12.815  1676  2027 I SP      : Scheduling job with delay of 0s for {m:b:u:l, bg}, 1 candidates
+12-27 10:52:12.826  1676  1676 I SpBackgroundTask: SuperpacksBackgroundJobService.onStartJob():23 onStartJob: android.app.job.JobParameters@dc1d191
+12-27 10:52:12.826  1676  1676 I SP      : ====> Starting job {m:b:u:l, bg}
+12-27 10:52:12.928  1676  2027 I SP      : Scheduling: download registered, 0 started, 0 paused, 1 scheduled, 2 pending: manifests:kc_tflite_model-20220919 @ {W:b:u:l, bg}, next-word-predictor:tflite-nwp-be541314788c7304827a9710c3ac4edb * {m:b:u:l, bg}
+12-27 10:52:12.938  1676  2027 I SuperDelight: SuperDelightBundledSlicingStrategy.getSlices():39 BundledSlicing#getSlices() : Locale = [en_US]
+12-27 10:52:12.938  1676  2027 I SuperDelight: SuperDelightBundledSlicingStrategy.getSlices():65 BundledSlicing#getSlices(): result {slices=[bundled_delight:main_en_us_2022051700_2], last batch=true, sync metadata=false}
+12-27 10:52:12.939  1676  2027 I SP      : Syncing bundled_delight (2022101700) with slices: [main_en_us_2022051700_2], metadata: false
+12-27 10:52:12.939  1676  2027 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():68 DownloadSlicing#getSlices() : Locale = [en_US]
+12-27 10:52:12.956  1676  2027 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():125 DownloadSlicing#getSlices(): result {slices=[{delight:main_en_840_2022102600_1, m:*:*:*, fg}], last batch=true, sync metadata=false}
+12-27 10:52:12.957  1676  2027 I SP      : Syncing delight (2023020919) with slices: [{main_en_840_2022102600_1, m:*:*:*, fg}], metadata: false
+12-27 10:52:12.957  1676  2027 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():68 DownloadSlicing#getSlices() : Locale = [en_US]
+12-27 10:52:12.964  1676  2027 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():125 DownloadSlicing#getSlices(): result {slices=[{delight:main_en_840_2022102600_1, m:*:*:*, fg}], last batch=true, sync metadata=false}
+12-27 10:52:12.964  1676  2027 I SP      : Syncing delight (2023020919) with slices: [{main_en_840_2022102600_1, m:*:*:*, fg}], metadata: false
+12-27 10:52:12.966  1676  2027 I SuperDelight: SuperDelightBundledSlicingStrategy.getSlices():39 BundledSlicing#getSlices() : Locale = [en_US]
+12-27 10:52:12.966  1676  2027 I SuperDelight: SuperDelightBundledSlicingStrategy.getSlices():65 BundledSlicing#getSlices(): result {slices=[bundled_delight:main_en_us_2022051700_2], last batch=true, sync metadata=false}
+12-27 10:52:12.966  1676  2027 I SP      : Syncing bundled_delight (2022101700) with slices: [main_en_us_2022051700_2], metadata: false
+12-27 10:52:13.000  1676  2027 I SP      : Scheduling: job start ({m:b:u:l, bg}), 1 started, 0 paused, 0 scheduled, 2 pending: manifests:kc_tflite_model-20220919 @ {W:b:u:l, bg}, next-word-predictor:tflite-nwp-be541314788c7304827a9710c3ac4edb @ * {m:b:u:l, bg}
+12-27 10:52:13.001  1676  2027 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/next_word_predictor/prod/tflite-nwp-20230309_154225.zip to tflite-nwp-be541314788c7304827a9710c3ac4edb.zip.fetched (constraints: m:b:u:l)
+12-27 10:52:13.149  1676  1676 W PlayCore: UID: [10142]  PID: [1676] SplitInstallInfoProvider : No metadata found in AndroidManifest.
+12-27 10:52:13.150  1676  1676 I Environment: Environment.isPackageInstalled():237 com.bitstrips.imoji is not installed
+12-27 10:52:13.156  1676  2027 I SP      : Syncing expressive_concepts_triggering (2022062400) with slices: [2022011819_en], metadata: false
+12-27 10:52:13.157  1676  2027 I SP      : <==== Finishing job {W:b:u:l, bg}, 330 ms. elapsed since start
+12-27 10:52:13.157  1676  2027 I SP      : Download stopped: manifests:kc_tflite_model-20220919, succeeded, size: 509
+12-27 10:52:13.202  1676  2027 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 1 pending: next-word-predictor:tflite-nwp-be541314788c7304827a9710c3ac4edb @ {m:b:u:l, bg}
+12-27 10:52:13.203  1676  2027 I SP      : GC for 'delight' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-27 10:52:13.203  1676  2027 I SP      : GC for 'bundled_delight' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-27 10:52:13.204  1676  2027 I LmManager: LmManager$1.onFailure():81 Bundled delight sync failed
+12-27 10:52:13.204  1676  2027 I LmManager: java.util.concurrent.CancellationException: Task was cancelled.
+12-27 10:52:13.204  1676  2027 I LmManager: 	at mrp.s(PG:3)
+12-27 10:52:13.204  1676  2027 I LmManager: 	at mrp.get(PG:4)
+12-27 10:52:13.204  1676  2027 I LmManager: 	at mgr.Q(PG:1)
+12-27 10:52:13.204  1676  2027 I LmManager: 	at mfu.V(PG:2)
+12-27 10:52:13.204  1676  2027 I LmManager: 	at mtg.run(PG:4)
+12-27 10:52:13.204  1676  2027 I LmManager: 	at msq.execute(PG:1)
+12-27 10:52:13.204  1676  2027 I LmManager: 	at mrp.q(PG:1)
+12-27 10:52:13.204  1676  2027 I LmManager: 	at mrp.k(PG:12)
+12-27 10:52:13.204  1676  2027 I LmManager: 	at mrp.p(PG:5)
+12-27 10:52:13.204  1676  2027 I LmManager: 	at msm.c(PG:2)
+12-27 10:52:13.204  1676  2027 I LmManager: 	at mso.e(PG:2)
+12-27 10:52:13.204  1676  2027 I LmManager: 	at mtr.run(PG:8)
+12-27 10:52:13.204  1676  2027 I LmManager: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-27 10:52:13.204  1676  2027 I LmManager: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-27 10:52:13.204  1676  2027 I LmManager: 	at hbs.run(PG:2)
+12-27 10:52:13.204  1676  2027 I LmManager: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-27 10:52:13.204  1676  2027 I LmManager: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-27 10:52:13.204  1676  2027 I LmManager: 	at java.lang.Thread.run(Thread.java:1012)
+12-27 10:52:13.204  1676  2027 I LmManager: 	at hbf.run(PG:2)
+12-27 10:52:13.222  1676  9615 I AbstractSyncResultCallback: AbstractSyncResultCallback.onFailure():36 onFailure(): delight.sync cancelled; expected if new request supersedes pending one.
+12-27 10:52:13.517  1676  2027 I SP      : Scheduling: download registered, 1 started, 0 paused, 0 scheduled, 2 pending: next-word-predictor:tflite-nwp-be541314788c7304827a9710c3ac4edb @ {m:b:u:l, bg}, expressive_concepts_triggering:2022011819_en @ * {m:b:u:l, bg}
+12-27 10:52:13.524  1676  2027 I SP      : Syncing transformer_expression (2023012522) with slices: [2023012316_en], metadata: false
+12-27 10:52:13.556  1676  2054 I CrankEngineLocales: CrankEngineLocales.getLocaleToUseForCrankEngine():66 Using locale en_US for emoji prediction
+12-27 10:52:13.559  9550  9568 D EGL_emulation: app_time_stats: avg=48.52ms min=9.26ms max=98.54ms count=11
+12-27 10:52:13.725  1676  2027 I AbstractSyncResultCallback: AbstractSyncResultCallback.onFailure():36 onFailure(): delight.sync cancelled; expected if new request supersedes pending one.
+12-27 10:52:13.726  1676  2027 I AbstractSyncResultCallback: AbstractSyncResultCallback.onFailure():36 onFailure(): bundled_delight.sync cancelled; expected if new request supersedes pending one.
+12-27 10:52:13.726  1676  2027 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/expressive_concepts_triggering/2022011819/en.zip to 2022011819_en.zip.fetched (constraints: m:b:u:l)
+12-27 10:52:13.846   550   649 D ActivityManager: freezing 2817 com.google.android.dialer
+12-27 10:52:13.982  1676  9615 I SuperDelight: SuperDelightManager$2.onSuccess():635 bundled_delight sync success, adding to data file manager
+12-27 10:52:13.984  1676  9615 I DataFileManager: DataFileManager.addDataWithoutNotify():162 data en-US already exists
+12-27 10:52:14.002  1676  1676 I putmethod.latin: Explicit concurrent copying GC freed 257474(10MB) AllocSpace objects, 22(1380KB) LOS objects, 49% free, 11MB/23MB, paused 30us,55us total 223.792ms
+12-27 10:52:14.007  1676  1687 I putmethod.latin: WaitForGcToComplete blocked Background on Explicit for 12.789ms
+12-27 10:52:14.056  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: 2023011913_en[5]
+12-27 10:52:14.058  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: 2023011913_en[5]
+12-27 10:52:14.168   550  2442 D OomAdjuster: Not killing cached processes
+12-27 10:52:14.169   550  2442 W JobScheduler: Job didn't exist in JobStore: 775535d #u0a142/8 com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksBackgroundJobService
+12-27 10:52:14.172  1676  1676 I SP      : <<<<< Stopping job {W:b:u:l, bg}, 1346 ms. elapsed since start
+12-27 10:52:14.175  1676  9614 I SuperDelight: SuperDelightManager$2.onSuccess():635 delight sync success, adding to data file manager
+12-27 10:52:14.175  1676  9614 I DataFileManager: DataFileManager.addDataWithoutNotify():162 data en-840 already exists
+12-27 10:52:14.177  1676  9614 I DataFileManager: DataFileManager.addDataWithoutNotify():162 data en-US already exists
+12-27 10:52:14.205  7019  9737 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
+12-27 10:52:14.260  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.onKeyDown():2444 Received KEYCODE_BACK. isAllViewsInvisible=false
+12-27 10:52:14.315  1676  1909 D EGL_emulation: app_time_stats: avg=3037.72ms min=3037.72ms max=3037.72ms count=1
+12-27 10:52:14.341   550   568 D AutofillManagerService: onBackKeyPressed()
+12-27 10:52:14.360  1676  2027 I SP      : Scheduling: download registered, 1 started, 0 paused, 0 scheduled, 3 pending: next-word-predictor:tflite-nwp-be541314788c7304827a9710c3ac4edb @ {m:b:u:l, bg}, expressive_concepts_triggering:2022011819_en @ {m:b:u:l, bg}, transformer_expression:2023012316_en @ * {m:b:u:l, bg}
+12-27 10:52:14.457  1676  2054 I CrankEngineLocales: CrankEngineLocales.getLocaleToUseForCrankEngine():66 Using locale en_US for emoji prediction
+12-27 10:52:14.467   500  9602 D BufferPoolAccessor2.0: bufferpool2 0x7e05622327b8 : 2(7776000 size) total buffers - 1(3888000 size) used buffers - 16/18 (recycle/alloc) - 3/18 (fetch/transfer)
+12-27 10:52:14.527  1676  2027 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/transformer_expression/2023012316/en.zip to 2023012316_en.zip.fetched (constraints: m:b:u:l)
+12-27 10:52:14.530  1676  2027 I SuperDelight: SuperDelightMergingStrategy.merge():55 SuperDelightMergingStrategy#merge(): selected[[main_en_840_2022102600_1, main_en_us_2022101700_1]] synced[[main_en_840_2022102600_1]]
+12-27 10:52:14.531  1676  2027 I SP      : Sync for delight succeeded in 2118 ms: no changes
+12-27 10:52:14.532  1676  2027 I SP      : Sync for bundled_delight succeeded in 2119 ms: no changes
+12-27 10:52:14.538   358   358 I netd    : tetherGetStats() -> {[]} <13.87ms>
+12-27 10:52:14.556  1676  2027 I SP      : Download stopped: next-word-predictor:tflite-nwp-be541314788c7304827a9710c3ac4edb, succeeded, size: 1950106
+12-27 10:52:14.567   550  1927 I ImeTracker: dev.tapnaut.samplecalls:afac5339: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SOFT_INPUT_BY_BACK_KEY
+12-27 10:52:14.576  1676  1676 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():2241 
+12-27 10:52:14.577  1676  1676 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-27 10:52:14.594  1676  1676 I InputBundle: InputBundle.consumeEvent():923 Skip consuming an event as keyboard status is 0
+12-27 10:52:14.608  1676  1676 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+12-27 10:52:14.609  1676  1676 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+12-27 10:52:14.609  1676  1676 E native  : E0000 00:00:1798368734.609483    1676 key-correction-manager.cc:322] User feature cache is not ready for key correction!
+12-27 10:52:14.610  1676  1676 I AndroidIME: AbstractIme.onDeactivate():207 LatinIme.onDeactivate()
+12-27 10:52:14.647   919   919 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-27 10:52:14.648  9550  9568 D EGL_emulation: app_time_stats: avg=82.87ms min=37.99ms max=166.08ms count=10
+12-27 10:52:14.648  1676  1763 W ModuleManager: ModuleManager.loadModule():450 Module jjj is not available
+12-27 10:52:14.668  1676  2027 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 2 pending: expressive_concepts_triggering:2022011819_en @ {m:b:u:l, bg}, transformer_expression:2023012316_en @ {m:b:u:l, bg}
+12-27 10:52:14.801   358   358 I netd    : bandwidthSetGlobalAlert(2097152) <0.13ms>
+12-27 10:52:14.809  9550  9550 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@261384799 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@804cccc
+12-27 10:52:14.844   550   563 D CoreBackPreview: Window{758c125 u0 dev.tapnaut.samplecalls/dev.tapnaut.samplecalls.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@bcc96de, mPriority=0, mIsAnimationCallback=false}
+12-27 10:52:14.859   550   841 W system_server: Long monitor contention with owner NetworkStats (838) at void android.net.connectivity.com.android.server.net.NetworkStatsService.performPoll(int)(NetworkStatsService.java:2333) waiters=1 in void android.net.connectivity.com.android.server.net.NetworkStatsService.noteUidForeground(int, boolean) for 232ms
+12-27 10:52:14.867   358   358 I netd    : bandwidthRemoveInterfaceQuota(eth0) <2.00ms>
+12-27 10:52:14.868   358   358 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.54ms>
+12-27 10:52:15.055   550   918 D NetworkStatsObservers: Unregistering RequestInfo from pid/uid:550/1000(android) for DataUsageRequest [ requestId=16, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3419877 ] accessLevel:3
+12-27 10:52:15.055   550   840 D NetworkStatsObservers: Registering observer for RequestInfo from pid/uid:550/1000(android) for DataUsageRequest [ requestId=17, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3394949 ] accessLevel:3
+12-27 10:52:15.097   358   358 I netd    : tetherGetStats() -> {[]} <0.39ms>
+12-27 10:52:15.162   919  1004 D EGL_emulation: app_time_stats: avg=5503.86ms min=5503.86ms max=5503.86ms count=1
+12-27 10:52:15.165   358   358 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.90ms>
+12-27 10:52:15.166   358   358 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.63ms>
+12-27 10:52:15.170  1676  2027 I SP      : GC for 'delight' (10) with ttl of 0 ms took 1 ms (0/1/0)
+12-27 10:52:15.170  1676  2027 I SP      : GC for 'bundled_delight' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-27 10:52:15.170  1676  2027 I LmManager: LmManager$1.onSuccess():76 Bundled delight sync success
+12-27 10:52:15.215  9550  9550 I ImeTracker: dev.tapnaut.samplecalls:64842f09: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-27 10:52:15.215   550  2371 I ImeTracker: dev.tapnaut.samplecalls:64842f09: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-27 10:52:15.216  9550  9550 I ImeTracker: dev.tapnaut.samplecalls:afac5339: onHidden
+12-27 10:52:15.276  1676  2027 I SP      : Successfully got manifest for kc_tflite_model-manifest: manifests:kc_tflite_model-20220919
+12-27 10:52:15.304   550   578 W ProcessStats: Tracking association SourceState{6d2edec com.google.android.gms/10128 BFgs #13693} whose proc state 4 is better than process ProcessState{12496e3 com.google.android.gms.persistent/10128 pkg=com.google.android.gms} proc state 9 (610 skipped)
+12-27 10:52:15.371  1676  2027 I SP      : Download stopped: expressive_concepts_triggering:2022011819_en, succeeded, size: 1097741
+12-27 10:52:15.373  1676  9615 I SuperDelight: SuperDelightManager$2.onSuccess():635 bundled_delight sync success, adding to data file manager
+12-27 10:52:15.374  1676  9614 I SuperDelight: SuperDelightManager$2.onSuccess():635 delight sync success, adding to data file manager
+12-27 10:52:15.374  1676  9614 I DataFileManager: DataFileManager.addDataWithoutNotify():162 data en-840 already exists
+12-27 10:52:15.374  1676  9614 I DataFileManager: DataFileManager.addDataWithoutNotify():162 data en-US already exists
+12-27 10:52:15.374  1676  9615 I DataFileManager: DataFileManager.addDataWithoutNotify():162 data en-US already exists
+12-27 10:52:15.402  1676  2027 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 1 pending: transformer_expression:2023012316_en @ {m:b:u:l, bg}
+12-27 10:52:15.506  1676  2027 I SP      : Syncing kc_tflite_model (20220919) with slices: [{tflite-kc-en_us_secagg-20220805_235142, m:*:*:*, fg}], metadata: false
+12-27 10:52:15.657  9550  9568 D EGL_emulation: app_time_stats: avg=57.30ms min=20.13ms max=128.82ms count=11
+12-27 10:52:16.161  1676  1676 W PlayCore: UID: [10142]  PID: [1676] SplitInstallInfoProvider : No metadata found in AndroidManifest.
+12-27 10:52:16.165  1676  1676 I Environment: Environment.isPackageInstalled():237 com.bitstrips.imoji is not installed
+12-27 10:52:16.521  1676  2027 I SP      : Scheduling job with delay of 0s for {m:b:u:l, fg}, 1 candidates
+12-27 10:52:16.523   550  2430 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.inputmethod.latin; callingUid: 10142; uidState: IMPB; uidBFSL: n/a; intent: Intent { cmp=com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService }; code:CURRENT_INPUT_METHOD; tempAllowListReason:<null>; targetSdkVersion:33; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-27 10:52:16.528  1676  2027 I SP      : Scheduling: download registered, 0 started, 0 paused, 1 scheduled, 2 pending: transformer_expression:2023012316_en @ {m:b:u:l, bg}, kc_tflite_model:tflite-kc-en_us_secagg-20220805_235142 * {m:b:u:l, fg}
+12-27 10:52:16.550  8529  8643 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-27 10:52:16.551  8529  8643 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-27 10:52:16.668  9550  9568 D EGL_emulation: app_time_stats: avg=36.96ms min=8.87ms max=82.07ms count=15
+12-27 10:52:17.024  1676  1676 I putmethod.latin: Explicit concurrent copying GC freed 214268(8824KB) AllocSpace objects, 16(1200KB) LOS objects, 49% free, 11MB/23MB, paused 8.877ms,29us total 193.868ms
+12-27 10:52:17.098  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022051700_2[12]
+12-27 10:52:17.105  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022051700_2[12]
+12-27 10:52:17.105  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_840_2022102600_1[12]
+12-27 10:52:17.105  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[16]
+12-27 10:52:17.105  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_840_2022102600_1[12]
+12-27 10:52:17.106  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[16]
+12-27 10:52:17.108  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022051700_2[12]
+12-27 10:52:17.108  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_840_2022102600_1[12]
+12-27 10:52:17.108  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[16]
+12-27 10:52:17.108  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_840_2022102600_1[12]
+12-27 10:52:17.108  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[16]
+12-27 10:52:17.108  1676  1689 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022051700_2[12]
+12-27 10:52:17.178  1676  1676 I SuperpacksForegroundTaskService: SuperpacksForegroundTaskService.onStartCommand():41 SuperpacksForegroundTaskService.onStartCommand(): 1
+12-27 10:52:17.185   550  2136 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService
+12-27 10:52:17.232  1676  1676 I SP      : ====> Starting job {m:b:u:l, fg}
+12-27 10:52:17.528  1676  2027 I SP      : Scheduling: job start ({m:b:u:l, fg}), 1 started, 0 paused, 0 scheduled, 2 pending: transformer_expression:2023012316_en @ {m:b:u:l, bg}, kc_tflite_model:tflite-kc-en_us_secagg-20220805_235142 @ * {m:b:u:l, fg}
+12-27 10:52:17.529  1676  2027 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/kc_triggering_model/tflite-kc-en_us_secagg-20220805_235142.zip to tflite-kc-en_us_secagg-20220805_235142.zip.fetched (constraints: m:b:u:l)
+12-27 10:52:17.530  1676  2027 I SP      : <==== Finishing job {m:b:u:l, bg}, 4703 ms. elapsed since start
+12-27 10:52:17.533  1676  2027 I SP      : Download stopped: transformer_expression:2023012316_en, succeeded, size: 2270669
+12-27 10:52:17.561   358  9757 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10142 0}
+12-27 10:52:17.562   358  9758 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-27 10:52:17.562   358  9758 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7135524ab250
+12-27 10:52:17.562   358  9758 I resolv  : doQuery: rcode=0, ancount=8, return value=257
+12-27 10:52:17.573   358  9759 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-27 10:52:17.574   358  9759 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7134c24ac9d0
+12-27 10:52:17.574   358  9759 I resolv  : doQuery: rcode=0, ancount=8, return value=161
+12-27 10:52:17.575  1676  9756 D TrafficStats: tagSocket(128) with statsTag=0xffffffff, statsUid=-1
+12-27 10:52:18.054     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9754 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:17.673  9550  9568 D EGL_emulation: app_time_stats: avg=31.83ms min=9.48ms max=95.89ms count=17
+12-27 10:52:17.730   358   358 I netd    : tetherGetStats() -> {[]} <0.62ms>
+12-27 10:52:17.769   358   358 I netd    : bandwidthSetGlobalAlert(2097152) <0.11ms>
+12-27 10:52:17.994  1676  2027 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 1 pending: kc_tflite_model:tflite-kc-en_us_secagg-20220805_235142 @ {m:b:u:l, fg}
+12-27 10:52:18.167   550  1927 D WindowManager: captureDisplay
+12-27 10:52:18.355  1676  1763 W LatinCommonCountersMetricsProcessor: LatinCommonCountersMetricsProcessor.processSuperpacksForegroundDownload():1082 processSuperpacksForegroundDownload(): undesired kc_tflite_model
+12-27 10:52:18.654  3898  3898 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1920.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=452036, downTime=452036, deviceId=-1, source=0x1002, displayId=0, eventId=-547277866 }
+12-27 10:52:18.728  9550  9568 D EGL_emulation: app_time_stats: avg=29.57ms min=9.22ms max=84.73ms count=17
+12-27 10:52:19.170  1676  2027 I SP      : Sync for next-word-predictor succeeded in 6761 ms: {added: [tflite-nwp-be541314788c7304827a9710c3ac4edb], metadata: false
+12-27 10:52:19.346  1676  2027 I SP      : Sync for expressive_concepts_triggering succeeded in 6346 ms: {added: [2022011819_en], metadata: false
+12-27 10:52:19.613  9550  9550 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::0@0@dev.tapnaut.samplecalls>
+12-27 10:52:19.644  1676  2027 I SP      : <==== Finishing job {m:b:u:l, fg}, 2411 ms. elapsed since start
+12-27 10:52:19.644  1676  2027 I SuperpacksForegroundTaskService: SuperpacksForegroundTaskService.finishJob():54 SuperpacksForegroundTaskService.finishJob()
+12-27 10:52:19.670   550   563 D OomAdjuster: Not killing cached processes
+12-27 10:52:19.686  8529  8643 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-27 10:52:19.695  8529  8643 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-27 10:52:19.696  1676  2027 I SP      : Download stopped: kc_tflite_model:tflite-kc-en_us_secagg-20220805_235142, succeeded foreground, size: 38169
+12-27 10:52:19.744  9550  9568 D EGL_emulation: app_time_stats: avg=39.60ms min=4.45ms max=66.95ms count=13
+12-27 10:52:19.938  1676  2027 I SP      : GC for 'next-word-predictor' (10) with ttl of 0 ms took 1 ms (0/1/0)
+12-27 10:52:19.942  1676  2027 I SP      : GC for 'expressive_concepts_triggering' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-27 10:52:19.950   500  9602 D BufferPoolAccessor2.0: bufferpool2 0x7e05622327b8 : 2(7776000 size) total buffers - 1(3888000 size) used buffers - 22/24 (recycle/alloc) - 3/24 (fetch/transfer)
+12-27 10:52:20.182  7019  7019 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdd.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-27 10:52:20.520  1676  2027 I SP      : Sync for transformer_expression succeeded in 7364 ms: {added: [2023012316_en], metadata: false
+12-27 10:52:20.764  9550  9568 D EGL_emulation: app_time_stats: avg=40.20ms min=13.77ms max=79.34ms count=15
+12-27 10:52:20.918  1676  2027 I SP      : GC for 'transformer_expression' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-27 10:52:21.179   550   649 D ActivityManager: freezing 7128 com.google.android.gms.ui
+12-27 10:52:21.591  1676  2027 I SP      : Sync for kc_tflite_model succeeded in 6151 ms: {added: [tflite-kc-en_us_secagg-20220805_235142], metadata: false
+12-27 10:52:21.750  1676  2027 I SP      : GC for 'kc_tflite_model' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-27 10:52:21.800  9550  9568 D EGL_emulation: app_time_stats: avg=44.37ms min=16.49ms max=87.33ms count=14
+12-27 10:52:21.955  3898  3898 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=480.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=455370, downTime=452036, deviceId=-1, source=0x1002, displayId=0, eventId=-560689721 }
+12-27 10:52:22.964     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9783 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:22.843  9550  9568 D EGL_emulation: app_time_stats: avg=42.26ms min=10.15ms max=92.66ms count=16
+12-27 10:52:23.408     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9786 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:23.007   423   442 W TransactionTracing: Could not find layer id 100
+12-27 10:52:23.819     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9792 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:23.822  3898  3898 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=480.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=457167, downTime=457167, deviceId=-1, source=0x1002, displayId=0, eventId=-119316699 }
+12-27 10:52:23.867  9550  9568 D EGL_emulation: app_time_stats: avg=33.02ms min=6.96ms max=77.61ms count=16
+12-27 10:52:24.620   919   919 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-27 10:52:24.740  1676  1763 I ProtoXDBBufferWrapper: ProtoXDBBufferWrapper.flushToStorage():153 Flushed 7 data item(s) to storage.
+12-27 10:52:24.932  9550  9568 D EGL_emulation: app_time_stats: avg=38.96ms min=8.78ms max=61.75ms count=15
+12-27 10:52:25.103   500  9602 D BufferPoolAccessor2.0: bufferpool2 0x7e05622327b8 : 2(7776000 size) total buffers - 1(3888000 size) used buffers - 31/33 (recycle/alloc) - 4/33 (fetch/transfer)
+12-27 10:52:25.154   550  1927 D OomAdjuster: Not killing cached processes
+12-27 10:52:25.387   550  1927 W ProcessStats: Tracking association SourceState{6d2edec com.google.android.gms/10128 Service #13712} whose proc state 8 is better than process ProcessState{12496e3 com.google.android.gms.persistent/10128 pkg=com.google.android.gms} proc state 9 (112 skipped)
+12-27 10:52:25.391  7019  7019 D BoundBrokerSvc: onUnbind: Intent { act=com.google.firebase.dynamiclinks.service.START pkg=com.google.android.gms }
+12-27 10:52:25.952  9550  9568 D EGL_emulation: app_time_stats: avg=49.76ms min=23.84ms max=63.34ms count=14
+12-27 10:52:26.025  9550  9550 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::1@0@dev.tapnaut.samplecalls>
+12-27 10:52:26.953  9550  9568 D EGL_emulation: app_time_stats: avg=39.86ms min=9.21ms max=58.33ms count=14
+12-27 10:52:27.083  3898  3898 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1920.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=460494, downTime=457167, deviceId=-1, source=0x1002, displayId=0, eventId=-721096535 }
+12-27 10:52:27.368   423   442 W TransactionTracing: Could not find layer id 136
+12-27 10:52:27.368   423   442 W TransactionTracing: Could not find layer id 136
+12-27 10:52:28.109     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9825 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:27.987  9550  9568 D EGL_emulation: app_time_stats: avg=32.61ms min=6.97ms max=63.75ms count=15
+12-27 10:52:28.216   550  1927 D WindowManager: captureDisplay
+12-27 10:52:28.343  8119  8145 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-27 10:52:28.343  8119  8145 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-27 10:52:28.343  8119  8145 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-27 10:52:28.343  8119  8145 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-27 10:52:28.343  8119  8145 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-27 10:52:28.343  8119  8145 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-27 10:52:28.343  8119  8145 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-27 10:52:28.343  8119  8145 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-27 10:52:28.343  8119  8145 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-27 10:52:28.343  8119  8145 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-27 10:52:28.686   919   919 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-27 10:52:29.340     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9831 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:29.023  9550  9568 D EGL_emulation: app_time_stats: avg=23.75ms min=10.86ms max=44.05ms count=17
+12-27 10:52:30.030     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9837 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:30.027  9550  9568 D EGL_emulation: app_time_stats: avg=31.93ms min=12.86ms max=54.80ms count=17
+12-27 10:52:30.730     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9843 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:30.772   500  9602 D BufferPoolAccessor2.0: bufferpool2 0x7e05622327b8 : 2(7776000 size) total buffers - 1(3888000 size) used buffers - 41/43 (recycle/alloc) - 5/43 (fetch/transfer)
+12-27 10:52:31.385     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9852 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:31.093  9550  9568 D EGL_emulation: app_time_stats: avg=30.27ms min=5.22ms max=66.90ms count=18
+12-27 10:52:31.352  6927  8669 I NearbyDiscovery: FastPair: isDestroyable: Scanner is alive. [CONTEXT service_id=265 ]
+12-27 10:52:31.352  6927  8669 I NearbyDiscovery: DiscoveryService: Skip stopSelf(), fast pair controller is not destroyable. [CONTEXT service_id=265 ]
+12-27 10:52:32.233     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9858 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:32.205  9550  9568 D EGL_emulation: app_time_stats: avg=32.97ms min=6.12ms max=126.83ms count=17
+12-27 10:52:32.358  8148  8157 I .tapnaut.helper: Background concurrent copying GC freed 11525(756KB) AllocSpace objects, 24(1328KB) LOS objects, 49% free, 2061KB/4122KB, paused 30us,15us total 181.405ms
+12-27 10:52:33.040     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9864 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:32.959  7019  7338 I FastPair: ServiceBindHelper: auto unpin triggered, uri = content://com.google.android.gms.nearby.fastpair/method_bind_service_for_discovery_item?is_bind=false
+12-27 10:52:32.959  7019  7338 I FastPair: ServiceBindHelper.onSliceUnpinned, unpin slice, uri = content://com.google.android.gms.nearby.fastpair/method_bind_service_for_discovery_item?is_bind=false
+12-27 10:52:33.243  9550  9568 D EGL_emulation: app_time_stats: avg=27.69ms min=6.97ms max=63.50ms count=19
+12-27 10:52:33.812     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9870 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:34.574     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9879 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:34.280  9550  9568 D EGL_emulation: app_time_stats: avg=33.25ms min=8.16ms max=74.33ms count=18
+12-27 10:52:34.609  1676  1763 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdownVoiceInternal():95 shutdownVoiceInternal()
+12-27 10:52:34.616   919   919 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-27 10:52:35.291     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9885 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:35.285  9550  9568 D EGL_emulation: app_time_stats: avg=33.84ms min=10.99ms max=56.44ms count=16
+12-27 10:52:35.514   550   649 D ActivityManager: freezing 7019 com.google.android.gms
+12-27 10:52:36.005     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9891 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:36.656     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9897 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:36.247   500  9602 D BufferPoolAccessor2.0: bufferpool2 0x7e05622327b8 : 2(7776000 size) total buffers - 1(3888000 size) used buffers - 50/52 (recycle/alloc) - 5/52 (fetch/transfer)
+12-27 10:52:36.299  9550  9568 D EGL_emulation: app_time_stats: avg=23.82ms min=8.67ms max=44.60ms count=17
+12-27 10:52:37.300     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9903 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:36.844  8148  8157 I .tapnaut.helper: Background young concurrent copying GC freed 13328(852KB) AllocSpace objects, 24(1056KB) LOS objects, 45% free, 2258KB/4122KB, paused 24us,10us total 426.187ms
+12-27 10:52:37.309  9550  9568 D EGL_emulation: app_time_stats: avg=20.63ms min=5.77ms max=52.77ms count=18
+12-27 10:52:38.034     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9912 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:38.635     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9918 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:38.344  9550  9568 D EGL_emulation: app_time_stats: avg=26.19ms min=6.40ms max=46.80ms count=18
+12-27 10:52:39.034     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9921 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+12-27 10:52:39.347  9550  9568 D EGL_emulation: app_time_stats: avg=29.34ms min=8.53ms max=65.47ms count=16
+12-27 10:52:39.400  9592  9620 I MPEG4Writer: setStartTimestampUs: 436144718
+12-27 10:52:39.401  9592  9621 I MPEG4Writer: setStartTimestampUs: 436144718
+12-27 10:52:39.401  9592  9592 D MPEG4Writer: reset()
+12-27 10:52:39.401  9592  9592 D MPEG4Writer: Video track stopping. Stop source
+12-27 10:52:39.401  9592  9592 D MPEG4Writer: Video track source stopping
+12-27 10:52:39.401  9592  9592 D MPEG4Writer: Video track source stopped
+12-27 10:52:39.401  9592  9619 V MediaWriter: Track event err/info msg:101, trackId:1, type:1000,val:-1011
+12-27 10:52:39.401  9592  9619 I MPEG4Writer: Received total/0-length (57/0) buffers and encoded 57 frames. - Video
+12-27 10:52:39.401  9592  9620 V MediaWriter: Track event err/info msg:101, trackId:2, type:1000,val:-1011
+12-27 10:52:39.401  9592  9620 W MPEG4Writer: 0-duration samples found: 1
+12-27 10:52:39.401  9592  9620 I MPEG4Writer: Received total/0-length (1/0) buffers and encoded 1 frames. - Metadata
+12-27 10:52:39.401  9592  9621 V MediaWriter: Track event err/info msg:101, trackId:3, type:1000,val:-1011
+12-27 10:52:39.401  9592  9621 W MPEG4Writer: 0-duration samples found: 1
+12-27 10:52:39.401  9592  9621 I MPEG4Writer: Received total/0-length (1/0) buffers and encoded 1 frames. - Metadata
+12-27 10:52:39.402  9592  9592 D MPEG4Writer: Video track stopped. Status:0. Stop source
+12-27 10:52:39.402  9592  9592 D MPEG4Writer: Metadata track stopping. Stop source
+12-27 10:52:39.402  9592  9592 D MPEG4Writer: Metadata track source stopping
+12-27 10:52:39.402  9592  9592 D MPEG4Writer: Metadata track source stopped
+12-27 10:52:39.402  9592  9592 D MPEG4Writer: Metadata track stopped. Status:0. Stop source
+12-27 10:52:39.402  9592  9592 D MPEG4Writer: Metadata track stopping. Stop source
+12-27 10:52:39.402  9592  9592 D MPEG4Writer: Metadata track source stopping
+12-27 10:52:39.402  9592  9592 D MPEG4Writer: Metadata track source stopped
+12-27 10:52:39.402  9592  9592 D MPEG4Writer: Metadata track stopped. Status:0. Stop source
+12-27 10:52:39.402  9592  9592 D MPEG4Writer: Duration from tracks range is [0, 28123010] us
+12-27 10:52:39.402  9592  9617 D MPEG4Writer: 0 chunks are written in the last batch
+12-27 10:52:39.402  9592  9592 D MPEG4Writer: WriterThread stopped. Status:0
+12-27 10:52:39.402  9592  9592 I MPEG4Writer: Adjust the moov start time from 436144718 us -> 436144718 us
+12-27 10:52:39.402  9592  9592 I MPEG4Writer: MOOV atom was written to the file
+12-27 10:52:39.402  9592  9592 D MPEG4Writer: release()
+12-27 10:52:39.402  9592  9592 D MPEG4Writer: ftruncate mPreAllocateFileEndOffset:788673 mOffset:2587 mMdatEndOffset:784697 diff:3976
+12-27 10:52:39.424  9592  9592 D MPEG4Writer: final fsync() takes 20 ms, file size 784697
+12-27 10:52:39.442  9592  9592 D MPEG4Writer: MP4WtrCtrlHlpLooper stopped
+12-27 10:52:39.442  9592  9592 D MPEG4Writer: Top 5 write durations(microseconds): #1:30 #2:32 #3:46 #4:52 #5:72
+12-27 10:52:39.474  9592  9595 W GraphicBufferSource: released unpopulated slots: [18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
+12-27 10:52:39.745  9592  9935 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-27 10:52:39.746   500   960 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-27 10:52:39.746   500   960 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-27 10:52:39.758  9592  9592 D MediaCodec: flushMediametrics
+12-27 10:52:39.817   550  2440 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-27 10:52:39.826   550  2440 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+12-27 10:52:39.828   550   579 D OomAdjuster: Not killing cached processes
+12-27 10:52:39.854  1789  2518 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-27 10:52:39.855   550   567 I ActivityManager: Broadcast completed: result=0
+12-27 10:52:39.898  9592  9592 D ScreenRecord: success
+12-27 10:52:39.902  9592  9592 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-27 10:52:39.908  9592  9592 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-27 10:52:39.911   500   960 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7e05622327b8 cached: 0/0M, 0/0% in use; allocs: 58, 97% recycled; transfers: 58, 91% unfetched
+12-27 10:52:39.912  1789  2518 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-27 10:52:40.121   550   563 D ActivityManager: sync unfroze 7019 com.google.android.gms for 6
+12-27 10:52:40.122   550   563 W ProcessStats: Tracking association SourceState{6d2edec com.google.android.gms/10128 ImpBg #13721} whose proc state 6 is better than process ProcessState{12496e3 com.google.android.gms.persistent/10128 pkg=com.google.android.gms} proc state 9 (16 skipped)
+12-27 10:52:40.136  6927  9161 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 473 [CONTEXT service_id=218 ]
+12-27 10:52:40.160  6927  9224 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 67 uptime_millis: 67 exec_start_elapsed_seconds: 473 [CONTEXT service_id=218 ]
+12-27 10:52:40.353  9550  9568 D EGL_emulation: app_time_stats: avg=35.50ms min=5.52ms max=53.79ms count=22
+12-27 10:52:41.161  1789  3069 I MediaProvider: Deleted 0 0 0 1 0 0 0 items on external_primary due to com.android.shell
+12-27 10:52:41.762     0     0 I logd    : logdr: UID=2000 GID=2000 PID=9946 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns

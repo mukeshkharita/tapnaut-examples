@@ -1,0 +1,11 @@
+
+▶ flaky-backend on android:emulator-5554
+  ✗  1. Step 1: Check GET http://127.0.0.1:8765/flaky/one answers status 200 (status 500)
+  ↻ failed; retrying (2 of 2)
+
+ERROR   flaky-backend: could not read the screen: screen not readable yet: ERR IllegalStateException: no active window
+        failed on all 2 attempts; earlier: failed: Expectation failed: GET http://127.0.0.1:8765/flaky/one answers status 200 (stat
+        mode: steps, 0 replayed / 0 AI steps
+        report: runs/flaky/20261227-105514-flaky-backend-attempt2/report.html
+
+0/1 passed
