@@ -26,6 +26,7 @@ public class Actions extends BroadcastReceiver {
                     .setSmallIcon(android.R.drawable.sym_action_chat)
                     .setContentTitle("Alice")
                     .setContentText("Replied: " + text)
+                    .setContentIntent(MainActivity.open(c, "Opened from the reply", 22))
                     .build());
         }
     }

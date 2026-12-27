@@ -20,5 +20,7 @@ steps:
   - notification: {check: "Replied: On my way"}
     timeout: 10
   - notification: {open: true, text: "Replied: On my way"}
+  - check: Opened from the reply
+    timeout: 15
   - check_notification_absent: "Are you coming?"
     timeout: 10
