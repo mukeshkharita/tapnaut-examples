@@ -1,0 +1,20 @@
+[1] TextView "Sample Calls"
+[2] ScrollView scrollable
+[3] EditText "http://10.0.2.2:18765" desc='Server' clickable long-press editable
+[4] Button "Sync" clickable
+[5] TextView "Not synced"
+[6] EditText desc='Search contacts' clickable long-press editable
+[7] TextView "Family" clickable long-press
+[8] TextView "Alice" clickable
+[9] TextView "Bob" clickable
+[10] TextView "Carol" clickable
+[11] TextView "Dave" clickable
+[12] TextView "Erin" clickable
+[13] TextView "Frank" clickable
+[14] TextView "Grace" clickable
+[15] TextView "Heidi" clickable
+[16] TextView "Ivan" clickable
+[17] TextView "Judy" clickable
+[18] TextView "Mallory" clickable
+[19] TextView "Niaj" clickable
+[20] TextView "Olivia" clickable
