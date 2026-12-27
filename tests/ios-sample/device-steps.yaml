@@ -12,7 +12,7 @@ steps:
   - home: true
   - notification: {check: Your tee is waiting in the cart}
     timeout: 30
-  - notification: {open: Your tee is waiting in the cart}   # on the cover sheet iOS may show "Open" first
+  - notification: {open: Your tee is waiting in the cart}   # over the home screen: Open, then a swipe up
     timeout: 20
   - check: "Opened from the notification: Reminder"
     timeout: 15
