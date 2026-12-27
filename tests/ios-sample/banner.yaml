@@ -1,4 +1,5 @@
 # A notification banner over the running app, read and opened without opening Notification Center.
+# (iOS 26 names SpringBoard " ": Tapnaut recognises it by its notification views too.)
 name: sample-banner-ios
 app: dev.tapnaut.sampleshop
 steps:
