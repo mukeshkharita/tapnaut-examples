@@ -1,0 +1,26 @@
+[1] XCUIElementTypeStaticText "Sample Shop"
+[2] XCUIElementTypeOther "Cart" id=cart
+[3] XCUIElementTypeButton "Cart" id=cart clickable
+[4] XCUIElementTypeSearchField "Search products" editable
+[5] XCUIElementTypeImage "Search" id=magnifyingglass
+[6] XCUIElementTypeCollectionView scrollable
+[7] XCUIElementTypeCell clickable
+[8] XCUIElementTypeButton "Classic tee, Organic cotton · $24.00" id=product_card clickable
+[9] XCUIElementTypeStaticText "Classic tee"
+[10] XCUIElementTypeStaticText "Organic cotton · $24.00"
+[11] XCUIElementTypeCell clickable
+[12] XCUIElementTypeButton "Remind me" clickable
+[13] XCUIElementTypeCell clickable
+[14] XCUIElementTypeStaticText "Video"
+[15] XCUIElementTypeCell clickable
+[16] XCUIElementTypeOther "Remote video" id=remote_video
+[17] XCUIElementTypeCell clickable
+[18] XCUIElementTypeButton "Pause video" clickable
+[19] XCUIElementTypeCell clickable
+[20] XCUIElementTypeStaticText "Backend"
+[21] XCUIElementTypeCell clickable
+[22] XCUIElementTypeButton "Sync" clickable
+[23] XCUIElementTypeCell clickable
+[24] XCUIElementTypeStaticText "Not synced"
+[25] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[26] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
