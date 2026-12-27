@@ -6,6 +6,8 @@ mkdir -p runs
 python3 ci/sample_backend.py 8765 > runs/backend.log 2>&1 &
 adb install -r -g sample-calls.apk
 adb shell settings put global hide_error_dialogs 1
+adb shell svc power stayon true                       # the screen stays on through the suite
+adb shell settings put system screen_off_timeout 1800000
 sleep 20
 code=0
 
