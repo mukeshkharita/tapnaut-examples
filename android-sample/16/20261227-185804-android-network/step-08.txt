@@ -1,0 +1,17 @@
+[1] TextView "Sample Calls"
+[2] ScrollView scrollable
+[3] TextView "Sample Calls"
+[4] TextView "No calls"
+[5] Button "Ring me" clickable
+[6] Button "Ring me full screen" clickable
+[7] Button "Message me" clickable
+[8] TextView "Offline"
+[9] View desc='Remote video'
+[10] Button "Pause video" clickable
+[11] Button "Camera off" clickable
+[12] EditText "http://10.0.2.2:18765" desc='Server' clickable long-press editable
+[13] Button "Sync" clickable
+[14] TextView "Not synced"
+[15] EditText desc='Search contacts' clickable long-press editable
+[16] TextView "Family" clickable long-press
+[17] TextView "Alice" clickable
