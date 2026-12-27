@@ -1,0 +1,22 @@
+[1] XCUIElementTypeScrollView scrollable
+[2] XCUIElementTypeOther "Sample Shop" id=card:dev.tapnaut.sampleshop:sceneID:dev.tapnaut.sampleshop-default
+[3] XCUIElementTypeScrollView scrollable
+[4] XCUIElementTypeStaticText "10:32 AM"
+[5] XCUIElementTypeOther "Cellular" desc='No signal'
+[6] XCUIElementTypeOther "SSID, 3 of 3 Wi-Fi bars" id=3 of 3 Wi-Fi bars
+[7] XCUIElementTypeOther "100% battery power" desc='Not charging'
+[8] XCUIElementTypeAlert "“Sample Shop” Would Like to Send You Notifications"
+[9] XCUIElementTypeScrollView scrollable
+[10] XCUIElementTypeStaticText "“Sample Shop” Would Like to Send You Notifications"
+[11] XCUIElementTypeStaticText "Notifications may include alerts, sounds, and icon badges. These can be configured in Settings."
+[12] XCUIElementTypeOther "Vertical scroll bar, 2 pages" desc='0%'
+[13] XCUIElementTypeOther "Horizontal scroll bar, 1 page" desc='0%'
+[14] XCUIElementTypeOther "Vertical scroll bar, 2 pages" desc='0%'
+[15] XCUIElementTypeOther "Horizontal scroll bar, 1 page" desc='0%'
+[16] XCUIElementTypeScrollView scrollable
+[17] XCUIElementTypeButton "Don’t Allow" clickable
+[18] XCUIElementTypeButton "Allow" clickable
+[19] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[20] XCUIElementTypeOther "Horizontal scroll bar, 1 page" desc='0%'
+[21] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[22] XCUIElementTypeOther "Horizontal scroll bar, 1 page" desc='0%'

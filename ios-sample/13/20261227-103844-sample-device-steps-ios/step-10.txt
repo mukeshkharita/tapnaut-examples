@@ -1,0 +1,31 @@
+[1] XCUIElementTypeScrollView scrollable
+[2] XCUIElementTypeScrollView scrollable
+[3] XCUIElementTypeScrollView scrollable
+[4] XCUIElementTypeScrollView scrollable
+[5] XCUIElementTypeButton id=ListCell clickable
+[6] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[7] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[8] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[9] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[10] XCUIElementTypeScrollView scrollable
+[11] XCUIElementTypeScrollView scrollable
+[12] XCUIElementTypeButton "SAMPLE SHOP, 1 minute ago, Reminder, Your tee is waiting in the cart" id=ListCell clickable
+[13] XCUIElementTypeOther "SAMPLE SHOP, 1 minute ago, Reminder, Your tee is waiting in the cart" id=NotificationShortLookView
+[14] XCUIElementTypeButton "1 minute ago, Reminder, Your tee is waiting in the cart" id=ShortLook.Platter.Content.Seamless clickable
+[15] XCUIElementTypeStaticText "Reminder" id=NotificationTitle
+[16] XCUIElementTypeStaticText "Your tee is waiting in the cart" id=TextContent.Primary
+[17] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[18] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[19] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[20] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[21] XCUIElementTypeScrollView scrollable
+[22] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[23] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[24] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[25] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[26] XCUIElementTypeStaticText "Sunday, December 27"
+[27] XCUIElementTypeStaticText "10:40 AM"
+[28] XCUIElementTypeOther "Home indicator" disabled
+[29] XCUIElementTypeOther "Cellular" desc='No signal'
+[30] XCUIElementTypeOther "SSID, 3 of 3 Wi-Fi bars" id=3 of 3 Wi-Fi bars
+[31] XCUIElementTypeOther "100% battery power" desc='Not charging'
