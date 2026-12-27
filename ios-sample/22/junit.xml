@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="tapnaut" tests="7" failures="2" errors="1" time="384.0"><testcase classname="dev.tapnaut.sampleshop" name="sample-backend-ios" time="90.5"><properties><property name="build" value="1.0 (1) SampleShop.app" /></properties><system-out>Report: runs/20261227-155311-sample-backend-ios/report.html</system-out></testcase><testcase classname="dev.tapnaut.sampleshop" name="sample-banner-ios" time="9.2"><properties><property name="build" value="1.0 (1) SampleShop.app" /></properties><error message="WebDriverAgent GET /source?format=json&amp;excluded_attributes=visible,accessible,nativeFrame,nativeAccessibilityElement,traits,minValue,maxValue: The previously found element &quot;Application 'dev.tapnaut.sampleshop'&quot; is not present in the current view anymore. Make sure the application UI has the expected state. Original error: Application dev.tapnaut.sampleshop is not running" /><system-out>Report: runs/20261227-155442-sample-banner-ios/report.html</system-out></testcase><testcase classname="dev.tapnaut.sampleshop" name="sample-basics-ios" time="90.4"><properties><property name="build" value="1.0 (1) SampleShop.app" /></properties><failure message="Expectation failed: The screen shows &quot;Sample Shop&quot; (expected 'Sample Shop', screen shows 'Search | Close | Classic tee, Organic cotton · $24.00 | Classic tee | Organic cotton · $24.00 | Remind me | Video | Remote video | Pause video | Backend | Sync | Not synced | Vertical scroll bar, 1 page | 0% | Vertical scroll bar, 1 page | 0%')">1. Step 1: Type "shirt" into "Search products"
+2. Step 2: Check the screen shows "Classic tee" [expected 'Classic tee', found 'Classic tee']
+3. Step 3: Hide the keyboard
+4. Step 4: Tap "Clear text"
+5. Step 5: Type "xyz" into "Search products"
+6. Step 6: Check the screen shows "No products found" [expected 'No products found', found 'No products found']
+7. Step 7: Check the screen doesn't show "Classic tee" [expected 'not Classic tee', found '(not on screen)']
+8. Step 8: Tap "Clear text"
+9. Step 9: Hide the keyboard
+10. Step 10: Launch the app
+11. Step 11: Tap id=product_card
+12. Step 12: Check the screen shows matching /Organic cotton · \$\d+\.\d\d/ [expected 'Organic cotton · $24.00', found 'Organic cotton · $24.00']
+13. Step 13: Press Back
+14. Waiting for "Sample Shop" (step 14)
+15. Waiting for "Sample Shop" (step 14)
+16. Waiting for "Sample Shop" (step 14)
+17. Waiting for "Sample Shop" (step 14)
+18. Waiting for "Sample Shop" (step 14)
+19. Waiting for "Sample Shop" (step 14)
+20. Step 14: Check the screen shows "Sample Shop" [expected 'Sample Shop', screen shows 'Search | Close | Classic tee, Organic cotton · $24.00 | Classic tee | Organic cotton · $24.00 | Remind me | Video | Remote video | Pause video | Backend | Sync | Not synced | Vertical scroll bar, 1 page | 0% | Vertical scroll bar, 1 page | 0%']</failure><system-out>Report: runs/20261227-155452-sample-basics-ios/report.html</system-out></testcase><testcase classname="dev.tapnaut.sampleshop" name="sample-checkout-ios" time="21.3"><properties><property name="build" value="1.0 (1) SampleShop.app" /></properties><system-out>Report: runs/20261227-155624-sample-checkout-ios/report.html</system-out></testcase><testcase classname="dev.tapnaut.sampleshop" name="sample-device-steps-ios" time="94.2"><properties><property name="build" value="1.0 (1) SampleShop.app" /></properties><failure message="Expectation failed: The notification &quot;Your tee is waiting in the cart&quot; shows (no notification showing, as a banner or in Notification Center: the app needs to be allowed to send notifications (its permission prompt, or grant_permissions: true))">1. Step 1: Tap "Remind me"
+2. Step 2: Tap "Allow"
+3. Step 3: Press Home
+4. Step 4: Check the notification "Your tee is waiting in the cart" shows [no notification showing, as a banner or in Notification Center: the app needs to be allowed to send notifications (its permission prompt, or grant_permissions: true)]</failure><system-out>Report: runs/20261227-155646-sample-device-steps-ios/report.html</system-out></testcase><testcase classname="dev.tapnaut.sampleshop" name="sample-search-ios" time="22.4"><properties><property name="build" value="1.0 (1) SampleShop.app" /></properties><system-out>Report: runs/20261227-155821-sample-search-ios/report.html</system-out></testcase><testcase classname="dev.tapnaut.sampleshop" name="sample-video-ios" time="56.0"><properties><property name="build" value="1.0 (1) SampleShop.app" /></properties><system-out>Report: runs/20261227-155846-sample-video-ios/report.html</system-out></testcase></testsuite>
