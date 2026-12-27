@@ -3,14 +3,19 @@ name: android-basics
 app: dev.tapnaut.samplecalls
 steps:
   - type: {into: Search contacts, text: car}
+  - hide_keyboard: true
+  - swipe: down                       # the results are below the search field
   - check: Carol
   - check_absent: Bob
-  - hide_keyboard: true
+  - swipe: up
   - type: {into: Search contacts, text: zzz}
-  - check: No contacts found
   - press_enter: true
-  - back: true
+  - hide_keyboard: true
+  - swipe: down
+  - check: No contacts found
+  - stop_app: true
   - launch_app: true
+  - swipe: down
   - swipe: down
   - swipe: down
   - swipe: down
@@ -20,4 +25,4 @@ steps:
   - check: {pattern: '^zoe@example\.com$'}
   - back: true
   - wait: 1
-  - check: Sample Calls
+  - check_absent: "Contact: Zoe"
