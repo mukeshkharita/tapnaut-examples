@@ -6,7 +6,7 @@ API (JSON):
     GET    /message          {"text": ...}: the latest message (the apps' Sync button reads it)
     PUT    /message          {"text": ...}: set it (tests' setup, the web app's Send)
     DELETE /message          clear it
-    GET    /flaky/<name>     500 the first time for each name, then 200: for testing --retries
+    GET    /flaky/<name>     500 the first two times for each name, then 200: for testing --retries
     GET    /health           {"ok": true}
 
 Web app (a browser phone in tests): GET /web/  Sample Calls web: send a message, call with the
@@ -91,7 +91,7 @@ class Handler(BaseHTTPRequestHandler):
         if self.path.startswith("/flaky/"):
             seen = STATE["flaky"].get(self.path, 0)
             STATE["flaky"][self.path] = seen + 1
-            return self._json(500 if seen == 0 else 200, {"attempt": seen + 1})
+            return self._json(500 if seen < 2 else 200, {"call": seen + 1})
         if self.path in ("/web", "/web/"):
             body = WEB.encode()
             self.send_response(200)

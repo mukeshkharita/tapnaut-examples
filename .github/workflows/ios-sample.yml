@@ -14,7 +14,7 @@ permissions:
 
 concurrency:
   group: ios-sample
-  cancel-in-progress: true
+  cancel-in-progress: false   # runs take half an hour: a newer one waits instead of cancelling
 
 jobs:
   test:
