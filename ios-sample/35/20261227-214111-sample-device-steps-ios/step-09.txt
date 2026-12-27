@@ -1,0 +1,19 @@
+[1] XCUIElementTypeIcon "Fitness" clickable
+[2] XCUIElementTypeIcon "Watch" clickable
+[3] XCUIElementTypeIcon "Contacts" clickable
+[4] XCUIElementTypeIcon "Files" clickable
+[5] XCUIElementTypeIcon "Preview" clickable
+[6] XCUIElementTypeIcon "Utilities folder" desc='2 apps' id=Utilities clickable
+[7] XCUIElementTypeIcon "Sample Shop" clickable
+[8] XCUIElementTypeIcon "WebDriverAgentRunner-Runner" clickable
+[9] XCUIElementTypeOther "Search" desc='Page 2 of 2' id=spotlight-pill
+[10] XCUIElementTypePageIndicator "Page 2 of 2" id=Page control clickable
+[11] XCUIElementTypeImage "Search" id=magnifyingglass
+[12] XCUIElementTypeStaticText "Search"
+[13] XCUIElementTypeOther "Dock"
+[14] XCUIElementTypeIcon "Safari" clickable
+[15] XCUIElementTypeIcon "Messages" clickable
+[16] XCUIElementTypeStaticText "9:41 PM"
+[17] XCUIElementTypeOther "Cellular" desc='No signal'
+[18] XCUIElementTypeOther "SSID, 3 of 3 Wi-Fi bars" id=3 of 3 Wi-Fi bars
+[19] XCUIElementTypeOther "100% battery power" desc='Not charging'
