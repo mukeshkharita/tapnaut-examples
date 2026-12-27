@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sample-basics-ios: failed</title>
+<style>
+body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#121212;background:#fff}
+main{max-width:1100px;margin:0 auto;padding:24px 16px}
+.s{display:inline-block;color:#fff;background:#e3120b;padding:2px 10px;border-radius:4px;font-weight:600}
+h1{margin:.3em 0} .meta{color:#4d5a61}
+table{border-collapse:collapse;width:100%;margin:12px 0} td,th{border-bottom:1px solid #dde5e9;padding:6px;text-align:left;vertical-align:top}
+.passed{color:#1f7a4d;font-weight:600} .failed{color:#e3120b;font-weight:600}
+ol{list-style:none;padding:0} li{display:flex;gap:16px;justify-content:space-between;border-top:1px solid #dde5e9;padding:12px 0}
+li.failed b{color:#e3120b} li p{margin:4px 0} .d{font-weight:600} .m{color:#6b777d;font-size:13px}
+li img{width:160px;border:1px solid #dde5e9;border-radius:8px} .fr img{width:72px;margin-right:4px;border-radius:4px} video{max-width:320px;margin:12px 0}
+pre{background:#f3f6f8;padding:12px;overflow-x:auto;font-size:13px} .scroll{overflow-x:auto}
+</style></head><body><main>
+<span class="s">FAILED</span>
+<h1>sample-basics-ios</h1>
+<p>Step 10: Tap id=product_card: id=product_card did not appear within 15 s</p>
+<p class="meta">dev.tapnaut.sampleshop on ios:9EC8EA8F-DDE0-4B8E-B8D5-60C8B5D89448 · started 2026-12-27 12:34:38 · 568.2s · 12 steps ·
+0 model requests, 0 input and 0 output tokens</p>
+<p class="meta">Mode: scripted steps, no AI used</p>
+<p class="meta">9EC8EA8F-DDE0-4B8E-B8D5-60C8B5D89448 · SampleShop.app · version 1.0 (1) · sha256 af836798bacb</p>
+
+
+
+
+
+<video controls src="run.mp4"></video>
+<h2>Expectations</h2>
+<div class="scroll"><table><tr><th>#</th><th>Expectation</th><th>Result</th><th>Expected</th><th>Screen showed</th></tr><tr><td>0</td><td>The screen shows &quot;Classic tee&quot;</td><td class="passed">passed</td><td>Classic tee</td><td>Classic tee</td></tr><tr><td>1</td><td>The screen shows &quot;No products found&quot;</td><td class="passed">passed</td><td>No products found</td><td>No products found</td></tr><tr><td>2</td><td>The screen doesn&#x27;t show &quot;Classic tee&quot;</td><td class="passed">passed</td><td>not Classic tee</td><td>(not on screen)</td></tr><tr><td>3</td><td>The screen shows matching /Organic cotton · \$\d+\.\d\d/</td><td class="not-checked">not checked</td><td></td><td></td></tr><tr><td>4</td><td>The screen shows &quot;Sample Shop&quot;</td><td class="not-checked">not checked</td><td></td><td></td></tr><tr><td>5</td><td>The screen shows &quot;Remind me&quot;</td><td class="not-checked">not checked</td><td></td><td></td></tr><tr><td>6</td><td>The screen shows &quot;Classic tee&quot;</td><td class="not-checked">not checked</td><td></td><td></td></tr></table></div>
+
+<h2>Steps</h2>
+<ol><li class="ok"><div><b>✓ 1. Step 1: Type &quot;shirt&quot; into &quot;Search products&quot;</b><p>Found [4] XCUIElementTypeSearchField &quot;Search products&quot; editable.</p><p class="m">[4] XCUIElementTypeSearchField &quot;Search products&quot; editable</p><p class="m">112.09s · type</p></div><img src="step-01.png" alt="Screen before step 1"></li><li class="ok"><div><b>✓ 2. Step 2: Check the screen shows &quot;Classic tee&quot;</b><p>Found [8] XCUIElementTypeStaticText &quot;Classic tee&quot;.</p><p class="d">expected &#x27;Classic tee&#x27;, found &#x27;Classic tee&#x27;</p><p class="m">[8] XCUIElementTypeStaticText &quot;Classic tee&quot;</p><p class="m">58.34s · check</p></div><img src="step-02.png" alt="Screen before step 2"></li><li class="ok"><div><b>✓ 3. Step 3: Hide the keyboard</b><p>Step 3: Hide the keyboard</p><p class="m">41.37s · back</p></div><img src="step-03.png" alt="Screen before step 3"></li><li class="ok"><div><b>✓ 4. Step 4: Tap &quot;Clear text&quot;</b><p>Found [3] XCUIElementTypeButton &quot;Clear text&quot; clickable.</p><p class="m">[3] XCUIElementTypeButton &quot;Clear text&quot; clickable</p><p class="m">11.6s · tap</p></div><img src="step-04.png" alt="Screen before step 4"></li><li class="ok"><div><b>✓ 5. Step 5: Type &quot;xyz&quot; into &quot;Search products&quot;</b><p>Found [1] XCUIElementTypeSearchField &quot;Search products&quot; editable.</p><p class="m">[1] XCUIElementTypeSearchField &quot;Search products&quot; editable</p><p class="m">21.22s · type</p></div><img src="step-05.png" alt="Screen before step 5"></li><li class="ok"><div><b>✓ 6. Step 6: Check the screen shows &quot;No products found&quot;</b><p>Found [7] XCUIElementTypeStaticText &quot;No products found&quot;.</p><p class="d">expected &#x27;No products found&#x27;, found &#x27;No products found&#x27;</p><p class="m">[7] XCUIElementTypeStaticText &quot;No products found&quot;</p><p class="m">21.59s · check</p></div><img src="step-06.png" alt="Screen before step 6"></li><li class="ok"><div><b>✓ 7. Step 7: Check the screen doesn&#x27;t show &quot;Classic tee&quot;</b><p>Step 7: Check the screen doesn&#x27;t show &quot;Classic tee&quot;</p><p class="d">expected &#x27;not Classic tee&#x27;, found &#x27;(not on screen)&#x27;</p><p class="m">18.33s · check</p></div><img src="step-07.png" alt="Screen before step 7"></li><li class="ok"><div><b>✓ 8. Step 8: Hide the keyboard</b><p>Step 8: Hide the keyboard</p><p class="m">41.07s · back</p></div><img src="step-08.png" alt="Screen before step 8"></li><li class="ok"><div><b>✓ 9. Step 9: Launch the app</b><p>Step 9: Launch the app</p><p class="m">55.25s · launch_app</p></div><img src="step-09.png" alt="Screen before step 9"></li><li class="ok"><div><b>✓ 10. Waiting for id=product_card (step 10)</b><p>id=product_card is not on screen yet.</p><p class="m">8.6s · wait</p></div><img src="step-10.png" alt="Screen before step 10"></li><li class="ok"><div><b>✓ 11. Waiting for id=product_card (step 10)</b><p>id=product_card is not on screen yet.</p><p class="m">9.68s · wait</p></div><img src="step-11.png" alt="Screen before step 11"></li><li class="failed"><div><b>✗ 12. Step 10: Tap id=product_card: target not found</b><p>id=product_card never appeared.</p><p class="d">Step 10: Tap id=product_card: id=product_card did not appear within 15 s</p><p class="m">5.78s · report_bug</p></div><img src="step-12.png" alt="Screen before step 12"></li></ol>
+</main></body></html>

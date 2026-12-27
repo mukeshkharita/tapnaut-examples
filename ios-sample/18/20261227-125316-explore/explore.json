@@ -1,0 +1,42 @@
+{
+  "app": "dev.tapnaut.sampleshop",
+  "device": "ios:9EC8EA8F-DDE0-4B8E-B8D5-60C8B5D89448",
+  "explorer": "crawl",
+  "started_at": "2026-12-27 12:53:16",
+  "out_dir": "runs/20261227-125316-explore",
+  "focus": "",
+  "seconds": 383.2,
+  "steps": [],
+  "screens": [],
+  "transitions": [],
+  "findings": [],
+  "stopped": "stopped by an error",
+  "error": "WebDriverAgent didn't start; see /Users/runner/.tapnaut/wda/wda-9EC8EA8F-DDE0-4B8E-B8D5-60C8B5D89448.log",
+  "usage": {},
+  "tests_saved": [],
+  "video": "runs/20261227-125316-explore/explore.mp4",
+  "avoid": [
+    "delete",
+    "remove account",
+    "delete account",
+    "close account",
+    "deactivate",
+    "sign out",
+    "log out",
+    "logout",
+    "pay",
+    "buy",
+    "purchase",
+    "place order",
+    "subscribe",
+    "checkout",
+    "confirm payment",
+    "send money",
+    "factory reset"
+  ],
+  "counts": {
+    "critical": 0,
+    "major": 0,
+    "minor": 0
+  }
+}
