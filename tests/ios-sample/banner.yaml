@@ -1,0 +1,15 @@
+# A notification banner over the running app, read and opened without opening Notification Center.
+name: sample-banner-ios
+app: dev.tapnaut.sampleshop
+steps:
+  - tap: Remind me
+    timeout: 30
+  - tap: Allow                                # the notification permission prompt
+    optional: true
+    timeout: 10
+  - notification: {check: Your tee is waiting in the cart}
+    timeout: 15
+  - notification: {open: Your tee is waiting in the cart}
+    timeout: 10
+  - check: "Opened from the notification: Reminder"
+    timeout: 15
