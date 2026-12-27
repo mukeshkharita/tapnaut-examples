@@ -9,6 +9,7 @@ steps:
   - type: {into: Search products, text: xyz}
   - check: No products found
   - check_absent: Classic tee
+  - tap: Clear text                   # launch_app keeps the screen as it is, search included
   - hide_keyboard: true
   - launch_app: true
   - tap: {id: product_card}
