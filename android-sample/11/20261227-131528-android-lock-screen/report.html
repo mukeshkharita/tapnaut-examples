@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>android-lock-screen: passed</title>
+<style>
+body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#121212;background:#fff}
+main{max-width:1100px;margin:0 auto;padding:24px 16px}
+.s{display:inline-block;color:#fff;background:#1f7a4d;padding:2px 10px;border-radius:4px;font-weight:600}
+h1{margin:.3em 0} .meta{color:#4d5a61}
+table{border-collapse:collapse;width:100%;margin:12px 0} td,th{border-bottom:1px solid #dde5e9;padding:6px;text-align:left;vertical-align:top}
+.passed{color:#1f7a4d;font-weight:600} .failed{color:#e3120b;font-weight:600}
+ol{list-style:none;padding:0} li{display:flex;gap:16px;justify-content:space-between;border-top:1px solid #dde5e9;padding:12px 0}
+li.failed b{color:#e3120b} li p{margin:4px 0} .d{font-weight:600} .m{color:#6b777d;font-size:13px}
+li img{width:160px;border:1px solid #dde5e9;border-radius:8px} .fr img{width:72px;margin-right:4px;border-radius:4px} video{max-width:320px;margin:12px 0}
+pre{background:#f3f6f8;padding:12px;overflow-x:auto;font-size:13px} .scroll{overflow-x:auto}
+</style></head><body><main>
+<span class="s">PASSED</span>
+<h1>android-lock-screen</h1>
+<p>Goal reached and all expectations passed.</p>
+<p class="meta">dev.tapnaut.samplecalls on android:emulator-5554 · started 2026-12-27 13:15:28 · 32.7s · 15 steps ·
+0 model requests, 0 input and 0 output tokens</p>
+<p class="meta">Mode: scripted steps, no AI used</p>
+<p class="meta">emulator-5554 · sample-calls.apk · version 2.0 (2) · sha256 af55a3d2e460</p>
+<p class="meta">Relay: turn:10.0.2.2:3478?transport=udp (0 allocations, 0 kB relayed)</p>
+
+
+
+
+<video controls src="run.mp4"></video>
+<h2>Expectations</h2>
+<div class="scroll"><table><tr><th>#</th><th>Expectation</th><th>Result</th><th>Expected</th><th>Screen showed</th></tr><tr><td>0</td><td>The phone is locked</td><td class="passed">passed</td><td>Check the phone is locked</td><td>locked</td></tr><tr><td>1</td><td>The screen shows &quot;Incoming call from Alice&quot;</td><td class="passed">passed</td><td>Incoming call from Alice</td><td>Incoming call from Alice</td></tr><tr><td>2</td><td>The phone is locked</td><td class="passed">passed</td><td>Check the phone is locked</td><td>locked</td></tr><tr><td>3</td><td>The phone is unlocked</td><td class="passed">passed</td><td>Check the phone is unlocked</td><td>unlocked</td></tr><tr><td>4</td><td>The screen shows &quot;In call with Alice&quot;</td><td class="passed">passed</td><td>In call with Alice</td><td>In call with Alice</td></tr><tr><td>5</td><td>The phone is locked</td><td class="passed">passed</td><td>Check the phone is locked</td><td>locked</td></tr><tr><td>6</td><td>The screen shows &quot;Sample Calls&quot;</td><td class="passed">passed</td><td>Sample Calls</td><td>Sample Calls</td></tr></table></div>
+
+<h2>Steps</h2>
+<ol><li class="ok"><div><b>✓ 1. Step 1: Tap &quot;Ring me full screen&quot;</b><p>Found [6] Button &quot;Ring me full screen&quot; clickable.</p><p class="m">[6] Button &quot;Ring me full screen&quot; clickable</p><p class="m">1.17s · tap</p></div><img src="step-01.jpg" alt="Screen before step 1"></li><li class="ok"><div><b>✓ 2. Step 2: Lock the phone</b><p>Step 2: Lock the phone</p><p class="m">5.06s · device</p></div><img src="step-02.jpg" alt="Screen before step 2"></li><li class="ok"><div><b>✓ 3. Step 3: Check the phone is locked</b><p>Step 3: Check the phone is locked</p><p class="d">locked</p><p class="m">2.6s · check</p></div><img src="step-03.jpg" alt="Screen before step 3"></li><li class="ok"><div><b>✓ 4. Step 4: Check the screen shows &quot;Incoming call from Alice&quot;</b><p>Found [2] TextView &quot;Incoming call from Alice&quot;.</p><p class="d">expected &#x27;Incoming call from Alice&#x27;, found &#x27;Incoming call from Alice&#x27;</p><p class="m">[2] TextView &quot;Incoming call from Alice&quot;</p><p class="m">0.3s · check</p></div><img src="step-04.jpg" alt="Screen before step 4"></li><li class="ok"><div><b>✓ 5. Step 5: Check the phone is locked</b><p>Step 5: Check the phone is locked</p><p class="d">locked</p><p class="m">0.29s · check</p></div><img src="step-05.jpg" alt="Screen before step 5"></li><li class="ok"><div><b>✓ 6. Step 6: Tap &quot;Accept&quot;</b><p>Found [3] Button &quot;Accept&quot; clickable.</p><p class="m">[3] Button &quot;Accept&quot; clickable</p><p class="m">0.34s · tap</p></div><img src="step-06.jpg" alt="Screen before step 6"></li><li class="ok"><div><b>✓ 7. Step 7: Unlock the phone</b><p>Step 7: Unlock the phone</p><p class="m">2.83s · device</p></div><img src="step-07.jpg" alt="Screen before step 7"></li><li class="ok"><div><b>✓ 8. Step 8: Check the phone is unlocked</b><p>Step 8: Check the phone is unlocked</p><p class="d">unlocked</p><p class="m">2.05s · check</p></div><img src="step-08.jpg" alt="Screen before step 8"></li><li class="ok"><div><b>✓ 9. Step 9: Check the screen shows &quot;In call with Alice&quot;</b><p>Found [4] TextView &quot;In call with Alice&quot;.</p><p class="d">expected &#x27;In call with Alice&#x27;, found &#x27;In call with Alice&#x27;</p><p class="m">[4] TextView &quot;In call with Alice&quot;</p><p class="m">0.37s · check</p></div><img src="step-09.jpg" alt="Screen before step 9"></li><li class="ok"><div><b>✓ 10. Step 10: Lock the phone and let it doze</b><p>Step 10: Lock the phone and let it doze</p><p class="m">1.85s · device</p></div><img src="step-10.jpg" alt="Screen before step 10"></li><li class="ok"><div><b>✓ 11. Step 11: Wake the screen (still locked)</b><p>Step 11: Wake the screen (still locked)</p><p class="m">1.17s · device</p></div><img src="step-11.jpg" alt="Screen before step 11"></li><li class="ok"><div><b>✓ 12. Step 12: Check the phone is locked</b><p>Step 12: Check the phone is locked</p><p class="d">locked</p><p class="m">0.23s · check</p></div><img src="step-12.jpg" alt="Screen before step 12"></li><li class="ok"><div><b>✓ 13. Step 13: Unlock the phone</b><p>Step 13: Unlock the phone</p><p class="m">1.27s · device</p></div><img src="step-13.jpg" alt="Screen before step 13"></li><li class="ok"><div><b>✓ 14. Step 14: Check the screen shows &quot;Sample Calls&quot;</b><p>Found [1] TextView &quot;Sample Calls&quot;.</p><p class="d">expected &#x27;Sample Calls&#x27;, found &#x27;Sample Calls&#x27;</p><p class="m">[1] TextView &quot;Sample Calls&quot;</p><p class="m">1.33s · check</p></div><img src="step-14.jpg" alt="Screen before step 14"></li><li class="ok"><div><b>✓ 15. Finished the scripted steps</b><p>All scripted steps ran.</p><p class="m">0.4s · done</p></div><img src="step-15.jpg" alt="Screen before step 15"></li></ol>
+</main></body></html>
