@@ -1,0 +1,7 @@
+[1] XCUIElementTypeButton "Back" id=BackButton clickable
+[2] XCUIElementTypeStaticText "Your cart"
+[3] XCUIElementTypeCollectionView scrollable
+[4] XCUIElementTypeCell clickable
+[5] XCUIElementTypeStaticText "Thanks! Order #A1042 is confirmed."
+[6] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[7] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'

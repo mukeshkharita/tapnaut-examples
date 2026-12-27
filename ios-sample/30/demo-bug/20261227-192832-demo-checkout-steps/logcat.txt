@@ -1,0 +1,665 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-27 19:28:34.398 Df SampleShop[36122:18489] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-27 19:28:34.399 Df SampleShop[36122:1848b] [com.apple.xpc:connection] [0x105106450] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-12-27 19:28:34.412 Df SampleShop[36122:1848c] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.frontboard.systemappservices
+2026-12-27 19:28:34.412 Df SampleShop[36122:1848b] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-27 19:28:34.412 Df SampleShop[36122:1848b] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-27 19:28:34.414 Df SampleShop[36122:1848c] [com.apple.xpc:connection] [0x105305590] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-27 19:28:34.414 Df SampleShop[36122:1848b] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x60000210e760>
+2026-12-27 19:28:34.416 Df SampleShop[36122:1848b] [com.apple.runningboard:connection] Initializing connection
+2026-12-27 19:28:34.419 A  SampleShop[36122:1848d] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-27 19:28:34.423 Df SampleShop[36122:1848b] [com.apple.runningboard:process] Removing all cached process handles
+2026-12-27 19:28:34.424 Df SampleShop[36122:1848b] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-12-27 19:28:34.424 Df SampleShop[36122:1848b] [com.apple.xpc:connection] [0x1051073c0] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-27 19:28:34.425 Df SampleShop[36122:18491] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-12-27 19:28:34.426 Df SampleShop[36122:18489] [com.apple.UIKit:Application] Deactivation reason added: 10; deactivation reasons: 0 -> 1024; animating application lifecycle event: 0
+2026-12-27 19:28:34.427 Df SampleShop[36122:18489] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.open
+2026-12-27 19:28:34.427 Df SampleShop[36122:18491] [com.apple.runningboard:connection] Handshake succeeded
+2026-12-27 19:28:34.427 Df SampleShop[36122:18491] [com.apple.runningboard:connection] Identity resolved as app<dev.tapnaut.sampleshop((null))>
+2026-12-27 19:28:34.427 Df SampleShop[36122:18489] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.workspace-service
+2026-12-27 19:28:34.429 Df SampleShop[36122:1848b] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000210e760>
+2026-12-27 19:28:34.429 Df SampleShop[36122:1848b] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001706140>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 1279 (elapsed = 0).
+2026-12-27 19:28:34.429 Df SampleShop[36122:18489] [com.apple.FrontBoard:Common] FBSWorkspace registering source: com.apple.frontboard.systemappservices
+2026-12-27 19:28:34.431 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UIApplicationSceneKeyboardSettings on FBSSceneSettings
+2026-12-27 19:28:34.433 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneOcclusionSettings> on FBSSceneSettings
+2026-12-27 19:28:34.433 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneInterfaceProtectionSettings> on FBSSceneSettings
+2026-12-27 19:28:34.433 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferencesHostSettingsExtension on FBSSceneSettings
+2026-12-27 19:28:34.434 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneSafeAreaSettingsExtension on FBSSceneSettings
+2026-12-27 19:28:34.435 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferenceClientSettingsExtension on FBSSceneClientSettings
+2026-12-27 19:28:34.436 Df SampleShop[36122:18489] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <BSServiceConnectionEndpoint: 0x60000020eb80; target: com.apple.frontboard.systemappservices; service: com.apple.frontboard.workspace-service>
+2026-12-27 19:28:34.437 Df SampleShop[36122:18489] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x600003000630 com.apple.frontboard.systemappservices> attempting immediate handshake from activate
+2026-12-27 19:28:34.437 Df SampleShop[36122:18489] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x600003000630 com.apple.frontboard.systemappservices> sent handshake
+2026-12-27 19:28:34.438 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UIHomeAffordanceHostSceneSettings> on FBSSceneSettings
+2026-12-27 19:28:34.438 Df SampleShop[36122:18489] [com.apple.runningboard:general] Added observer for process assertions expiration warning: <_RBSExpirationWarningClient: 0x60000020ba60>
+2026-12-27 19:28:34.440 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISystemShellSceneHostingEnvironmentSettings on FBSSceneSettings
+2026-12-27 19:28:34.440 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneRenderingEnvironmentSettings on FBSSceneSettings
+2026-12-27 19:28:34.441 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneRenderingEnvironmentClientSettings> on FBSSceneClientSettings
+2026-12-27 19:28:34.441 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneTransitioningHostSettings> on FBSSceneSettings
+2026-12-27 19:28:34.441 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneFocusSystemSettings> on FBSSceneSettings
+2026-12-27 19:28:34.441 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationSettingsExtension on FBSSceneSettings
+2026-12-27 19:28:34.441 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationClientSettingsExtension on FBSSceneClientSettings
+2026-12-27 19:28:34.442 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneWindowingControlClientSettings on FBSSceneClientSettings
+2026-12-27 19:28:34.442 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingContentSizePreferenceClientSettings> on FBSSceneClientSettings
+2026-12-27 19:28:34.443 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneHostingTraitCollectionPropagationSettings on FBSSceneSettings
+2026-12-27 19:28:34.446 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationSettings> on FBSSceneSettings
+2026-12-27 19:28:34.447 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationClientSettings> on FBSSceneClientSettings
+2026-12-27 19:28:34.447 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingEventDeferringSettings> on FBSSceneSettings
+2026-12-27 19:28:34.447 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneSettings
+2026-12-27 19:28:34.447 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneClientSettings
+2026-12-27 19:28:34.447 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingViewControllerPreferencePropagationClientSettings> on FBSSceneClientSettings
+2026-12-27 19:28:34.448 Df SampleShop[36122:1848b] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneZoomTransitionSettings> on FBSSceneSettings
+2026-12-27 19:28:34.449 Df SampleShop[36122:18489] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x105305da0> for initial
+2026-12-27 19:28:34.450 Df SampleShop[36122:18490] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+2026-12-27 19:28:34.450 Df SampleShop[36122:18489] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x105305da0> for CADisplay KVO
+2026-12-27 19:28:34.451 Df SampleShop[36122:18490] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+2026-12-27 19:28:34.453 Df SampleShop[36122:18489] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 1, category name = (null)
+2026-12-27 19:28:34.454 Df SampleShop[36122:18489] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 0, category name = (null)
+2026-12-27 19:28:34.464 Df SampleShop[36122:18490] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneSettings setting counterpart class: UIApplicationSceneSettings
+2026-12-27 19:28:34.466 Df SampleShop[36122:18490] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneClientSettings setting counterpart class: UIApplicationSceneClientSettings
+2026-12-27 19:28:34.466 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-12-27 19:28:34.467 Df SampleShop[36122:18490] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+2026-12-27 19:28:34.467 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-27 19:28:34.467 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-27 19:28:34.467 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-27 19:28:34.469 Df SampleShop[36122:18489] [com.apple.UIKit:Application] Deactivation reason added: 11; deactivation reasons: 1024 -> 3072; animating application lifecycle event: 0
+2026-12-27 19:28:34.477 Df SampleShop[36122:18489] [com.apple.UIKit:Application] Deactivation reason removed: 10; deactivation reasons: 3072 -> 2048; animating application lifecycle event: 0
+2026-12-27 19:28:34.479 Df SampleShop[36122:18489] [com.apple.UIKit:EventBus] Event Timing Profile for Touch: not found, path="/System/Library/EventTimingProfiles/Sim.Touch.plist"
+2026-12-27 19:28:34.479 Df SampleShop[36122:18489] [com.apple.UIKit:EventBus] Event Timing Profile for Pencil: not found, path="/System/Library/EventTimingProfiles/Sim.Pencil.plist"
+2026-12-27 19:28:34.480 Df SampleShop[36122:18489] [com.apple.UIKit:UpdateScheduler] Selected display: name=LCD (PurpleMain), id=1
+2026-12-27 19:28:34.483 A  SampleShop[36122:1848c] (RunningBoardServices) didChangeInheritances
+2026-12-27 19:28:34.486 Df SampleShop[36122:18489] [com.apple.xpc:connection] [0x105309b70] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-27 19:28:34.583 Df SampleShop[36122:18489] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
+2026-12-27 19:28:34.583 Df SampleShop[36122:18489] [com.apple.xpc:connection] [0x105205080] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-27 19:28:34.584 Df SampleShop[36122:1848d] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
+2026-12-27 19:28:34.597 Df SampleShop[36122:18489] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Persistent SceneSession Map Update, expirationHandler: <__NSGlobalBlock__: 0x1e61729e0>
+2026-12-27 19:28:34.597 Df SampleShop[36122:18489] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x60000210e760>
+2026-12-27 19:28:34.597 Df SampleShop[36122:18489] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000210e760>
+2026-12-27 19:28:34.597 Df SampleShop[36122:18489] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001713100>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 1280 (elapsed = 0).
+2026-12-27 19:28:34.598 Df SampleShop[36122:18489] [com.apple.UIKit:Application] Deactivation reason added: 5; deactivation reasons: 2048 -> 2080; animating application lifecycle event: 1
+2026-12-27 19:28:34.599 Df SampleShop[36122:18489] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <UIWindowScene: 0x10520caa0> (E347D714-A497-4094-A561-FECED1A9AA7F)
+2026-12-27 19:28:34.600 Df SampleShop[36122:18489] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10520caa0> (E347D714-A497-4094-A561-FECED1A9AA7F)
+2026-12-27 19:28:34.602 Df SampleShop[36122:18489] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x600002900fc0>; with scene: <UIWindowScene: 0x10520caa0>
+2026-12-27 19:28:34.602 Df SampleShop[36122:18489] [com.apple.BacklightServices:scenes] 0x600000c19680 setDelegate:<0x600000c195f0 _UIBacklightEnvironment> hasDelegate:YES for environment:sceneID:dev.tapnaut.sampleshop-default
+2026-12-27 19:28:34.603 Df SampleShop[36122:18489] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10520caa0> (E347D714-A497-4094-A561-FECED1A9AA7F)
+2026-12-27 19:28:34.603 Df SampleShop[36122:18489] [com.apple.UIKit:EventDeferring] [0x6000029011f0] Initialized with scene: <UIWindowScene: 0x10520caa0>; behavior: <_UIEventDeferringBehavior_iOS: 0x6000002237c0>; availableForProcess: 1, systemShellManagesKeyboardFocus: 1
+2026-12-27 19:28:34.605 Df SampleShop[36122:1848d] [com.apple.BackBoard:EventDelivery] BKSHIDEventObserver - connection activation
+2026-12-27 19:28:34.605 Df SampleShop[36122:18489] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x6000026082a0; process scope; status: target> was:none
+2026-12-27 19:28:34.606 Df SampleShop[36122:18489] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to LastOneWins
+2026-12-27 19:28:34.606 Df SampleShop[36122:18489] [com.apple.UIKit:KeyWindow] Scene target of keyboard event deferring environment did change: 1; scene: UIWindowScene: 0x10520caa0; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Adev.tapnaut.sampleshop-default
+2026-12-27 19:28:34.606 Df SampleShop[36122:18489] [com.apple.UIKit:EventDeferring] [0x6000029011f0] Scene target of event deferring environments did update: scene: 0x10520caa0; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-27 19:28:34.606 Df SampleShop[36122:18489] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x10520caa0; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Adev.tapnaut.sampleshop-default
+2026-12-27 19:28:34.606 Df SampleShop[36122:18489] [com.apple.UIKit:KeyWindow] Stack[KeyWindow] 0x600000c19b00: Taking no further action for migration from LastOneWins -> SystemShellManaged as there are no scenes
+2026-12-27 19:28:34.606 Df SampleShop[36122:18489] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to SystemShellManaged
+2026-12-27 19:28:34.606 Df SampleShop[36122:18489] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x10520caa0; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: UIWindowScene: 0x10520caa0: Window scene became target of keyboard environment
+2026-12-27 19:28:34.606 Df SampleShop[36122:18489] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10520caa0> (E347D714-A497-4094-A561-FECED1A9AA7F)
+2026-12-27 19:28:34.607 Df SampleShop[36122:18489] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10520caa0> (E347D714-A497-4094-A561-FECED1A9AA7F)
+2026-12-27 19:28:34.609 Df SampleShop[36122:18489] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10520caa0> (E347D714-A497-4094-A561-FECED1A9AA7F)
+2026-12-27 19:28:34.695 Df SampleShop[36122:18489] [com.apple.UIKit:Orientation] <UIWindowScene: 0x10520caa0> (E347D714-A497-4094-A561-FECED1A9AA7F) Scene updated orientation preferences: none -> ( Pu Ll Lr )
+2026-12-27 19:28:34.697 Df SampleShop[36122:18489] [com.apple.UIKit:KeyWindow] Key window API is scene-level: YES
+2026-12-27 19:28:34.697 Df SampleShop[36122:18489] [com.apple.UIKit:KeyWindow] UIWindowScene: 0x10520caa0: Window became key in scene: UIWindow: 0x10520f210; contextId: 0x1EB23AA: reason: UIWindowScene: 0x10520caa0: Window requested to become key in scene: 0x10520f210
+2026-12-27 19:28:34.698 Df SampleShop[36122:18489] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x10520caa0; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x10520f210; reason: UIWindowScene: 0x10520caa0: Window requested to become key in scene: 0x10520f210
+2026-12-27 19:28:34.698 Df SampleShop[36122:18489] [com.apple.UIKit:KeyWindow] Window did become application key: UIWindow: 0x10520f210; contextId: 0x1EB23AA; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Adev.tapnaut.sampleshop-default
+2026-12-27 19:28:34.698 Df SampleShop[36122:18489] [com.apple.UIKit:EventDeferring] [0x6000029011f0] Begin local event deferring requested for token: 0x6000026060a0; environments: 1; reason: UIWindowScene: 0x10520caa0: Begin event deferring in keyboardFocus for window: 0x10520f210
+2026-12-27 19:28:34.702 Df SampleShop[36122:18489] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10520caa0> (E347D714-A497-4094-A561-FECED1A9AA7F)
+2026-12-27 19:28:34.703 Df SampleShop[36122:18492] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x6000026082a0; token: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Adev.tapnaut.sampleshop-default; status: ancestor> was:target
+2026-12-27 19:28:34.703 Df SampleShop[36122:18489] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:dev.tapnaut.sampleshop-default  persistentID: E347D714-A497-4094-A561-FECED1A9AA7F
+2026-12-27 19:28:34.703 Df SampleShop[36122:18489] [com.apple.UIKit:Application] Ignoring already applied deactivation reason: 5; deactivation reasons: 2080
+2026-12-27 19:28:34.703 Df SampleShop[36122:18489] [com.apple.UIKit:Application] Deactivation reason added: 12; deactivation reasons: 2080 -> 6176; animating application lifecycle event: 1
+2026-12-27 19:28:34.704 Df SampleShop[36122:18489] [com.apple.UIKit:Application] Deactivation reason removed: 11; deactivation reasons: 6176 -> 4128; animating application lifecycle event: 1
+2026-12-27 19:28:34.704 Df SampleShop[36122:18489] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneIntelligenceSupportSettings> on FBSSceneSettings
+2026-12-27 19:28:34.708 Df SampleShop[36122:18489] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10520caa0> (E347D714-A497-4094-A561-FECED1A9AA7F)
+2026-12-27 19:28:34.709 Df SampleShop[36122:18492] [com.apple.UIIntelligenceSupport:xpc] establishing connection to agent
+2026-12-27 19:28:34.710 Df SampleShop[36122:18492] [com.apple.xpc:session] [0x600002112fd0] Session created.
+2026-12-27 19:28:34.710 Df SampleShop[36122:18492] [com.apple.xpc:session] [0x600002112fd0] Session created from connection [0x105212520]
+2026-12-27 19:28:34.710 Df SampleShop[36122:18492] [com.apple.xpc:connection] [0x105212520] activating connection: mach=true listener=false peer=false name=com.apple.uiintelligencesupport.agent
+2026-12-27 19:28:34.712 Df SampleShop[36122:18492] [com.apple.xpc:session] [0x600002112fd0] Session activated
+2026-12-27 19:28:34.721 A  SampleShop[36122:18489] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-27 19:28:34.811 Df SampleShop[36122:1848d] [com.apple.xpc:connection] [0x10520ac30] activating connection: mach=true listener=false peer=false name=com.apple.fontservicesd
+2026-12-27 19:28:34.895 Df SampleShop[36122:18489] [PrototypeTools:domain] Not observing PTDefaults on customer install.
+2026-12-27 19:28:35.068 Df SampleShop[36122:1848d] [com.apple.calls.callkit:Default] Call host has no calls
+2026-12-27 19:28:35.108 Df SampleShop[36122:1848e] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
+2026-12-27 19:28:35.108 Df SampleShop[36122:1848e] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x600001713100>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 1280 (elapsed = 0), _expireHandler: <__NSGlobalBlock__: 0x1e61729e0>
+2026-12-27 19:28:35.109 Df SampleShop[36122:1848e] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000210e760> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x600001713100>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 1280 (elapsed = 0))
+2026-12-27 19:28:35.450 Df SampleShop[36122:18490] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 1
+2026-12-27 19:28:35.450 Df SampleShop[36122:18490] [com.apple.UIKit:BackgroundTask] Ending task with identifier 1 and description: <_UIBackgroundTaskInfo: 0x600001706140>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 1279 (elapsed = 1), _expireHandler: (null)
+2026-12-27 19:28:35.450 Df SampleShop[36122:18490] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000210e760> (used by background task with identifier 1: <_UIBackgroundTaskInfo: 0x600001706140>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 1279 (elapsed = 1))
+2026-12-27 19:28:35.450 Df SampleShop[36122:18490] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x60000210e760> for task identifier: 1
+2026-12-27 19:28:35.501 Df SampleShop[36122:18489] [com.apple.xpc:connection] [0x105165050] activating connection: mach=true listener=false peer=false name=com.apple.IOSurface.Remote
+2026-12-27 19:28:35.513 Df SampleShop[36122:18489] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:1 [78CF3CFA-0E47-47EE-B3F2-93DA078BB6B5] (reporting strategy default)>
+2026-12-27 19:28:35.513 Df SampleShop[36122:18489] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:2 [C3F91B24-F343-4D50-B6CE-67E78E96D2B2] (reporting strategy default)>
+2026-12-27 19:28:35.513 Df SampleShop[36122:18489] [com.apple.network:activity] Set activity <nw_activity 50:1 [78CF3CFA-0E47-47EE-B3F2-93DA078BB6B5] (reporting strategy default)> as the global parent
+2026-12-27 19:28:35.514 Df SampleShop[36122:18489] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-12-27 19:28:35.515 Df SampleShop[36122:18489] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:dev.tapnaut.sampleshop-default  persistentID: E347D714-A497-4094-A561-FECED1A9AA7F
+2026-12-27 19:28:35.515 A  SampleShop[36122:1848d] (RunningBoardServices) didChangeInheritances
+2026-12-27 19:28:35.515 Df SampleShop[36122:18489] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10520caa0> (E347D714-A497-4094-A561-FECED1A9AA7F)
+2026-12-27 19:28:35.527 Df SampleShop[36122:18489] [com.apple.UIKit:EventDeferring] [0x6000029011f0] Scene target of event deferring environments did update: scene: 0x10520caa0; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-27 19:28:35.527 Df SampleShop[36122:18489] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x10520caa0; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Adev.tapnaut.sampleshop-default
+2026-12-27 19:28:35.527 A  SampleShop[36122:18490] (RunningBoardServices) didChangeInheritances
+2026-12-27 19:28:35.528 Df SampleShop[36122:18489] [com.apple.Accessibility:AXCommon] Read Per-App on Init: Smart invert = (null)
+2026-12-27 19:28:35.530 Df SampleShop[36122:18489] [com.apple.runningboard:connection] Creating side-channel connection to com.apple.runningboard
+2026-12-27 19:28:35.530 Df SampleShop[36122:18489] [com.apple.xpc:connection] [0x105109d90] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-27 19:28:35.531 Df SampleShop[36122:18489] [com.apple.runningboard:process] Hit the server for a process handle 1d3e181700008d1a that resolved to: [app<dev.tapnaut.sampleshop((null))>:36122]
+2026-12-27 19:28:35.536 Df SampleShop[36122:18489] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10520caa0> (E347D714-A497-4094-A561-FECED1A9AA7F)
+2026-12-27 19:28:35.538 Df SampleShop[36122:18489] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:dev.tapnaut.sampleshop-default  persistentID: E347D714-A497-4094-A561-FECED1A9AA7F
+2026-12-27 19:28:35.539 Df SampleShop[36122:18489] [com.apple.UIKit:Application] Deactivation reason removed: 12; deactivation reasons: 4128 -> 32; animating application lifecycle event: 1
+2026-12-27 19:28:35.539 Df SampleShop[36122:18489] [com.apple.KeyboardArbiter:Client] Send setDeactivating: N (-DeactivationReason:SuspendedEventsOnly)
+2026-12-27 19:28:35.541 Df SampleShop[36122:18489] [com.apple.UIKit:Application] Deactivation reason removed: 5; deactivation reasons: 32 -> 0; animating application lifecycle event: 0
+2026-12-27 19:28:35.553 Df SampleShop[36122:18489] [com.apple.KeyboardArbiter:Client] startConnection
+2026-12-27 19:28:35.555 Df SampleShop[36122:18489] [com.apple.xpc:connection] [0x105146d70] activating connection: mach=true listener=false peer=false name=com.apple.UIKit.KeyboardManagement.hosted
+2026-12-27 19:28:35.559 Df SampleShop[36122:18489] [com.apple.KeyboardArbiter:Client] handleKeyboardChange: set currentKeyboard:N (wasKeyboard:N)
+2026-12-27 19:28:35.564 Df SampleShop[36122:18489] [com.apple.UIKit:KeyboardArbiterClientLog] isWritingToolsHandlingKeyboardTracking:Y (WT ready:Y, Arbiter ready:Y)
+2026-12-27 19:28:35.565 A  SampleShop[36122:18490] (RunningBoardServices) didChangeInheritances
+2026-12-27 19:28:35.601 Df SampleShop[36122:18489] [com.apple.network:activity] <nw_activity 50:1 [78CF3CFA-0E47-47EE-B3F2-93DA078BB6B5] (global parent) (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 1823ms
+2026-12-27 19:28:35.601 Df SampleShop[36122:18489] [com.apple.network:activity] <nw_activity 50:2 [C3F91B24-F343-4D50-B6CE-67E78E96D2B2] (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 1823ms
+2026-12-27 19:28:35.601 Df SampleShop[36122:18489] [com.apple.network:activity] Unsetting the global parent activity <nw_activity 50:1 [78CF3CFA-0E47-47EE-B3F2-93DA078BB6B5] (global parent) (reporting strategy default) complete (reason success)>
+2026-12-27 19:28:35.601 Df SampleShop[36122:18489] [com.apple.network:activity] Unset the global parent activity
+2026-12-27 19:28:58.214 Df SampleShop[36122:18ea3] [com.apple.launchservices:db] NotifyToken::RegisterDispatch(com.apple.LaunchServices.database) fired for session key LSSessionKey(system: 0 uid: 501)
+2026-12-27 19:29:04.295 A  SampleShop[36122:191c8] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-27 19:29:06.982 Df SampleShop[36122:18489] [com.apple.BackBoard:Display] [FBSDisplaySource 1-1] silently connecting raw configuration: <FBSDisplayConfiguration: 0x600003d4e2b0; Main; mode: "420x912@3x 60Hz p3 SDR">
+2026-12-27 19:29:08.731 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Got availability notification from test daemon.
+2026-12-27 19:29:08.732 Df SampleShop[36122:19231] [com.apple.xpc:connection] [0x105241b90] activating connection: mach=true listener=false peer=false name=com.apple.dt.xctestd.target
+2026-12-27 19:29:08.732 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] Received request for endpoint.
+2026-12-27 19:29:08.732 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] Attempting to load /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework.
+2026-12-27 19:29:08.776 Df SampleShop[36122:19233] [com.apple.dt.automationmode:Default] XAM shared observer connecting to com.apple.dt.automationmode.reader
+2026-12-27 19:29:08.776 Df SampleShop[36122:19233] [com.apple.xpc:connection] [0x10525e590] activating connection: mach=true listener=false peer=false name=com.apple.dt.automationmode.reader
+2026-12-27 19:29:08.777 Df SampleShop[36122:19233] [com.apple.xpc:connection] [0x10525e590] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-27 19:29:08.778 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] Sending anonymous endpoint.
+2026-12-27 19:29:08.778 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] Setting up target listener.
+2026-12-27 19:29:08.778 Df SampleShop[36122:19233] [com.apple.xpc:connection] [0x105179db0] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-27 19:29:08.778 Df SampleShop[36122:19233] [com.apple.xpc:connection] [0x105179db0] Connection returned listener port: 0x8207
+2026-12-27 19:29:08.780 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] Received client to target connection.
+2026-12-27 19:29:08.780 Df SampleShop[36122:19233] [com.apple.dt.automationmode:Default] Returning 1 for enabled state
+2026-12-27 19:29:08.781 Df SampleShop[36122:19233] [com.apple.xpc:connection] [0x10514f340] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x105179db0.peer[37181].0x10514f340
+2026-12-27 19:29:08.781 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] Received request to exchange capabilities, remote interface capabilities are: <XCTCapabilities: 0x6000000125e0>: {
+    "query runtime issue reporting" = 1;
+    "query runtime issue reporting/automation type mismatch" = 1;
+}
+2026-12-27 19:29:09.473 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:09.473 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:09.473 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:09.473 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:09.473 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:09.473 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:09.473 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:09.473 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:09.473 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:09.862 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:09.862 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:09.862 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:09.862 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:09.862 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:09.862 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:09.862 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:09.862 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:09.862 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:10.188 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeElementType",
+    "XC_kAXXCAttributeElementBaseType",
+    "XC_kAXXCAttributeTraits",
+    "XC_kAXXCAttributeAutomationType"
+)
+2026-12-27 19:29:10.188 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:10.188 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:10.188 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:10.188 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:10.188 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:10.188 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeElementType, XC_kAXXCAttributeElementBaseType, XC_kAXXCAttributeTraits, XC_kAXXCAttributeAutomationType for App element pid: 36122
+2026-12-27 19:29:10.189 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:10.189 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Replying with attribute values: {
+    "XC_kAXXCAttributeAutomationType" = 1;
+    "XC_kAXXCAttributeElementBaseType" = UIApplication;
+    "XC_kAXXCAttributeElementType" = "_TtC7SwiftUIP33_ACC2C5639A7D76F611E170E831FCA49118SwiftUIApplication";
+    "XC_kAXXCAttributeTraits" = 0;
+}
+2026-12-27 19:29:10.190 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeWindowDisplayId"
+)
+2026-12-27 19:29:10.190 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:10.190 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:10.190 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:10.190 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:10.190 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:10.190 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeWindowDisplayId for App element pid: 36122
+2026-12-27 19:29:10.190 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:10.190 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Replying with attribute values: {
+    "XC_kAXXCAttributeWindowDisplayId" = 0;
+}
+2026-12-27 19:29:10.214 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeFrame",
+    "XC_kAXXCAttributeWindowDisplayId",
+    "XC_kAXXCAttributeWindowContextId"
+)
+2026-12-27 19:29:10.214 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:10.214 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:10.214 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:10.214 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:10.214 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:10.214 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeFrame, XC_kAXXCAttributeWindowDisplayId, XC_kAXXCAttributeWindowContextId for App element pid: 36122
+2026-12-27 19:29:10.214 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:10.214 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Replying with attribute values: {
+    "XC_kAXXCAttributeFrame" =     {
+        Height = 912;
+        Width = 420;
+        X = 0;
+        Y = 0;
+    };
+    "XC_kAXXCAttributeWindowContextId" = 32187306;
+    "XC_kAXXCAttributeWindowDisplayId" = 0;
+}
+2026-12-27 19:29:10.215 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeElementType",
+    "XC_kAXXCAttributeElementBaseType",
+    "XC_kAXXCAttributeTraits",
+    "XC_kAXXCAttributeAutomationType"
+)
+2026-12-27 19:29:10.215 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:10.215 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:10.215 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:10.215 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:10.215 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:10.215 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeElementType, XC_kAXXCAttributeElementBaseType, XC_kAXXCAttributeTraits, XC_kAXXCAttributeAutomationType for App element pid: 36122
+2026-12-27 19:29:10.215 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:10.216 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Replying with attribute values: {
+    "XC_kAXXCAttributeAutomationType" = 1;
+    "XC_kAXXCAttributeElementBaseType" = UIApplication;
+    "XC_kAXXCAttributeElementType" = "_TtC7SwiftUIP33_ACC2C5639A7D76F611E170E831FCA49118SwiftUIApplication";
+    "XC_kAXXCAttributeTraits" = 0;
+}
+2026-12-27 19:29:10.242 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeFrame",
+    "XC_kAXXCAttributeWindowDisplayId",
+    "XC_kAXXCAttributeWindowContextId"
+)
+2026-12-27 19:29:10.242 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:10.242 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:10.242 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:10.242 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:10.242 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:10.242 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeFrame, XC_kAXXCAttributeWindowDisplayId, XC_kAXXCAttributeWindowContextId for App element pid: 36122
+2026-12-27 19:29:10.242 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:10.242 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Replying with attribute values: {
+    "XC_kAXXCAttributeFrame" =     {
+        Height = 912;
+        Width = 420;
+        X = 0;
+        Y = 0;
+    };
+    "XC_kAXXCAttributeWindowContextId" = 32187306;
+    "XC_kAXXCAttributeWindowDisplayId" = 0;
+}
+2026-12-27 19:29:10.243 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeElementType",
+    "XC_kAXXCAttributeElementBaseType",
+    "XC_kAXXCAttributeTraits",
+    "XC_kAXXCAttributeAutomationType"
+)
+2026-12-27 19:29:10.243 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:10.243 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:10.243 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:10.243 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:10.243 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:10.243 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeElementType, XC_kAXXCAttributeElementBaseType, XC_kAXXCAttributeTraits, XC_kAXXCAttributeAutomationType for App element pid: 36122
+2026-12-27 19:29:10.243 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:10.243 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Replying with attribute values: {
+    "XC_kAXXCAttributeAutomationType" = 1;
+    "XC_kAXXCAttributeElementBaseType" = UIApplication;
+    "XC_kAXXCAttributeElementType" = "_TtC7SwiftUIP33_ACC2C5639A7D76F611E170E831FCA49118SwiftUIApplication";
+    "XC_kAXXCAttributeTraits" = 0;
+}
+2026-12-27 19:29:10.247 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeWindowDisplayId"
+)
+2026-12-27 19:29:10.247 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:10.247 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:10.247 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:10.247 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:10.247 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:10.247 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeWindowDisplayId for App element pid: 36122
+2026-12-27 19:29:10.247 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:10.247 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Replying with attribute values: {
+    "XC_kAXXCAttributeWindowDisplayId" = 0;
+}
+2026-12-27 19:29:10.250 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeWindowDisplayId"
+)
+2026-12-27 19:29:10.250 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:10.250 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:10.250 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:10.250 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:10.250 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:10.250 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeWindowDisplayId for App element pid: 36122
+2026-12-27 19:29:10.250 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:10.250 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Replying with attribute values: {
+    "XC_kAXXCAttributeWindowDisplayId" = 0;
+}
+2026-12-27 19:29:10.275 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeFrame",
+    "XC_kAXXCAttributeWindowDisplayId",
+    "XC_kAXXCAttributeWindowContextId"
+)
+2026-12-27 19:29:10.275 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:10.275 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:10.275 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:10.275 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:10.275 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeFrame, XC_kAXXCAttributeWindowDisplayId, XC_kAXXCAttributeWindowContextId for App element pid: 36122
+2026-12-27 19:29:10.275 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:10.275 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:10.276 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Replying with attribute values: {
+    "XC_kAXXCAttributeFrame" =     {
+        Height = 912;
+        Width = 420;
+        X = 0;
+        Y = 0;
+    };
+    "XC_kAXXCAttributeWindowContextId" = 32187306;
+    "XC_kAXXCAttributeWindowDisplayId" = 0;
+}
+2026-12-27 19:29:10.277 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeElementType",
+    "XC_kAXXCAttributeElementBaseType",
+    "XC_kAXXCAttributeTraits",
+    "XC_kAXXCAttributeAutomationType"
+)
+2026-12-27 19:29:10.277 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:10.277 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:10.277 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:10.277 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:10.277 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:10.277 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeElementType, XC_kAXXCAttributeElementBaseType, XC_kAXXCAttributeTraits, XC_kAXXCAttributeAutomationType for App element pid: 36122
+2026-12-27 19:29:10.277 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:10.278 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] Replying with attribute values: {
+    "XC_kAXXCAttributeAutomationType" = 1;
+    "XC_kAXXCAttributeElementBaseType" = UIApplication;
+    "XC_kAXXCAttributeElementType" = "_TtC7SwiftUIP33_ACC2C5639A7D76F611E170E831FCA49118SwiftUIApplication";
+    "XC_kAXXCAttributeTraits" = 0;
+}
+2026-12-27 19:29:10.279 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeSystemAutomationProperties"
+)
+2026-12-27 19:29:10.279 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:10.279 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:10.279 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:10.279 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:10.279 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:10.279 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeSystemAutomationProperties for App element pid: 36122
+2026-12-27 19:29:10.279 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:10.279 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:10.329 Df SampleShop[36122:18489] [com.apple.KeyboardArbiter:Client] TX focusApplication (peekAppEvent) stealKB:Y scene:dev.tapnaut.sampleshop-default
+2026-12-27 19:29:10.330 Df SampleShop[36122:18489] [com.apple.UIKit:EventDispatch] Evaluating dispatch of UIEvent: 0x600003d532a0; type: 0; subtype: 0; backing type: 11; shouldSend: 1; ignoreInteractionEvents: 0, systemGestureStateChange: 0
+2026-12-27 19:29:10.330 Df SampleShop[36122:18489] [com.apple.UIKit:EventDispatch] Sending UIEvent type: 0; subtype: 0; to windows: 1
+2026-12-27 19:29:10.330 Df SampleShop[36122:18489] [com.apple.UIKit:EventDispatch] Sending UIEvent type: 0; subtype: 0; to window: <UIWindow: 0x10520f210>; contextId: 0x1EB23AA
+2026-12-27 19:29:10.422 Df SampleShop[36122:18489] [com.apple.UIKit:EventDispatch] Evaluating dispatch of UIEvent: 0x600003d532a0; type: 0; subtype: 0; backing type: 11; shouldSend: 0; ignoreInteractionEvents: 0, systemGestureStateChange: 1
+2026-12-27 19:29:10.482 Df SampleShop[36122:18489] [com.apple.UIKit:EventDispatch] Evaluating dispatch of UIEvent: 0x600003d532a0; type: 0; subtype: 0; backing type: 11; shouldSend: 1; ignoreInteractionEvents: 0, systemGestureStateChange: 0
+2026-12-27 19:29:10.482 Df SampleShop[36122:18489] [com.apple.UIKit:EventDispatch] Sending UIEvent type: 0; subtype: 0; to windows: 1
+2026-12-27 19:29:10.482 Df SampleShop[36122:18489] [com.apple.UIKit:EventDispatch] Sending UIEvent type: 0; subtype: 0; to window: <UIWindow: 0x10520f210>; contextId: 0x1EB23AA
+2026-12-27 19:29:11.128 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:11.128 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:11.128 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:11.128 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:11.128 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:11.128 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:11.128 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:11.128 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:11.128 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:11.572 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:11.572 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:11.572 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:11.572 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:11.572 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:11.572 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:11.572 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:11.572 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:11.572 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:12.194 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:12.194 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:12.194 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:12.194 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:12.194 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:12.194 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:12.194 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:12.194 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:12.194 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:12.585 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:12.585 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:12.585 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:12.585 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:12.585 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:12.585 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:12.585 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:12.585 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:12.585 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:13.212 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:13.212 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:13.212 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:13.212 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:13.212 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:13.212 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:13.212 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:13.213 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:13.213 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:13.707 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:13.707 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:13.707 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:13.707 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:13.707 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:13.707 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:13.707 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:13.708 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:13.708 Df SampleShop[36122:19233] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:14.293 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:14.293 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:14.293 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:14.293 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:14.293 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:14.293 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:14.293 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:14.294 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:14.294 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:14.747 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:14.747 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:14.747 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:14.747 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:14.747 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:14.747 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:14.747 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:14.747 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:14.747 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:15.525 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:15.525 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:15.525 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:15.525 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:15.525 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:15.525 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:15.525 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:15.525 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:15.526 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:15.947 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:15.947 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:15.947 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:15.947 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:15.947 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:15.947 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:15.947 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:15.948 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:15.948 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:16.545 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:16.545 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:16.545 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:16.545 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:16.545 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:16.545 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:16.546 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:16.546 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:16.546 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:17.000 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:17.000 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:17.000 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:17.000 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:17.000 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:17.000 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:17.000 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:17.000 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:17.000 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:17.607 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:17.607 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:17.607 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:17.607 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:17.607 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:17.607 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:17.607 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:17.607 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:17.607 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:17.963 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:17.963 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:17.963 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:17.963 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:17.963 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:17.963 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:17.963 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:17.964 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:17.964 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:18.668 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:18.668 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:18.668 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:18.668 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:18.668 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:18.668 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:18.668 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:18.668 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:18.669 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:19.122 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:19.122 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:19.122 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:19.122 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:19.122 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:19.122 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:19.122 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:19.123 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:19.123 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:19.629 Df SampleShop[36122:19232] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:19.629 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:19.629 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:19.629 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:19.629 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:19.629 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:19.629 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:19.629 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:19.629 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:20.082 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:20.082 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:20.082 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:20.082 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:20.082 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:20.082 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:20.082 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:20.082 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:20.083 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:20.677 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:20.677 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:20.677 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:20.677 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:20.677 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:20.677 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:20.677 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:20.677 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:20.677 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:21.165 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:21.165 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:21.165 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:21.165 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:21.165 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:21.165 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:21.165 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:21.165 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:21.165 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:21.821 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:21.821 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:21.821 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:21.821 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:21.821 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:21.821 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:21.821 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:21.821 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:21.822 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
+2026-12-27 19:29:22.328 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 36122. Attributes: (
+    "XC_kAXXCAttributeIdentifier"
+)
+2026-12-27 19:29:22.328 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-27 19:29:22.328 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-27 19:29:22.328 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+2026-12-27 19:29:22.328 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+2026-12-27 19:29:22.328 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+2026-12-27 19:29:22.328 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeIdentifier for App element pid: 36122
+2026-12-27 19:29:22.328 Df SampleShop[36122:18489] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+2026-12-27 19:29:22.328 Df SampleShop[36122:19231] [com.apple.dt.xctest:Default] Replying with attribute values: {
+}
