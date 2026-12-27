@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Builds the Sample Shop iOS app (ios/sample-shop) for the simulator, then tests it with Tapnaut:
 # the scripted tests in tests/ios-sample, and an exploration with the crawler (no AI).
-# Usage: ci/run-ios-sample.sh   (results in runs/)
+# Usage: ci/run-ios-sample.sh   (results in runs/; a failed notification test adds notifications.txt)
 set -uo pipefail
 mkdir -p runs
 source ci/ios-common.sh
