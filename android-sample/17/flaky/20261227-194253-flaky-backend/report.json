@@ -1,0 +1,131 @@
+{
+  "test": "flaky-backend",
+  "app": "dev.tapnaut.samplecalls",
+  "device": "android:emulator-5554",
+  "status": "failed",
+  "reason": "Expectation failed: GET http://127.0.0.1:18765/flaky/one answers status 200 (status 500)",
+  "steps": [
+    {
+      "index": 1,
+      "kind": "check",
+      "summary": "Step 1: Check GET http://127.0.0.1:18765/flaky/one answers status 200",
+      "observation": "Step 1: Check GET http://127.0.0.1:18765/flaky/one answers status 200",
+      "outcome": "failed",
+      "detail": "status 500",
+      "element": "",
+      "screenshot": "step-01.jpg",
+      "seconds": 2.15,
+      "observe_seconds": 1.07,
+      "frames": []
+    }
+  ],
+  "expectations": [
+    {
+      "index": 0,
+      "text": "GET http://127.0.0.1:18765/flaky/one answers status 200",
+      "status": "failed",
+      "expected": "Check GET http://127.0.0.1:18765/flaky/one answers status 200",
+      "actual": "status 500"
+    }
+  ],
+  "started_at": "2026-12-27 19:42:53",
+  "seconds": 6.8,
+  "usage": {},
+  "video": "runs/flaky/20261227-194253-flaky-backend/run.mp4",
+  "videos": {},
+  "logs": [
+    "logcat.txt"
+  ],
+  "crash_log": null,
+  "out_dir": "runs/flaky/20261227-194253-flaky-backend",
+  "spec": {
+    "name": "flaky-backend",
+    "app": "dev.tapnaut.samplecalls",
+    "goal": "Scripted: Check GET http://127.0.0.1:18765/flaky/one answers status 200",
+    "steps": [
+      {
+        "tap": null,
+        "long_press": null,
+        "type": null,
+        "check": null,
+        "check_absent": null,
+        "press_enter": null,
+        "back": null,
+        "hide_keyboard": null,
+        "swipe": null,
+        "wait": null,
+        "launch_app": null,
+        "home": null,
+        "open_recents": null,
+        "push": null,
+        "stop_app": null,
+        "kill_app": null,
+        "network": null,
+        "lock": null,
+        "check_locked": null,
+        "wake": null,
+        "unlock": null,
+        "check_log": null,
+        "check_log_absent": null,
+        "check_moving": null,
+        "check_still": null,
+        "check_not_blank": null,
+        "request": null,
+        "check_request": {
+          "method": "GET",
+          "url": "http://127.0.0.1:18765/flaky/one",
+          "headers": {},
+          "json": null,
+          "body": null,
+          "status": 200,
+          "save": {},
+          "json_path": null,
+          "equals": null,
+          "pattern": null,
+          "exists": null,
+          "count": null,
+          "contains": null
+        },
+        "notification": null,
+        "check_notification_absent": null,
+        "phone": null,
+        "optional": false,
+        "timeout": 0.5
+      }
+    ],
+    "dismiss": [],
+    "expect": [
+      "GET http://127.0.0.1:18765/flaky/one answers status 200"
+    ],
+    "devices": [],
+    "phones": [],
+    "secrets": [],
+    "max_steps": 30,
+    "retries": null,
+    "reset_app": true,
+    "grant_permissions": false,
+    "setup": [],
+    "teardown": [],
+    "apps": {},
+    "platforms": {},
+    "web": null,
+    "builds": {}
+  },
+  "mode": "steps",
+  "replayed_steps": 0,
+  "ai_steps": 0,
+  "heal": null,
+  "path_status": "",
+  "system_dialogs": [],
+  "builds": {
+    "": {
+      "device": "emulator-5554",
+      "version": "2.0 (2)"
+    }
+  },
+  "phones": {},
+  "relay": "",
+  "warnings": [],
+  "attempts": [],
+  "flaky": false
+}

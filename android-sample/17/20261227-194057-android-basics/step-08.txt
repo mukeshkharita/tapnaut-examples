@@ -1,0 +1,11 @@
+[1] TextView "Sample Calls"
+[2] ScrollView scrollable
+[3] Button "Message me" clickable
+[4] TextView "Online"
+[5] View desc='Remote video'
+[6] Button "Pause video" clickable
+[7] Button "Camera off" clickable
+[8] EditText "http://10.0.2.2:18765" desc='Server' clickable long-press editable
+[9] Button "Sync" clickable
+[10] TextView "Not synced"
+[11] EditText "carzzz" desc='Search contacts' clickable long-press editable focused
