@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="tapnaut" tests="9" failures="4" errors="1" time="302.1"><testcase classname="dev.tapnaut.samplecalls" name="android-notifications" time="42.4"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><failure message="Expectation failed: The notification &quot;Alice is calling&quot; shows (the app has no notifications showing: on Android 13+ it needs the notification permission (grant_permissions: true), and Do Not Disturb hides them)">1. Step 1: Tap "Ring me"
+2. Step 2: Press Home
+3. Step 3: Check the notification "Alice is calling" shows [the app has no notifications showing: on Android 13+ it needs the notification permission (grant_permissions: true), and Do Not Disturb hides them]</failure><system-out>Report: runs/20261227-101638-android-notifications/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-lock-screen" time="34.5"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><failure message="Expectation failed: The phone is locked (unlocked)">1. Step 1: Tap "Ring me full screen"
+2. Step 2: Lock the phone
+3. Step 3: Check the phone is locked [unlocked]</failure><system-out>Report: runs/20261227-101721-android-lock-screen/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-lifecycle" time="52.9"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><failure message="Expectation failed: The screen shows &quot;No calls&quot; (expected 'No calls', screen shows 'Sample Calls | Sample Calls | Renaming Family | Ring me | Ring me full screen | Message me | Online | Remote video | Pause video | Camera off | Sync | Not synced | Family | Rename')">1. Step 1: Long-press "Family"
+2. Step 2: Tap "Rename"
+3. Step 3: Check the screen shows "Renaming Family" [expected 'Renaming Family', found 'Renaming Family']
+4. Step 4: Press Home
+5. Step 5: Check the screen doesn't show "Renaming Family" [expected 'not Renaming Family', found '(not on screen)']
+6. Step 6: Launch the app
+7. Step 7: Check the screen shows "Renaming Family" [expected 'Renaming Family', found 'Renaming Family']
+8. Step 8: Open recent apps
+9. Step 9: Launch the app
+10. Step 10: Close the app (swipe it away)
+11. Step 11: Launch the app
+12. Waiting for "No calls" (step 12)
+13. Waiting for "No calls" (step 12)
+14. Waiting for "No calls" (step 12)
+15. Waiting for "No calls" (step 12)
+16. Waiting for "No calls" (step 12)
+17. Waiting for "No calls" (step 12)
+18. Waiting for "No calls" (step 12)
+19. Waiting for "No calls" (step 12)
+20. Waiting for "No calls" (step 12)
+21. Waiting for "No calls" (step 12)
+22. Waiting for "No calls" (step 12)
+23. Waiting for "No calls" (step 12)
+24. Waiting for "No calls" (step 12)
+25. Waiting for "No calls" (step 12)
+26. Waiting for "No calls" (step 12)
+27. Waiting for "No calls" (step 12)
+28. Waiting for "No calls" (step 12)
+29. Waiting for "No calls" (step 12)
+30. Waiting for "No calls" (step 12)
+31. Waiting for "No calls" (step 12)
+32. Waiting for "No calls" (step 12)
+33. Waiting for "No calls" (step 12)
+34. Waiting for "No calls" (step 12)
+35. Step 12: Check the screen shows "No calls" [expected 'No calls', screen shows 'Sample Calls | Sample Calls | Renaming Family | Ring me | Ring me full screen | Message me | Online | Remote video | Pause video | Camera off | Sync | Not synced | Family | Rename']</failure><system-out>Report: runs/20261227-101756-android-lifecycle/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-network" time="33.1"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-101849-android-network/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-video" time="31.5"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-101922-android-video/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-backend" time="26.8"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><failure message="Expectation failed: GET http://127.0.0.1:8765/message answers $.text = &quot;${echo}&quot; (status 200, $.text = &quot;second&quot;)">1. Setup 1: Request PUT http://127.0.0.1:8765/message [200 in 0.01 s: {"text": "hello from setup"}]
+1. Step 1: Tap "Sync"
+2. Step 2: Check the screen shows "Message: hello from setup" [expected 'Message: hello from setup', found 'Message: hello from setup']
+3. Step 3: Request PUT http://10.0.2.2:8765/message [200 in 0.02 s: {"text": "second"}]
+4. Step 4: Check GET http://127.0.0.1:8765/message answers $.text = "${echo}" [status 200, $.text = "second"]
+6. Teardown 1: Request DELETE http://127.0.0.1:8765/message [200 in 0.03 s: {"text": ""}]</failure><system-out>Report: runs/20261227-101953-android-backend/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-basics" time="23.2"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><error message="couldn't type &quot;car&quot;: the field shows &quot;car&quot;" /><system-out>Report: runs/20261227-102020-android-basics/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-logs" time="30.1"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-102044-android-logs/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="web-and-android" time="27.6"><properties><property name="build.alice" value="2.0 (2) sample-calls.apk" /><property name="build.bob" value="" /></properties><system-out>Report: runs/20261227-102115-web-and-android/report.html</system-out></testcase></testsuite>
