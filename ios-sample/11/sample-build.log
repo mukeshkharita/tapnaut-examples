@@ -1,0 +1,8 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild build -project ios/sample-shop/SampleShop.xcodeproj -scheme SampleShop -configuration Debug -sdk iphonesimulator -destination id=9EC8EA8F-DDE0-4B8E-B8D5-60C8B5D89448 -derivedDataPath /tmp/ss-build COMPILER_INDEX_STORE_ENABLE=NO CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    COMPILER_INDEX_STORE_ENABLE = NO
+    SDKROOT = iphonesimulator26.2
+
