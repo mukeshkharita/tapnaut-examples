@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="tapnaut" tests="1" failures="1" errors="0" time="40.7"><testcase classname="dev.tapnaut.samplecalls" name="sample-device-steps-android" time="40.7"><properties><property name="build" value="1.0 (1) sample-calls.apk" /></properties><failure message="Expectation failed: The notification &quot;Alice is calling&quot; shows (the app has no notifications showing: on Android 13+ it needs the notification permission (grant_permissions: true), and Do Not Disturb hides them)">1. Step 1: Check the screen shows "No calls" [expected 'No calls', found 'No calls']
+2. Step 2: Tap "Ring me"
+3. Step 3: Press Home
+4. Step 4: Check the notification "Alice is calling" shows [the app has no notifications showing: on Android 13+ it needs the notification permission (grant_permissions: true), and Do Not Disturb hides them]</failure><system-out>Report: runs/20261227-100954-sample-device-steps-android/report.html</system-out></testcase></testsuite>
