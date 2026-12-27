@@ -1,0 +1,25 @@
+[1] XCUIElementTypeSearchField "s" desc='Search products' editable
+[2] XCUIElementTypeImage "Search" id=magnifyingglass
+[3] XCUIElementTypeButton "Clear text" clickable
+[4] XCUIElementTypeButton "Close" clickable
+[5] XCUIElementTypeCollectionView scrollable
+[6] XCUIElementTypeCell clickable
+[7] XCUIElementTypeButton "Classic tee, Organic cotton · $24.00" id=product_card clickable
+[8] XCUIElementTypeStaticText "Classic tee"
+[9] XCUIElementTypeStaticText "Organic cotton · $24.00"
+[10] XCUIElementTypeCell clickable
+[11] XCUIElementTypeButton "Remind me" clickable
+[12] XCUIElementTypeCell clickable
+[13] XCUIElementTypeStaticText "Video"
+[14] XCUIElementTypeCell clickable
+[15] XCUIElementTypeOther "Remote video" id=remote_video
+[16] XCUIElementTypeCell clickable
+[17] XCUIElementTypeButton "Pause video" clickable
+[18] XCUIElementTypeCell clickable
+[19] XCUIElementTypeStaticText "Backend"
+[20] XCUIElementTypeCell clickable
+[21] XCUIElementTypeButton "Sync" clickable
+[22] XCUIElementTypeCell clickable
+[23] XCUIElementTypeStaticText "Not synced"
+[24] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[25] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'

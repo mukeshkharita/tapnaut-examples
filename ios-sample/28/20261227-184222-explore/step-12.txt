@@ -1,0 +1,10 @@
+[1] XCUIElementTypeButton "Sample Shop" id=BackButton clickable
+[2] XCUIElementTypeOther "Cart" id=cart
+[3] XCUIElementTypeButton "Cart" id=cart clickable
+[4] XCUIElementTypeStaticText "Classic tee"
+[5] XCUIElementTypeStaticText "Organic cotton · $24.00"
+[6] XCUIElementTypeButton "S" clickable
+[7] XCUIElementTypeButton "M" clickable
+[8] XCUIElementTypeButton "L" clickable
+[9] XCUIElementTypeButton "XL" clickable
+[10] XCUIElementTypeButton "Add to cart" id=add clickable disabled
