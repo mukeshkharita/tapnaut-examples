@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="tapnaut" tests="9" failures="1" errors="0" time="556.2"><testcase classname="dev.tapnaut.samplecalls" name="android-notifications" time="34.6"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-172957-android-notifications/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-lock-screen" time="36.7"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-173032-android-lock-screen/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-lifecycle" time="69.2"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><failure message="Expectation failed: The screen shows &quot;No calls&quot; (expected 'No calls', screen shows 'Sample Calls | Message me | Online | Remote video | Pause video | Camera off | Sync | Not synced | Family | Rename | Alice | Bob | Carol | Dave | Erin')">1. Step 1: Long-press "Family"
+2. Step 2: Tap "Rename"
+3. Step 3: Check the screen shows "Renaming Family" [expected 'Renaming Family', found 'Renaming Family']
+4. Step 4: Press Home
+5. Step 5: Check the screen doesn't show "Renaming Family" [expected 'not Renaming Family', found '(not on screen)']
+6. Step 6: Launch the app
+7. Step 7: Check the screen shows "Renaming Family" [expected 'Renaming Family', found 'Renaming Family']
+8. Step 8: Open recent apps
+9. Step 9: Launch the app
+10. Step 10: Close the app (swipe it away)
+11. Step 11: Launch the app
+12. Waiting for "No calls" (step 12)
+13. Waiting for "No calls" (step 12)
+14. Waiting for "No calls" (step 12)
+15. Waiting for "No calls" (step 12)
+16. Waiting for "No calls" (step 12)
+17. Waiting for "No calls" (step 12)
+18. Waiting for "No calls" (step 12)
+19. Waiting for "No calls" (step 12)
+20. Waiting for "No calls" (step 12)
+21. Waiting for "No calls" (step 12)
+22. Waiting for "No calls" (step 12)
+23. Waiting for "No calls" (step 12)
+24. Waiting for "No calls" (step 12)
+25. Waiting for "No calls" (step 12)
+26. Waiting for "No calls" (step 12)
+27. Waiting for "No calls" (step 12)
+28. Waiting for "No calls" (step 12)
+29. Waiting for "No calls" (step 12)
+30. Waiting for "No calls" (step 12)
+31. Waiting for "No calls" (step 12)
+32. Waiting for "No calls" (step 12)
+33. Waiting for "No calls" (step 12)
+34. Step 12: Check the screen shows "No calls" [expected 'No calls', screen shows 'Sample Calls | Message me | Online | Remote video | Pause video | Camera off | Sync | Not synced | Family | Rename | Alice | Bob | Carol | Dave | Erin']</failure><system-out>Report: runs/20261227-173109-android-lifecycle/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-network" time="29.6"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-173219-android-network/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-video" time="24.5"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-173248-android-video/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-backend" time="88.7"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-173313-android-backend/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-basics" time="77.3"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-173442-android-basics/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-logs" time="98.4"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-173559-android-logs/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="web-and-android" time="97.2"><properties><property name="build.alice" value="2.0 (2) sample-calls.apk" /><property name="build.bob" value="" /></properties><system-out>Report: runs/20261227-173740-web-and-android/report.html</system-out></testcase></testsuite>
