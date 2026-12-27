@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>android-logs: passed</title>
+<style>
+body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#121212;background:#fff}
+main{max-width:1100px;margin:0 auto;padding:24px 16px}
+.s{display:inline-block;color:#fff;background:#1f7a4d;padding:2px 10px;border-radius:4px;font-weight:600}
+h1{margin:.3em 0} .meta{color:#4d5a61}
+table{border-collapse:collapse;width:100%;margin:12px 0} td,th{border-bottom:1px solid #dde5e9;padding:6px;text-align:left;vertical-align:top}
+.passed{color:#1f7a4d;font-weight:600} .failed{color:#e3120b;font-weight:600}
+ol{list-style:none;padding:0} li{display:flex;gap:16px;justify-content:space-between;border-top:1px solid #dde5e9;padding:12px 0}
+li.failed b{color:#e3120b} li p{margin:4px 0} .d{font-weight:600} .m{color:#6b777d;font-size:13px}
+li img{width:160px;border:1px solid #dde5e9;border-radius:8px} .fr img{width:72px;margin-right:4px;border-radius:4px} video{max-width:320px;margin:12px 0}
+pre{background:#f3f6f8;padding:12px;overflow-x:auto;font-size:13px} .scroll{overflow-x:auto}
+</style></head><body><main>
+<span class="s">PASSED</span>
+<h1>android-logs</h1>
+<p>Goal reached and all expectations passed.</p>
+<p class="meta">dev.tapnaut.samplecalls on android:emulator-5554 · started 2026-12-27 10:33:21 · 18.3s · 9 steps ·
+0 model requests, 0 input and 0 output tokens</p>
+<p class="meta">Mode: scripted steps, no AI used</p>
+<p class="meta">emulator-5554 · sample-calls.apk · version 2.0 (2) · sha256 c6789f2cede2</p>
+<p class="meta">Relay: turn:10.0.2.2:3478?transport=udp (0 allocations, 0 kB relayed)</p>
+
+
+
+
+<video controls src="run.mp4"></video>
+<h2>Expectations</h2>
+<div class="scroll"><table><tr><th>#</th><th>Expectation</th><th>Result</th><th>Expected</th><th>Screen showed</th></tr><tr><td>0</td><td>The app&#x27;s log has a line matching &quot;started&quot; (tag SampleCalls, level I+)</td><td class="passed">passed</td><td>Check the log has a line matching &quot;started&quot; (tag SampleCalls, level I+)</td><td>12-27 10:33:23.091  9206  9206 I SampleCalls: started</td></tr><tr><td>1</td><td>The app&#x27;s log has a line matching /ringing$/ (since the previous step)</td><td class="passed">passed</td><td>Check the log has a line matching /ringing$/ (since the previous step)</td><td>12-27 10:33:27.844  9206  9206 I SampleCalls: ringing</td></tr><tr><td>2</td><td>The app&#x27;s log has a line matching &quot;message posted&quot; (since the previous step)</td><td class="passed">passed</td><td>Check the log has a line matching &quot;message posted&quot; (since the previous step)</td><td>12-27 10:33:31.226  9206  9206 I SampleCalls: message posted</td></tr><tr><td>3</td><td>The app&#x27;s log has a line matching /network: (online|offline)/</td><td class="passed">passed</td><td>Check the log has a line matching /network: (online|offline)/</td><td>12-27 10:33:23.112  9206  9206 I SampleCalls: network: online</td></tr><tr><td>4</td><td>The app&#x27;s log has no line matching &quot;FATAL EXCEPTION&quot;</td><td class="passed">passed</td><td>Check the log has no line matching &quot;FATAL EXCEPTION&quot;</td><td>(no matching line in 45 lines)</td></tr><tr><td>5</td><td>The app&#x27;s log has no line matching &quot;SampleCalls: crashed&quot;</td><td class="passed">passed</td><td>Check the log has no line matching &quot;SampleCalls: crashed&quot;</td><td>(no matching line in 48 lines)</td></tr></table></div>
+
+<h2>Steps</h2>
+<ol><li class="ok"><div><b>✓ 1. Step 1: Check the log has a line matching &quot;started&quot; (tag SampleCalls, level I+)</b><p>Step 1: Check the log has a line matching &quot;started&quot; (tag SampleCalls, level I+)</p><p class="d">12-27 10:33:23.091  9206  9206 I SampleCalls: started</p><p class="m">1.08s · check</p></div><img src="step-01.jpg" alt="Screen before step 1"></li><li class="ok"><div><b>✓ 2. Step 2: Tap &quot;Ring me&quot;</b><p>Found [5] Button &quot;Ring me&quot; clickable.</p><p class="m">[5] Button &quot;Ring me&quot; clickable</p><p class="m">0.61s · tap</p></div><img src="step-02.jpg" alt="Screen before step 2"></li><li class="ok"><div><b>✓ 3. Step 3: Check the log has a line matching /ringing$/ (since the previous step)</b><p>Step 3: Check the log has a line matching /ringing$/ (since the previous step)</p><p class="d">12-27 10:33:27.844  9206  9206 I SampleCalls: ringing</p><p class="m">2.44s · check</p></div><img src="step-03.jpg" alt="Screen before step 3"></li><li class="ok"><div><b>✓ 4. Step 4: Tap &quot;Message me&quot;</b><p>Found [7] Button &quot;Message me&quot; clickable.</p><p class="m">[7] Button &quot;Message me&quot; clickable</p><p class="m">0.57s · tap</p></div><img src="step-04.jpg" alt="Screen before step 4"></li><li class="ok"><div><b>✓ 5. Step 5: Check the log has a line matching &quot;message posted&quot; (since the previous step)</b><p>Step 5: Check the log has a line matching &quot;message posted&quot; (since the previous step)</p><p class="d">12-27 10:33:31.226  9206  9206 I SampleCalls: message posted</p><p class="m">2.72s · check</p></div><img src="step-05.jpg" alt="Screen before step 5"></li><li class="ok"><div><b>✓ 6. Step 6: Check the log has a line matching /network: (online|offline)/</b><p>Step 6: Check the log has a line matching /network: (online|offline)/</p><p class="d">12-27 10:33:23.112  9206  9206 I SampleCalls: network: online</p><p class="m">0.7s · check</p></div><img src="step-06.jpg" alt="Screen before step 6"></li><li class="ok"><div><b>✓ 7. Step 7: Check the log has no line matching &quot;FATAL EXCEPTION&quot;</b><p>Step 7: Check the log has no line matching &quot;FATAL EXCEPTION&quot;</p><p class="d">(no matching line in 45 lines)</p><p class="m">0.62s · check</p></div><img src="step-07.jpg" alt="Screen before step 7"></li><li class="ok"><div><b>✓ 8. Step 8: Check the log has no line matching &quot;SampleCalls: crashed&quot;</b><p>Step 8: Check the log has no line matching &quot;SampleCalls: crashed&quot;</p><p class="d">(no matching line in 48 lines)</p><p class="m">3.53s · check</p></div><img src="step-08.jpg" alt="Screen before step 8"></li><li class="ok"><div><b>✓ 9. Finished the scripted steps</b><p>All scripted steps ran.</p><p class="m">0.52s · done</p></div><img src="step-09.jpg" alt="Screen before step 9"></li></ol>
+</main></body></html>

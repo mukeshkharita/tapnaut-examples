@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="tapnaut" tests="9" failures="2" errors="1" time="333.7"><testcase classname="dev.tapnaut.samplecalls" name="android-notifications" time="46.3"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><failure message="Expectation failed: The notification &quot;Replied: On my way&quot; shows (the app has no notifications showing: on Android 13+ it needs the notification permission (grant_permissions: true), and Do Not Disturb hides them)">1. Step 1: Tap "Ring me"
+2. Step 2: Press Home
+3. Step 3: Check the notification "Alice is calling" shows [Alice is calling / Incoming video call [buttons: Decline, Answer]]
+4. Step 4: Check the notification /Alice is \w+/ shows (any app) [Alice is calling / Incoming video call [buttons: Decline, Answer]]
+5. Step 5: Tap "Answer" on the notification "Alice is calling"
+6. Step 6: Check the screen shows "In call with Alice" [expected 'In call with Alice', found 'In call with Alice']
+7. Step 7: Tap "Message me"
+8. Step 8: Check the notification "Are you coming?" shows [Alice / Are you coming? [buttons: Reply]]
+9. Step 9: Tap "Reply" on the notification "Are you coming?" and reply "On my way"
+10. Step 10: Check the log has a line matching "reply=On my way" (tag SampleCalls) [12-27 10:28:52.507  4831  4831 I SampleCalls: reply=On my way]
+11. Step 11: Check the notification "Replied: On my way" shows [the app has no notifications showing: on Android 13+ it needs the notification permission (grant_permissions: true), and Do Not Disturb hides them]</failure><system-out>Report: runs/20261227-102822-android-notifications/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-lock-screen" time="44.9"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-102909-android-lock-screen/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-lifecycle" time="124.1"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><error message="could not read the screen: screen not readable yet: ERR IllegalStateException: no active window" /><system-out>Report: runs/20261227-102954-android-lifecycle/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-network" time="23.7"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-103158-android-network/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-video" time="22.5"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-103222-android-video/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-backend" time="12.8"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-103245-android-backend/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-basics" time="23.4"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><failure message="Expectation failed: The screen shows &quot;Carol&quot; (expected 'Carol', screen shows 'Sample Calls | Message me | Online | Remote video | Pause video | Camera off | Sync | Not synced')">1. Step 1: Type "car" into "Search contacts"
+2. Waiting for "Carol" (step 2)
+3. Waiting for "Carol" (step 2)
+4. Waiting for "Carol" (step 2)
+5. Waiting for "Carol" (step 2)
+6. Waiting for "Carol" (step 2)
+7. Waiting for "Carol" (step 2)
+8. Waiting for "Carol" (step 2)
+9. Waiting for "Carol" (step 2)
+10. Waiting for "Carol" (step 2)
+11. Waiting for "Carol" (step 2)
+12. Waiting for "Carol" (step 2)
+13. Waiting for "Carol" (step 2)
+14. Waiting for "Carol" (step 2)
+15. Step 2: Check the screen shows "Carol" [expected 'Carol', screen shows 'Sample Calls | Message me | Online | Remote video | Pause video | Camera off | Sync | Not synced']</failure><system-out>Report: runs/20261227-103258-android-basics/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="android-logs" time="18.3"><properties><property name="build" value="2.0 (2) sample-calls.apk" /></properties><system-out>Report: runs/20261227-103321-android-logs/report.html</system-out></testcase><testcase classname="dev.tapnaut.samplecalls" name="web-and-android" time="17.7"><properties><property name="build.alice" value="2.0 (2) sample-calls.apk" /><property name="build.bob" value="" /></properties><system-out>Report: runs/20261227-103341-web-and-android/report.html</system-out></testcase></testsuite>
