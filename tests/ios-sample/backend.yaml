@@ -2,18 +2,18 @@
 name: sample-backend-ios
 app: dev.tapnaut.sampleshop
 setup:
-  - request: {method: PUT, url: 'http://127.0.0.1:8765/message', json: {text: hello from setup}}
+  - request: {method: PUT, url: 'http://127.0.0.1:18765/message', json: {text: hello from setup}}
 steps:
   - swipe: down
   - tap: Sync
   - check: "Message: hello from setup"
     timeout: 15
-  - request: {method: PUT, url: 'http://127.0.0.1:8765/message', json: {text: second}, save: {echo: $.text}}
-  - check_request: {url: 'http://127.0.0.1:8765/message', json_path: $.text, equals: '${echo}'}
+  - request: {method: PUT, url: 'http://127.0.0.1:18765/message', json: {text: second}, save: {echo: $.text}}
+  - check_request: {url: 'http://127.0.0.1:18765/message', json_path: $.text, equals: '${echo}'}
   - tap: Sync
   - check: "Message: second"
     timeout: 15
   - check_log: {text: "sync: Message: second"}
     timeout: 10
 teardown:
-  - request: {method: DELETE, url: 'http://127.0.0.1:8765/message'}
+  - request: {method: DELETE, url: 'http://127.0.0.1:18765/message'}

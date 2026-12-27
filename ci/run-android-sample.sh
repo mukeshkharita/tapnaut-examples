@@ -3,7 +3,7 @@
 # relay), the flaky test with --retries, and an independent check of the relay.
 set -uo pipefail
 mkdir -p runs
-python3 ci/sample_backend.py 8765 > runs/backend.log 2>&1 &
+python3 ci/sample_backend.py 18765 > runs/backend.log 2>&1 &
 adb install -r -g sample-calls.apk
 adb shell settings put global hide_error_dialogs 1
 adb shell svc power stayon true                       # the screen stays on through the suite

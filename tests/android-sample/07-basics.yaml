@@ -8,7 +8,7 @@ steps:
   - check: Carol
   - check_absent: Bob
   - swipe: up
-  - type: {into: Search contacts, text: zzz}
+  - type: {into: car, text: zzz}      # typing adds to what's there: "carzzz"
   - press_enter: true
   - hide_keyboard: true
   - swipe: down

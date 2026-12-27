@@ -86,7 +86,7 @@ public class MainActivity extends Activity {
         // Backend
         final EditText server = new EditText(this);
         server.setHint("Server");
-        server.setText("http://10.0.2.2:8765");
+        server.setText("http://10.0.2.2:18765");
         root.addView(server);
         sync = Ui.text(this, "Not synced", 18);
         root.addView(Ui.button(this, "Sync", new View.OnClickListener() {

@@ -2,18 +2,18 @@
 name: android-backend
 app: dev.tapnaut.samplecalls
 setup:
-  - request: {method: PUT, url: 'http://127.0.0.1:8765/message', json: {text: hello from setup}}
+  - request: {method: PUT, url: 'http://127.0.0.1:18765/message', json: {text: hello from setup}}
 steps:
   - tap: Sync
   - check: "Message: hello from setup"
     timeout: 15
-  - request: {method: PUT, url: 'http://10.0.2.2:8765/message', json: {text: second}, save: {echo: $.text}}
-  - check_request: {url: 'http://127.0.0.1:8765/message', json_path: $.text, equals: '${echo}'}
-  - check_request: {url: 'http://127.0.0.1:8765/message', json_path: $.text, pattern: '^sec'}
-  - check_request: {url: 'http://127.0.0.1:8765/health', json_path: $.ok, exists: true}
-  - check_request: {url: 'http://127.0.0.1:8765/nope', status: 404}
+  - request: {method: PUT, url: 'http://10.0.2.2:18765/message', json: {text: second}, save: {echo: $.text}}
+  - check_request: {url: 'http://127.0.0.1:18765/message', json_path: $.text, equals: '${echo}'}
+  - check_request: {url: 'http://127.0.0.1:18765/message', json_path: $.text, pattern: '^sec'}
+  - check_request: {url: 'http://127.0.0.1:18765/health', json_path: $.ok, exists: true}
+  - check_request: {url: 'http://127.0.0.1:18765/nope', status: 404}
   - tap: Sync
   - check: "Message: second"
     timeout: 15
 teardown:
-  - request: {method: DELETE, url: 'http://127.0.0.1:8765/message'}
+  - request: {method: DELETE, url: 'http://127.0.0.1:18765/message'}

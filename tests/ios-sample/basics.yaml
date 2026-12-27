@@ -5,6 +5,7 @@ steps:
   - type: {into: Search products, text: shirt}
   - check: Classic tee
   - hide_keyboard: true
+  - tap: Clear text                   # the search field's own clear button (typing appends)
   - type: {into: Search products, text: xyz}
   - check: No products found
   - check_absent: Classic tee

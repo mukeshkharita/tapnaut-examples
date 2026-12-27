@@ -81,7 +81,7 @@ struct ShopView: View {
     /// GET the tests' backend (ci/sample_backend.py) and show its message.
     private func sync() {
         synced = "Syncing"
-        let url = URL(string: "http://127.0.0.1:8765/message")!
+        let url = URL(string: "http://127.0.0.1:18765/message")!
         URLSession.shared.dataTask(with: url) { data, response, _ in
             var shown = "Can't reach the server"
             if let code = (response as? HTTPURLResponse)?.statusCode {

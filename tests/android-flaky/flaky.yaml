@@ -3,5 +3,5 @@
 name: flaky-backend
 app: dev.tapnaut.samplecalls
 steps:
-  - check_request: {url: 'http://127.0.0.1:8765/flaky/one', status: 200}
+  - check_request: {url: 'http://127.0.0.1:18765/flaky/one', status: 200}
     timeout: 0.5
