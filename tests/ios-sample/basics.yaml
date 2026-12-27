@@ -1,0 +1,22 @@
+# The everyday steps on iOS: type, checks, hide the keyboard, Back, scrolling, wait, patterns.
+name: sample-basics-ios
+app: dev.tapnaut.sampleshop
+steps:
+  - type: {into: Search products, text: shirt}
+  - check: Classic tee
+  - hide_keyboard: true
+  - type: {into: Search products, text: xyz}
+  - check: No products found
+  - check_absent: Classic tee
+  - hide_keyboard: true
+  - launch_app: true
+  - tap: {id: product_card}
+    timeout: 15
+  - check: {pattern: 'Organic cotton · \$\d+\.\d\d'}
+  - back: true
+  - check: Sample Shop
+  - swipe: down
+  - check: Remind me
+  - swipe: up
+  - wait: 1
+  - check: Classic tee

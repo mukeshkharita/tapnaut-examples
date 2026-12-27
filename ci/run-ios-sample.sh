@@ -27,6 +27,7 @@ end
 log "Tapnaut"; install_tapnaut; end
 
 code=0
+python3 ci/sample_backend.py 8765 > runs/backend.log 2>&1 &   # for the backend tests
 log "Scripted tests"
 tapnaut run tests/ios-sample --platform ios --device "$UDID" --app-file "$APP" --video always \
   --out runs --junit runs/junit.xml || code=1

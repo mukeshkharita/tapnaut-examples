@@ -1,0 +1,13 @@
+# The video checks on the app's moving "remote video".
+name: android-video
+app: dev.tapnaut.samplecalls
+steps:
+  - check_moving: Remote video
+  - check_not_blank: Remote video
+  - tap: Pause video
+  - check_still: Remote video
+  - check_not_blank: Remote video
+  - tap: Pause video
+  - check_moving: {text: Remote video, seconds: 3, frames: 5, min_changes: 3}
+  - tap: Camera off
+  - check_still: Remote video                 # black: no change

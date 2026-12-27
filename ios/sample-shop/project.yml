@@ -9,6 +9,12 @@ targets:
     type: application
     platform: iOS
     sources: [SampleShop]
+    info:
+      path: SampleShop/Info.plist
+      properties:
+        # Plain HTTP only to the tests' backend on this computer (127.0.0.1).
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.tapnaut.sampleshop

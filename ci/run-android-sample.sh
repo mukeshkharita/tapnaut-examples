@@ -1,19 +1,43 @@
 #!/usr/bin/env bash
-# Runs inside the emulator job: installs Sample Calls and runs the Android device-steps tests.
+# Runs inside the emulator job: every Android sample test (with the browser phone and the TURN
+# relay), the flaky test with --retries, and an independent check of the relay.
 set -uo pipefail
+mkdir -p runs
+python3 ci/sample_backend.py 8765 > runs/backend.log 2>&1 &
 adb install -r -g sample-calls.apk
 adb shell settings put global hide_error_dialogs 1
 sleep 20
-tapnaut run tests/android-sample --app-file sample-calls.apk --video always --out runs --junit runs/junit.xml
-echo "TAPNAUT_EXIT=$?" >> "$GITHUB_ENV"
+code=0
+
+echo "::group::Every feature (tests/android-sample), with --relay"
+tapnaut run tests/android-sample --app-file sample-calls.apk --relay --video always --out runs \
+  --junit runs/junit.xml || code=1
+python3 - <<'PY' || code=1
+import json, pathlib
+reports = [json.loads(p.read_text()) for p in pathlib.Path("runs").glob("*/report.json")]
+relay = [r["relay"] for r in reports if r.get("relay")]
+print("relay in the reports:", relay[:1])
+assert relay, "no relay line in the reports"
+PY
+echo "::endgroup::"
+
+echo "::group::Retries: a test that fails once is reported as flaky"
+tapnaut run tests/android-flaky --retries 1 --out runs/flaky | tee runs/flaky.txt
+grep -q "0 passed, 1 flaky, 0 failed" runs/flaky.txt && echo "flaky: as expected" || { echo "flaky: NOT reported"; code=1; }
+echo "::endgroup::"
+
+echo "::group::TURN relay with an independent client"
+python3 ci/relay_check.py || code=1
+echo "::endgroup::"
+
+echo "TAPNAUT_EXIT=$code" >> "$GITHUB_ENV"
 
 echo "::group::Diagnostics"
 echo "--- the app's log"
-adb logcat -d | grep -E "SampleCalls|AndroidRuntime|NotificationService|tapnaut" | tail -60
-echo "--- its notifications (dumpsys)"
-adb shell dumpsys notification --noredact | grep -E "pkg=dev.tapnaut|android.title|android.text" | head -20
+adb logcat -d | grep -E "SampleCalls|AndroidRuntime|tapnaut" | tail -40
+echo "--- granting the notification permission by hand"
+adb shell pm grant dev.tapnaut.samplecalls android.permission.POST_NOTIFICATIONS; echo "exit=$?"
+adb shell cmd appops get dev.tapnaut.samplecalls POST_NOTIFICATION
 echo "--- notification permission"
 adb shell dumpsys package dev.tapnaut.samplecalls | grep -E "POST_NOTIFICATIONS" | head -3
-echo "--- notification listeners"
-adb shell dumpsys notification | grep -iE "enabled listeners|tapnaut" | head -10
 echo "::endgroup::"

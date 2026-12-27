@@ -1,0 +1,16 @@
+# The app's log: text, pattern, count, tag, level, since the previous step, and absent.
+name: android-logs
+app: dev.tapnaut.samplecalls
+grant_permissions: true
+steps:
+  - check_log: {text: started, tag: SampleCalls, level: I}
+  - tap: Ring me
+  - check_log: {pattern: 'ringing$', since: last}
+    timeout: 10
+  - tap: Message me
+  - check_log: {text: message posted, since: last}
+    timeout: 10
+  - check_log: {pattern: 'network: (online|offline)', count: 1}
+  - check_log_absent: {text: FATAL EXCEPTION}
+  - check_log_absent: {text: "SampleCalls: crashed"}
+    timeout: 3

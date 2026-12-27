@@ -1,0 +1,27 @@
+# A browser phone (the Sample Calls web app) and the Android phone in one test.
+name: web-and-android
+app: dev.tapnaut.samplecalls
+phones: [alice, bob]
+platforms: {bob: web}
+web: {url: 'http://127.0.0.1:8765/web/', viewport: [390, 844], permissions: [camera, microphone]}
+setup:
+  - request: {method: DELETE, url: 'http://127.0.0.1:8765/message'}
+steps:
+  - bob: {check: No messages}
+  - bob: {type: {into: Your name, text: Bob}}
+  - bob: {type: {into: Message, text: See you at 6}}
+  - bob: {tap: Send}
+  - bob: {check: "Latest: Bob: See you at 6"}
+  - check_request: {url: 'http://127.0.0.1:8765/message', json_path: $.text, equals: "Bob: See you at 6"}
+  - alice: {tap: Sync}
+  - alice: {check: "Message: Bob: See you at 6", timeout: 15}
+  - bob: {tap: {css: .icon-bell}}
+  - bob: {check: Bell rang}
+  - bob: {tap: Call Alice}
+  - bob: {check: In call with Alice, timeout: 10}
+  - bob: {check_moving: {id: camera}}
+  - bob: {check_log: {text: web app loaded}}
+  - bob: {tap: Clear chat}             # a confirm() dialog, accepted
+  - bob: {check: Chat cleared}
+  - alice: {tap: Sync}
+  - alice: {check: "Message: ", timeout: 15}

@@ -75,6 +75,27 @@ struct ShopView: View {
     @EnvironmentObject private var cart: Cart
     @EnvironmentObject private var notifications: Notifications
     @State private var query = ""
+    @State private var videoPaused = false
+    @State private var synced = "Not synced"
+
+    /// GET the tests' backend (ci/sample_backend.py) and show its message.
+    private func sync() {
+        synced = "Syncing"
+        let url = URL(string: "http://127.0.0.1:8765/message")!
+        URLSession.shared.dataTask(with: url) { data, response, _ in
+            var shown = "Can't reach the server"
+            if let code = (response as? HTTPURLResponse)?.statusCode {
+                if code == 200, let data,
+                   let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any] {
+                    shown = "Message: \(json["text"] as? String ?? "")"
+                } else {
+                    shown = "Server error \(code)"
+                }
+            }
+            NSLog("SampleShop sync: %@", shown)
+            DispatchQueue.main.async { synced = shown }
+        }.resume()
+    }
 
     private var showsTee: Bool {
         let q = query.trimmingCharacters(in: .whitespaces).lowercased()
@@ -103,6 +124,14 @@ struct ShopView: View {
                         Text("Opened from the notification: \(title)")
                     }
                 }
+                Section("Video") {
+                    MovingVideo(paused: videoPaused)
+                    Button(videoPaused ? "Play video" : "Pause video") { videoPaused.toggle() }
+                }
+                Section("Backend") {
+                    Button("Sync") { sync() }
+                    Text(synced)
+                }
             }
             .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always),
                         prompt: "Search products")
@@ -117,6 +146,28 @@ struct ShopView: View {
                 .accessibilityIdentifier("cart")
             }
         }
+    }
+}
+
+/// A stand-in for a call's remote video: a square moving across a coloured background.
+struct MovingVideo: View {
+    var paused: Bool
+
+    var body: some View {
+        TimelineView(.animation(paused: paused)) { timeline in
+            let t = timeline.date.timeIntervalSinceReferenceDate
+            Canvas { context, size in
+                context.fill(Path(CGRect(origin: .zero, size: size)), with: .color(.blue))
+                let side = size.height / 3
+                let x = (sin(t * 2) + 1) / 2 * (size.width - side)
+                let y = (cos(t * 3) + 1) / 2 * (size.height - side)
+                context.fill(Path(CGRect(x: x, y: y, width: side, height: side)), with: .color(.yellow))
+            }
+        }
+        .frame(height: 180)
+        .accessibilityElement()
+        .accessibilityLabel("Remote video")
+        .accessibilityIdentifier("remote_video")
     }
 }
 

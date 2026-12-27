@@ -1,0 +1,28 @@
+# Home, recent apps, closing (swipe away) and killing the app, and a long press.
+name: android-lifecycle
+app: dev.tapnaut.samplecalls
+steps:
+  - long_press: Family
+  - tap: Rename
+  - check: Renaming Family
+  - home: true
+  - check_absent: Renaming Family
+  - launch_app: true
+  - check: Renaming Family          # back from the background: the state is kept
+  - open_recents: true
+  - launch_app: true
+  - stop_app: true                  # swiped away (not force-stopped)
+  - launch_app: true
+  - check: No calls                 # a fresh start
+    timeout: 15
+  - check_absent: Renaming Family
+  - kill_app: true                  # process death, as on low memory
+  - launch_app: true
+  - check: Sample Calls
+    timeout: 15
+  - stop_app: {force: true}
+  - launch_app: true
+  - check: Sample Calls
+    timeout: 15
+  - long_press: {text: Family, seconds: 2.5}
+  - check: Rename

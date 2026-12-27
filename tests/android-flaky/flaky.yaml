@@ -1,0 +1,7 @@
+# Fails the first time and passes the second (the backend's /flaky answers 500 once): run with
+# --retries 1, it's reported as flaky.
+name: flaky-backend
+app: dev.tapnaut.samplecalls
+steps:
+  - check_request: {url: 'http://127.0.0.1:8765/flaky/one', status: 200}
+    timeout: 1

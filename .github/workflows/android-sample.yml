@@ -6,8 +6,9 @@ name: Android · Sample Calls
 on:
   push:
     branches: [main]
-    paths: ["android/sample-calls/**", "tests/android-sample/**", "ci/tapnaut-*.tar.gz",
-            "ci/run-android-sample.sh", ".github/workflows/android-sample.yml"]
+    paths: ["android/sample-calls/**", "tests/android-sample/**", "tests/android-flaky/**", "ci/tapnaut-*.tar.gz",
+            "ci/run-android-sample.sh", "ci/sample_backend.py", "ci/relay_check.py",
+            ".github/workflows/android-sample.yml"]
   workflow_dispatch:
 
 permissions:
@@ -20,7 +21,7 @@ concurrency:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
@@ -32,7 +33,8 @@ jobs:
           android/sample-calls/build.sh sample-calls.apk
           mkdir -p /tmp/tn && tar -xzf ci/tapnaut-*.tar.gz -C /tmp/tn --strip-components=1
           bash /tmp/tn/android-helper/build.sh /tmp/tn/tapnaut/drivers/helper/tapnaut-helper.apk
-          python3 -m pip install -q /tmp/tn
+          python3 -m pip install -q "/tmp/tn[web]" aioice
+          python3 -m playwright install --with-deps chromium
           tapnaut --version
 
       - name: Size the emulator to this machine
@@ -51,7 +53,7 @@ jobs:
           sudo udevadm trigger --name-match=kvm
 
       - name: Test Sample Calls on an Android emulator
-        timeout-minutes: 30
+        timeout-minutes: 50
         uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
         with:
           api-level: 34

@@ -1,0 +1,24 @@
+# Notifications through Tapnaut's helper: a call (Answer), a message (inline reply), and gone.
+name: android-notifications
+app: dev.tapnaut.samplecalls
+grant_permissions: true
+steps:
+  - tap: Ring me
+  - home: true
+  - notification: {check: Alice is calling}
+    timeout: 20
+  - notification: {pattern: 'Alice is \w+', any_app: true}
+  - notification: {tap: Answer, text: Alice is calling}
+  - check: In call with Alice
+    timeout: 15
+  - tap: Message me
+  - notification: {check: "Are you coming?"}
+    timeout: 20
+  - notification: {tap: Reply, text: "Are you coming?", type: On my way}
+  - check_log: {text: reply=On my way, tag: SampleCalls}
+    timeout: 10
+  - notification: {check: "Replied: On my way"}
+    timeout: 10
+  - notification: {open: true, text: "Replied: On my way"}
+  - check_notification_absent: "Are you coming?"
+    timeout: 10

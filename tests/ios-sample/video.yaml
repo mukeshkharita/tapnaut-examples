@@ -1,0 +1,11 @@
+# The video checks on the app's moving "remote video".
+name: sample-video-ios
+app: dev.tapnaut.sampleshop
+steps:
+  - swipe: down
+  - check_moving: {id: remote_video}
+  - check_not_blank: {id: remote_video}
+  - tap: Pause video
+  - check_still: {id: remote_video}
+  - tap: Play video
+  - check_moving: {id: remote_video, seconds: 3, frames: 5, min_changes: 3}

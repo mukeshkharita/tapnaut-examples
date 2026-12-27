@@ -1,0 +1,21 @@
+# A full-screen call over the lock screen, Doze, and the lock steps.
+name: android-lock-screen
+app: dev.tapnaut.samplecalls
+grant_permissions: true            # notifications, and full-screen intents (Android 14)
+steps:
+  - tap: Ring me full screen
+  - lock: true
+  - check_locked: true
+  - check: Incoming call from Alice   # shown over the lock screen
+    timeout: 20
+  - check_locked: true
+  - tap: Accept
+  - unlock: true
+  - check_locked: false
+  - check: In call with Alice
+    timeout: 15
+  - lock: {idle: true}                # Doze
+  - wake: true
+  - check_locked: true
+  - unlock: true
+  - check: Sample Calls

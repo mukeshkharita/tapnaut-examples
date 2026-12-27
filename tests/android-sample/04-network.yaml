@@ -1,0 +1,22 @@
+# The network steps, seen by the app's online indicator.
+name: android-network
+app: dev.tapnaut.samplecalls
+steps:
+  - check: Online
+    timeout: 15
+  - network: off                    # airplane mode
+  - check: Offline
+    timeout: 20
+  - network: on
+  - check: Online
+    timeout: 30
+  - network: {wifi: off}
+  - network: {data: off}
+  - check: Offline
+    timeout: 20
+  - network: {wifi: on, data: on}
+  - check: Online
+    timeout: 30
+  - network: {delay: 300, jitter: 50, speed: edge}
+  - network: normal
+  - check: Online
