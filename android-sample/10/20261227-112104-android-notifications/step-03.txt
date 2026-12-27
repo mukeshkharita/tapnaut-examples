@@ -1,0 +1,16 @@
+[1] ScrollView id=workspace scrollable
+[2] ViewPager id=smartspace_card_pager clickable long-press
+[3] ViewGroup clickable
+[4] TextView "Sun, Dec 27" id=date clickable
+[5] TextView "Gmail" clickable long-press
+[6] TextView "Photos" clickable long-press
+[7] TextView "YouTube" clickable long-press
+[8] View desc='Home'
+[9] TextView "Phone" clickable long-press
+[10] TextView "Messages" clickable long-press
+[11] TextView "Chrome" clickable long-press
+[12] TextView "Sample Calls" desc='Sample Calls has 1 notification' clickable long-press
+[13] FrameLayout desc='Search' id=search_container_hotseat clickable long-press
+[14] ImageView desc='Google app' id=g_icon clickable
+[15] ImageView desc='Voice search' id=mic_icon clickable
+[16] ImageButton desc='Google Lens' id=lens_icon clickable

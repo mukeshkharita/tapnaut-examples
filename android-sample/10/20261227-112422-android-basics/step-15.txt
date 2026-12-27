@@ -1,0 +1,20 @@
+[1] TextView "Sample Calls"
+[2] ScrollView scrollable
+[3] Button "Sync" clickable
+[4] TextView "Not synced"
+[5] EditText desc='Search contacts' clickable long-press editable
+[6] TextView "Family" clickable long-press
+[7] TextView "Alice" clickable
+[8] TextView "Bob" clickable
+[9] TextView "Carol" clickable
+[10] TextView "Dave" clickable
+[11] TextView "Erin" clickable
+[12] TextView "Frank" clickable
+[13] TextView "Grace" clickable
+[14] TextView "Heidi" clickable
+[15] TextView "Ivan" clickable
+[16] TextView "Judy" clickable
+[17] TextView "Mallory" clickable
+[18] TextView "Niaj" clickable
+[19] TextView "Olivia" clickable
+[20] TextView "Peggy" clickable
