@@ -1,0 +1,28 @@
+[1] XCUIElementTypeOther "Maps"
+[2] XCUIElementTypeImage "Map" id=NearbyWidgetMapImage
+[3] XCUIElementTypeOther "Maps"
+[4] XCUIElementTypeOther "Calendar"
+[5] XCUIElementTypeOther "SUNDAY, DECEMBER 27" id=iconic-date-header-view
+[6] XCUIElementTypeStaticText "SUNDAY"
+[7] XCUIElementTypeStaticText "27"
+[8] XCUIElementTypeStaticText "No Events Today"
+[9] XCUIElementTypeOther "Calendar"
+[10] XCUIElementTypeIcon "Fitness" clickable
+[11] XCUIElementTypeIcon "Watch" clickable
+[12] XCUIElementTypeIcon "Contacts" clickable
+[13] XCUIElementTypeIcon "Files" clickable
+[14] XCUIElementTypeIcon "Preview" clickable
+[15] XCUIElementTypeIcon "Utilities folder" desc='2 apps' id=Utilities clickable
+[16] XCUIElementTypeIcon "Sample Shop" clickable
+[17] XCUIElementTypeIcon "WebDriverAgentRunner-Runner" clickable
+[18] XCUIElementTypeOther "Search" desc='Page 2 of 2' id=spotlight-pill
+[19] XCUIElementTypePageIndicator "Page 2 of 2" id=Page control clickable
+[20] XCUIElementTypeImage "Search" id=magnifyingglass
+[21] XCUIElementTypeStaticText "Search"
+[22] XCUIElementTypeOther "Dock"
+[23] XCUIElementTypeIcon "Safari" clickable
+[24] XCUIElementTypeIcon "Messages" clickable
+[25] XCUIElementTypeStaticText "7:57 PM"
+[26] XCUIElementTypeOther "Cellular" desc='No signal'
+[27] XCUIElementTypeOther "SSID, 3 of 3 Wi-Fi bars" id=3 of 3 Wi-Fi bars
+[28] XCUIElementTypeOther "100% battery power" desc='Not charging'

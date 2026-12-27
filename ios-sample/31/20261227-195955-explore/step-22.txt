@@ -1,0 +1,26 @@
+[1] XCUIElementTypeSearchField "test" desc='Search products' editable
+[2] XCUIElementTypeImage "Search" id=magnifyingglass
+[3] XCUIElementTypeButton "Clear text" clickable
+[4] XCUIElementTypeButton "Close" clickable
+[5] XCUIElementTypeCollectionView scrollable
+[6] XCUIElementTypeCell clickable
+[7] XCUIElementTypeStaticText "No products found"
+[8] XCUIElementTypeCell clickable
+[9] XCUIElementTypeButton "Remind me" clickable
+[10] XCUIElementTypeCell clickable
+[11] XCUIElementTypeStaticText "Video"
+[12] XCUIElementTypeCell clickable
+[13] XCUIElementTypeOther "Remote video" id=remote_video
+[14] XCUIElementTypeCell clickable
+[15] XCUIElementTypeButton "Pause video" clickable
+[16] XCUIElementTypeCell clickable
+[17] XCUIElementTypeStaticText "Backend"
+[18] XCUIElementTypeCell clickable
+[19] XCUIElementTypeButton "Sync" clickable
+[20] XCUIElementTypeCell clickable
+[21] XCUIElementTypeStaticText "Message:"
+[22] XCUIElementTypeOther "Vertical scroll bar, 2 pages" desc='0%'
+[23] XCUIElementTypeOther "Vertical scroll bar, 2 pages" desc='0%'
+[24] XCUIElementTypeButton "Emoji" clickable
+[25] XCUIElementTypeButton "Dictate" id=dictation clickable
+[26] XCUIElementTypeButton "Dictate" id=dictation clickable
