@@ -1,0 +1,23 @@
+[1] XCUIElementTypeScrollView scrollable
+[2] XCUIElementTypeOther "Sample Shop" id=card:dev.tapnaut.sampleshop:sceneID:dev.tapnaut.sampleshop-default
+[3] XCUIElementTypeScrollView scrollable
+[4] XCUIElementTypeStaticText "9:47 AM"
+[5] XCUIElementTypeOther "Cellular" desc='No signal'
+[6] XCUIElementTypeOther "SSID, 3 of 3 Wi-Fi bars" id=3 of 3 Wi-Fi bars
+[7] XCUIElementTypeOther "100% battery power" desc='Not charging'
+[8] XCUIElementTypeAlert "Enable Dictation?"
+[9] XCUIElementTypeScrollView scrollable
+[10] XCUIElementTypeStaticText "Enable Dictation?"
+[11] XCUIElementTypeStaticText "Dictation sends information like your voice input, contacts, and location to Apple to process your requests."
+[12] XCUIElementTypeOther "Vertical scroll bar, 2 pages" desc='0%'
+[13] XCUIElementTypeOther "Horizontal scroll bar, 1 page" desc='0%'
+[14] XCUIElementTypeOther "Vertical scroll bar, 2 pages" desc='0%'
+[15] XCUIElementTypeOther "Horizontal scroll bar, 1 page" desc='0%'
+[16] XCUIElementTypeScrollView scrollable
+[17] XCUIElementTypeButton "Enable Dictation" clickable
+[18] XCUIElementTypeButton "Not Now" clickable
+[19] XCUIElementTypeButton "About Siri, Dictation & Privacy…" clickable
+[20] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[21] XCUIElementTypeOther "Horizontal scroll bar, 1 page" desc='0%'
+[22] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[23] XCUIElementTypeOther "Horizontal scroll bar, 1 page" desc='0%'

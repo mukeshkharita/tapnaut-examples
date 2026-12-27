@@ -1,0 +1,156 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-27 09:48:04.912 Df SampleShop[37209:190f2] [com.apple.securityd:SecWarning] SecTaskLoadEntitlements failed error=22 cs_flags=200, pid=37209 task=SampleShop[37209]/0#-1 LF=22
+2026-12-27 09:48:04.913 Df SampleShop[37209:1911d] [com.apple.xpc:connection] [0x10ae04e10] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-12-27 09:48:04.918 Df SampleShop[37209:1911e] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.frontboard.systemappservices
+2026-12-27 09:48:04.918 Df SampleShop[37209:190f2] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-27 09:48:04.919 A  SampleShop[37209:1911d] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-27 09:48:04.919 Df SampleShop[37209:1911e] [com.apple.xpc:connection] [0x10d004600] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-27 09:48:04.941 Df SampleShop[37209:1911a] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-27 09:48:04.941 Df SampleShop[37209:1911a] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-27 09:48:04.944 Df SampleShop[37209:1911a] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x60000210e9e0>
+2026-12-27 09:48:04.946 Df SampleShop[37209:1911a] [com.apple.runningboard:connection] Initializing connection
+2026-12-27 09:48:04.948 Df SampleShop[37209:1911a] [com.apple.runningboard:process] Removing all cached process handles
+2026-12-27 09:48:04.949 Df SampleShop[37209:1911f] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-12-27 09:48:04.952 Df SampleShop[37209:1911f] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-12-27 09:48:04.952 Df SampleShop[37209:1911f] [com.apple.xpc:connection] [0x10ad04f30] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-27 09:48:04.955 A  SampleShop[37209:1911e] (RunningBoardServices) didChangeInheritances
+2026-12-27 09:48:04.957 Df SampleShop[37209:1911f] [com.apple.runningboard:connection] Handshake succeeded
+2026-12-27 09:48:04.958 Df SampleShop[37209:1911f] [com.apple.runningboard:connection] Identity resolved as app<dev.tapnaut.sampleshop((null))>
+2026-12-27 09:48:04.959 Df SampleShop[37209:1911a] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000210e9e0>
+2026-12-27 09:48:04.959 Df SampleShop[37209:1911a] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001707480>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 1682 (elapsed = 0).
+2026-12-27 09:48:04.960 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UIApplicationSceneKeyboardSettings on FBSSceneSettings
+2026-12-27 09:48:04.964 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneOcclusionSettings> on FBSSceneSettings
+2026-12-27 09:48:04.965 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneInterfaceProtectionSettings> on FBSSceneSettings
+2026-12-27 09:48:04.966 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferencesHostSettingsExtension on FBSSceneSettings
+2026-12-27 09:48:04.967 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneSafeAreaSettingsExtension on FBSSceneSettings
+2026-12-27 09:48:04.978 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferenceClientSettingsExtension on FBSSceneClientSettings
+2026-12-27 09:48:04.981 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UIHomeAffordanceHostSceneSettings> on FBSSceneSettings
+2026-12-27 09:48:04.983 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISystemShellSceneHostingEnvironmentSettings on FBSSceneSettings
+2026-12-27 09:48:04.985 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneRenderingEnvironmentSettings on FBSSceneSettings
+2026-12-27 09:48:04.988 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneRenderingEnvironmentClientSettings> on FBSSceneClientSettings
+2026-12-27 09:48:04.989 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneTransitioningHostSettings> on FBSSceneSettings
+2026-12-27 09:48:04.990 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneFocusSystemSettings> on FBSSceneSettings
+2026-12-27 09:48:04.991 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationSettingsExtension on FBSSceneSettings
+2026-12-27 09:48:04.991 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationClientSettingsExtension on FBSSceneClientSettings
+2026-12-27 09:48:04.992 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneWindowingControlClientSettings on FBSSceneClientSettings
+2026-12-27 09:48:04.993 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingContentSizePreferenceClientSettings> on FBSSceneClientSettings
+2026-12-27 09:48:04.993 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneHostingTraitCollectionPropagationSettings on FBSSceneSettings
+2026-12-27 09:48:04.995 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationSettings> on FBSSceneSettings
+2026-12-27 09:48:04.996 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationClientSettings> on FBSSceneClientSettings
+2026-12-27 09:48:04.996 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingEventDeferringSettings> on FBSSceneSettings
+2026-12-27 09:48:04.998 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneSettings
+2026-12-27 09:48:04.998 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneClientSettings
+2026-12-27 09:48:04.998 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingViewControllerPreferencePropagationClientSettings> on FBSSceneClientSettings
+2026-12-27 09:48:04.999 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneZoomTransitionSettings> on FBSSceneSettings
+2026-12-27 09:48:05.029 Df SampleShop[37209:190f2] [com.apple.UIKit:Application] Deactivation reason added: 10; deactivation reasons: 0 -> 1024; animating application lifecycle event: 0
+2026-12-27 09:48:05.033 Df SampleShop[37209:190f2] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.open
+2026-12-27 09:48:05.039 Df SampleShop[37209:190f2] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.workspace-service
+2026-12-27 09:48:05.042 Df SampleShop[37209:190f2] [com.apple.FrontBoard:Common] FBSWorkspace registering source: com.apple.frontboard.systemappservices
+2026-12-27 09:48:05.045 Df SampleShop[37209:190f2] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <BSServiceConnectionEndpoint: 0x600000214060; target: com.apple.frontboard.systemappservices; service: com.apple.frontboard.workspace-service>
+2026-12-27 09:48:05.045 Df SampleShop[37209:190f2] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x60000300c5a0 com.apple.frontboard.systemappservices> attempting immediate handshake from activate
+2026-12-27 09:48:05.054 Df SampleShop[37209:190f2] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x60000300c5a0 com.apple.frontboard.systemappservices> sent handshake
+2026-12-27 09:48:05.057 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+2026-12-27 09:48:05.059 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+2026-12-27 09:48:05.067 Df SampleShop[37209:190f2] [com.apple.runningboard:general] Added observer for process assertions expiration warning: <_RBSExpirationWarningClient: 0x600000201e60>
+2026-12-27 09:48:05.071 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneSettings setting counterpart class: UIApplicationSceneSettings
+2026-12-27 09:48:05.072 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneClientSettings setting counterpart class: UIApplicationSceneClientSettings
+2026-12-27 09:48:05.072 Df SampleShop[37209:1911a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+2026-12-27 09:48:05.080 Df SampleShop[37209:190f2] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x10ad101c0> for initial
+2026-12-27 09:48:05.080 Df SampleShop[37209:190f2] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x10ad101c0> for CADisplay KVO
+2026-12-27 09:48:05.083 Df SampleShop[37209:190f2] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 1, category name = (null)
+2026-12-27 09:48:05.084 Df SampleShop[37209:190f2] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 0, category name = (null)
+2026-12-27 09:48:05.096 Df SampleShop[37209:190f2] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-12-27 09:48:05.097 Df SampleShop[37209:190f2] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-27 09:48:05.097 Df SampleShop[37209:190f2] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-27 09:48:05.098 Df SampleShop[37209:190f2] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-27 09:48:05.099 Df SampleShop[37209:190f2] [com.apple.UIKit:Application] Deactivation reason added: 11; deactivation reasons: 1024 -> 3072; animating application lifecycle event: 0
+2026-12-27 09:48:05.104 Df SampleShop[37209:190f2] [com.apple.UIKit:Application] Deactivation reason removed: 10; deactivation reasons: 3072 -> 2048; animating application lifecycle event: 0
+2026-12-27 09:48:05.106 Df SampleShop[37209:190f2] [com.apple.UIKit:EventBus] Event Timing Profile for Touch: not found, path="/System/Library/EventTimingProfiles/Sim.Touch.plist"
+2026-12-27 09:48:05.106 Df SampleShop[37209:190f2] [com.apple.UIKit:EventBus] Event Timing Profile for Pencil: not found, path="/System/Library/EventTimingProfiles/Sim.Pencil.plist"
+2026-12-27 09:48:05.106 Df SampleShop[37209:190f2] [com.apple.UIKit:UpdateScheduler] Selected display: name=LCD (PurpleMain), id=1
+2026-12-27 09:48:05.124 Df SampleShop[37209:190f2] [com.apple.xpc:connection] [0x10d007bd0] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-27 09:48:05.275 Df SampleShop[37209:190f2] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
+2026-12-27 09:48:05.276 Df SampleShop[37209:190f2] [com.apple.xpc:connection] [0x10ad04ac0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-27 09:48:05.278 Df SampleShop[37209:1911e] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
+2026-12-27 09:48:05.288 Df SampleShop[37209:190f2] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Persistent SceneSession Map Update, expirationHandler: <__NSGlobalBlock__: 0x7ff840854ae0>
+2026-12-27 09:48:05.288 Df SampleShop[37209:190f2] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x60000210e9e0>
+2026-12-27 09:48:05.288 Df SampleShop[37209:190f2] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000210e9e0>
+2026-12-27 09:48:05.288 Df SampleShop[37209:190f2] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001704b00>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 1682 (elapsed = 0).
+2026-12-27 09:48:05.289 Df SampleShop[37209:190f2] [com.apple.UIKit:Application] Deactivation reason added: 5; deactivation reasons: 2048 -> 2080; animating application lifecycle event: 1
+2026-12-27 09:48:05.289 Df SampleShop[37209:190f2] [com.apple.UIKit:Application] Deactivation reason added: 13; deactivation reasons: 2080 -> 10272; animating application lifecycle event: 1
+2026-12-27 09:48:05.290 Df SampleShop[37209:190f2] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <UIWindowScene: 0x10d00c770> (C2E0FF10-B1FC-4027-AE22-9FB1D94EBD6D)
+2026-12-27 09:48:05.292 Df SampleShop[37209:190f2] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10d00c770> (C2E0FF10-B1FC-4027-AE22-9FB1D94EBD6D)
+2026-12-27 09:48:05.292 Df SampleShop[37209:190f2] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x6000029110a0>; with scene: <UIWindowScene: 0x10d00c770>
+2026-12-27 09:48:05.292 Df SampleShop[37209:190f2] [com.apple.BacklightServices:scenes] 0x600000c140f0 setDelegate:<0x600000c14240 _UIBacklightEnvironment> hasDelegate:YES for environment:sceneID:dev.tapnaut.sampleshop-default
+2026-12-27 09:48:05.293 Df SampleShop[37209:190f2] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10d00c770> (C2E0FF10-B1FC-4027-AE22-9FB1D94EBD6D)
+2026-12-27 09:48:05.293 Df SampleShop[37209:190f2] [com.apple.UIKit:EventDeferring] [0x6000029111f0] Initialized with scene: <UIWindowScene: 0x10d00c770>; behavior: <_UIEventDeferringBehavior_iOS: 0x600000224420>; availableForProcess: 1, systemShellManagesKeyboardFocus: 1
+2026-12-27 09:48:05.295 Df SampleShop[37209:190f2] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x600002612760; process scope; status: none> was:none
+2026-12-27 09:48:05.296 Df SampleShop[37209:1911a] [com.apple.BackBoard:EventDelivery] BKSHIDEventObserver - connection activation
+2026-12-27 09:48:05.297 Df SampleShop[37209:190f2] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to LastOneWins
+2026-12-27 09:48:05.298 Df SampleShop[37209:190f2] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10d00c770> (C2E0FF10-B1FC-4027-AE22-9FB1D94EBD6D)
+2026-12-27 09:48:05.300 Df SampleShop[37209:190f2] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10d00c770> (C2E0FF10-B1FC-4027-AE22-9FB1D94EBD6D)
+2026-12-27 09:48:05.303 Df SampleShop[37209:190f2] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10d00c770> (C2E0FF10-B1FC-4027-AE22-9FB1D94EBD6D)
+2026-12-27 09:48:05.451 Df SampleShop[37209:190f2] [com.apple.UIKit:Orientation] <UIWindowScene: 0x10d00c770> (C2E0FF10-B1FC-4027-AE22-9FB1D94EBD6D) Scene updated orientation preferences: none -> ( Pu Ll Lr )
+2026-12-27 09:48:05.455 Df SampleShop[37209:190f2] [com.apple.UIKit:KeyWindow] Key window API is scene-level: YES
+2026-12-27 09:48:05.456 Df SampleShop[37209:190f2] [com.apple.UIKit:KeyWindow] UIWindowScene: 0x10d00c770: Window became key in scene: UIWindow: 0x10ae0e0b0; contextId: 0x35493553: reason: UIWindowScene: 0x10d00c770: Window requested to become key in scene: 0x10ae0e0b0
+2026-12-27 09:48:05.456 Df SampleShop[37209:190f2] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x10d00c770; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x10ae0e0b0; reason: UIWindowScene: 0x10d00c770: Window requested to become key in scene: 0x10ae0e0b0
+2026-12-27 09:48:05.456 Df SampleShop[37209:190f2] [com.apple.UIKit:KeyWindow] Window did become application key: UIWindow: 0x10ae0e0b0; contextId: 0x35493553; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Adev.tapnaut.sampleshop-default
+2026-12-27 09:48:05.456 Df SampleShop[37209:190f2] [com.apple.UIKit:EventDeferring] [0x6000029111f0] Begin local event deferring requested for token: 0x600002604480; environments: 1; reason: UIWindowScene: 0x10d00c770: Begin event deferring in keyboardFocus for window: 0x10ae0e0b0
+2026-12-27 09:48:05.460 Df SampleShop[37209:190f2] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10d00c770> (C2E0FF10-B1FC-4027-AE22-9FB1D94EBD6D)
+2026-12-27 09:48:05.462 Df SampleShop[37209:190f2] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:dev.tapnaut.sampleshop-default  persistentID: C2E0FF10-B1FC-4027-AE22-9FB1D94EBD6D
+2026-12-27 09:48:05.462 Df SampleShop[37209:190f2] [com.apple.UIKit:Application] Ignoring already applied deactivation reason: 13; deactivation reasons: 10272
+2026-12-27 09:48:05.462 Df SampleShop[37209:190f2] [com.apple.UIKit:Application] Ignoring already applied deactivation reason: 5; deactivation reasons: 10272
+2026-12-27 09:48:05.462 Df SampleShop[37209:190f2] [com.apple.UIKit:Application] Ignoring already applied deactivation reason: 13; deactivation reasons: 10272
+2026-12-27 09:48:05.462 Df SampleShop[37209:190f2] [com.apple.UIKit:Application] Deactivation reason added: 12; deactivation reasons: 10272 -> 14368; animating application lifecycle event: 1
+2026-12-27 09:48:05.463 Df SampleShop[37209:190f2] [com.apple.UIKit:Application] Deactivation reason removed: 11; deactivation reasons: 14368 -> 12320; animating application lifecycle event: 1
+2026-12-27 09:48:05.463 Df SampleShop[37209:190f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneIntelligenceSupportSettings> on FBSSceneSettings
+2026-12-27 09:48:05.464 Df SampleShop[37209:1911e] [com.apple.UIIntelligenceSupport:xpc] establishing connection to agent
+2026-12-27 09:48:05.464 Df SampleShop[37209:1911e] [com.apple.xpc:session] [0x600002116080] Session created.
+2026-12-27 09:48:05.465 Df SampleShop[37209:1911e] [com.apple.xpc:session] [0x600002116080] Session created from connection [0x10ab0f330]
+2026-12-27 09:48:05.465 Df SampleShop[37209:1911e] [com.apple.xpc:connection] [0x10ab0f330] activating connection: mach=true listener=false peer=false name=com.apple.uiintelligencesupport.agent
+2026-12-27 09:48:05.465 Df SampleShop[37209:1911e] [com.apple.xpc:session] [0x600002116080] Session activated
+2026-12-27 09:48:05.466 Df SampleShop[37209:190f2] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10d00c770> (C2E0FF10-B1FC-4027-AE22-9FB1D94EBD6D)
+2026-12-27 09:48:05.477 A  SampleShop[37209:190f2] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-27 09:48:05.550 Df SampleShop[37209:1911d] [com.apple.xpc:connection] [0x10ad11a90] activating connection: mach=true listener=false peer=false name=com.apple.fontservicesd
+2026-12-27 09:48:05.553 Df SampleShop[37209:1911d] [com.apple.securityd:SecWarning] SecTaskLoadEntitlements failed error=22 cs_flags=200, pid=37209 task=SampleShop[37209]/0#-1 LF=22
+2026-12-27 09:48:05.757 Df SampleShop[37209:190f2] [PrototypeTools:domain] Not observing PTDefaults on customer install.
+2026-12-27 09:48:05.798 Df SampleShop[37209:1911a] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
+2026-12-27 09:48:05.798 Df SampleShop[37209:1911a] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x600001704b00>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 1682 (elapsed = 0), _expireHandler: <__NSGlobalBlock__: 0x7ff840854ae0>
+2026-12-27 09:48:05.798 Df SampleShop[37209:1911a] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000210e9e0> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x600001704b00>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 1682 (elapsed = 0))
+2026-12-27 09:48:05.874 Df SampleShop[37209:1911e] [com.apple.calls.callkit:Default] Call host has no calls
+2026-12-27 09:48:05.962 Df SampleShop[37209:1911a] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 1
+2026-12-27 09:48:05.962 Df SampleShop[37209:1911a] [com.apple.UIKit:BackgroundTask] Ending task with identifier 1 and description: <_UIBackgroundTaskInfo: 0x600001707480>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 1682 (elapsed = 1), _expireHandler: (null)
+2026-12-27 09:48:05.963 Df SampleShop[37209:1911a] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000210e9e0> (used by background task with identifier 1: <_UIBackgroundTaskInfo: 0x600001707480>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 1682 (elapsed = 1))
+2026-12-27 09:48:05.963 Df SampleShop[37209:1911a] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x60000210e9e0> for task identifier: 1
+2026-12-27 09:48:06.191 A  SampleShop[37209:1911e] (RunningBoardServices) didChangeInheritances
+2026-12-27 09:48:06.560 Df SampleShop[37209:190f2] [com.apple.xpc:connection] [0x10d02e270] activating connection: mach=true listener=false peer=false name=com.apple.IOSurface.Remote
+2026-12-27 09:48:06.579 A  SampleShop[37209:1911e] (RunningBoardServices) didChangeInheritances
+2026-12-27 09:48:06.583 Df SampleShop[37209:1911a] [com.apple.CoreAnalytics:client] No XPC connection in Simulator
+2026-12-27 09:48:06.584 E  SampleShop[37209:1911a] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-27 09:48:06.584 Df SampleShop[37209:190f2] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:1 [32AF91D1-445E-47E3-82FE-E0F1F7D63DA4] (reporting strategy default)>
+2026-12-27 09:48:06.584 Df SampleShop[37209:190f2] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:2 [016E186A-E91F-40D5-B3A2-AA0C9185FF70] (reporting strategy default)>
+2026-12-27 09:48:06.584 Df SampleShop[37209:190f2] [com.apple.network:activity] Set activity <nw_activity 50:1 [32AF91D1-445E-47E3-82FE-E0F1F7D63DA4] (reporting strategy default)> as the global parent
+2026-12-27 09:48:06.594 A  SampleShop[37209:1911a] (RunningBoardServices) didChangeInheritances
+2026-12-27 09:48:06.600 Df SampleShop[37209:190f2] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-12-27 09:48:06.612 Df SampleShop[37209:190f2] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:dev.tapnaut.sampleshop-default  persistentID: C2E0FF10-B1FC-4027-AE22-9FB1D94EBD6D
+2026-12-27 09:48:06.615 Df SampleShop[37209:190f2] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10d00c770> (C2E0FF10-B1FC-4027-AE22-9FB1D94EBD6D)
+2026-12-27 09:48:06.643 Df SampleShop[37209:190f2] [com.apple.Accessibility:AXCommon] Read Per-App on Init: Smart invert = (null)
+2026-12-27 09:48:06.651 Df SampleShop[37209:190f2] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:dev.tapnaut.sampleshop-default  persistentID: C2E0FF10-B1FC-4027-AE22-9FB1D94EBD6D
+2026-12-27 09:48:06.652 Df SampleShop[37209:190f2] [com.apple.UIKit:Application] Ignoring already applied deactivation reason: 13; deactivation reasons: 12320
+2026-12-27 09:48:06.653 Df SampleShop[37209:190f2] [com.apple.UIKit:Application] Deactivation reason removed: 5; deactivation reasons: 12320 -> 12288; animating application lifecycle event: 0
+2026-12-27 09:48:06.672 Df SampleShop[37209:190f2] [com.apple.KeyboardArbiter:Client] startConnection
+2026-12-27 09:48:06.673 Df SampleShop[37209:190f2] [com.apple.xpc:connection] [0x10ab3c000] activating connection: mach=true listener=false peer=false name=com.apple.UIKit.KeyboardManagement.hosted
+2026-12-27 09:48:06.692 Df SampleShop[37209:190f2] [com.apple.runningboard:connection] Creating side-channel connection to com.apple.runningboard
+2026-12-27 09:48:06.692 Df SampleShop[37209:190f2] [com.apple.xpc:connection] [0x10ae26a00] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-27 09:48:06.699 Df SampleShop[37209:190f2] [com.apple.runningboard:process] Hit the server for a process handle 172b739300009159 that resolved to: [app<dev.tapnaut.sampleshop((null))>:37209]
+2026-12-27 09:48:06.704 A  SampleShop[37209:19125] (RunningBoardServices) didChangeInheritances
+2026-12-27 09:48:06.730 Df SampleShop[37209:190f2] [com.apple.KeyboardArbiter:Client] handleKeyboardChange: set currentKeyboard:N (wasKeyboard:N)
+2026-12-27 09:48:06.744 Df SampleShop[37209:190f2] [com.apple.UIKit:KeyboardArbiterClientLog] isWritingToolsHandlingKeyboardTracking:Y (WT ready:Y, Arbiter ready:Y)
+2026-12-27 09:48:06.788 Df SampleShop[37209:190f2] [com.apple.network:activity] <nw_activity 50:1 [32AF91D1-445E-47E3-82FE-E0F1F7D63DA4] (global parent) (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 3057ms
+2026-12-27 09:48:06.788 Df SampleShop[37209:190f2] [com.apple.network:activity] <nw_activity 50:2 [016E186A-E91F-40D5-B3A2-AA0C9185FF70] (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 3057ms
+2026-12-27 09:48:06.788 Df SampleShop[37209:190f2] [com.apple.network:activity] Unsetting the global parent activity <nw_activity 50:1 [32AF91D1-445E-47E3-82FE-E0F1F7D63DA4] (global parent) (reporting strategy default) complete (reason success)>
+2026-12-27 09:48:06.788 Df SampleShop[37209:190f2] [com.apple.network:activity] Unset the global parent activity
+2026-12-27 09:48:06.788 E  SampleShop[37209:1911a] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+2026-12-27 09:48:26.968 Df SampleShop[37209:1911f] [com.apple.launchservices:db] NotifyToken::RegisterDispatch(com.apple.LaunchServices.database) fired for session key LSSessionKey(system: 0 uid: 501)
+2026-12-27 09:48:32.358 A  SampleShop[37209:1911f] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-27 09:48:38.891 Df SampleShop[37209:190f2] [com.apple.BackBoard:Display] [FBSDisplaySource 1-1] silently connecting raw configuration: <FBSDisplayConfiguration: 0x600003d540f0; Main; mode: "420x912@3x 60Hz p3 SDR">

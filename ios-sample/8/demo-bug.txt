@@ -1,0 +1,14 @@
+Running the demo on the Sample Shop app on an iPhone simulator, which has a planted cart-total bug.
+Scripted steps, no AI (no ANTHROPIC_API_KEY set; set one, or pass --ai, to watch the AI agent do it from a plain-language goal).
+
+▶ demo-checkout-steps on ios:9EC8EA8F-DDE0-4B8E-B8D5-60C8B5D89448
+  ✓  1. Waiting for id=product_card (step 1)
+  ✗  7. Step 1: Tap id=product_card: target not found (Step 1: Tap id=product_card: id=product_card did not appear within 30 s)
+
+FAILED  demo-checkout-steps: Step 1: Tap id=product_card: id=product_card did not appear within 30 s
+        mode: steps, 0 replayed / 0 AI steps
+        report: runs/demo-bug/20261227-094928-demo-checkout-steps/report.html
+
+0/1 passed
+
+That failure is the planted bug: the cart total leaves out shipping. Tapnaut caught it.

@@ -1,0 +1,14 @@
+[1] XCUIElementTypeSearchField "Search products" editable
+[2] XCUIElementTypeImage "Search" id=magnifyingglass
+[3] XCUIElementTypeButton "Close" clickable
+[4] XCUIElementTypeCollectionView scrollable
+[5] XCUIElementTypeCell clickable
+[6] XCUIElementTypeButton "Classic tee, Organic cotton · $24.00" id=product_card clickable
+[7] XCUIElementTypeStaticText "Classic tee"
+[8] XCUIElementTypeStaticText "Organic cotton · $24.00"
+[9] XCUIElementTypeCell clickable
+[10] XCUIElementTypeButton "Remind me" clickable
+[11] XCUIElementTypeCell clickable
+[12] XCUIElementTypeStaticText "Opened from the notification: Reminder"
+[13] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'
+[14] XCUIElementTypeOther "Vertical scroll bar, 1 page" desc='0%'

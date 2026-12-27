@@ -1,0 +1,12 @@
+[1] XCUIElementTypeCollectionView scrollable
+[2] XCUIElementTypeCell clickable
+[3] XCUIElementTypeButton "Classic tee, Organic cotton · $24.00" id=product_card clickable
+[4] XCUIElementTypeStaticText "Classic tee"
+[5] XCUIElementTypeStaticText "Organic cotton · $24.00"
+[6] XCUIElementTypeCell clickable
+[7] XCUIElementTypeButton "Remind me" clickable
+[8] XCUIElementTypeOther "Cart" id=cart
+[9] XCUIElementTypeButton "Cart" id=cart clickable
+[10] XCUIElementTypeStaticText "Sample Shop"
+[11] XCUIElementTypeSearchField "Search products" editable
+[12] XCUIElementTypeImage "Search" id=magnifyingglass
