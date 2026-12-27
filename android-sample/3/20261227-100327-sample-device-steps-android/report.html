@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sample-device-steps-android: failed</title>
+<style>
+body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#121212;background:#fff}
+main{max-width:1100px;margin:0 auto;padding:24px 16px}
+.s{display:inline-block;color:#fff;background:#e3120b;padding:2px 10px;border-radius:4px;font-weight:600}
+h1{margin:.3em 0} .meta{color:#4d5a61}
+table{border-collapse:collapse;width:100%;margin:12px 0} td,th{border-bottom:1px solid #dde5e9;padding:6px;text-align:left;vertical-align:top}
+.passed{color:#1f7a4d;font-weight:600} .failed{color:#e3120b;font-weight:600}
+ol{list-style:none;padding:0} li{display:flex;gap:16px;justify-content:space-between;border-top:1px solid #dde5e9;padding:12px 0}
+li.failed b{color:#e3120b} li p{margin:4px 0} .d{font-weight:600} .m{color:#6b777d;font-size:13px}
+li img{width:160px;border:1px solid #dde5e9;border-radius:8px} .fr img{width:72px;margin-right:4px;border-radius:4px} video{max-width:320px;margin:12px 0}
+pre{background:#f3f6f8;padding:12px;overflow-x:auto;font-size:13px} .scroll{overflow-x:auto}
+</style></head><body><main>
+<span class="s">FAILED</span>
+<h1>sample-device-steps-android</h1>
+<p>Expectation failed: The notification &quot;Alice is calling&quot; shows (the app has no notifications showing: on Android 13+ it needs the notification permission (grant_permissions: true), and Do Not Disturb hides them)</p>
+<p class="meta">dev.tapnaut.samplecalls on android:emulator-5554 · started 2026-12-27 10:03:27 · 36.7s · 4 steps ·
+0 model requests, 0 input and 0 output tokens</p>
+<p class="meta">Mode: scripted steps, no AI used</p>
+<p class="meta">emulator-5554 · sample-calls.apk · version 1.0 (1) · sha256 0ba072ec1911</p>
+
+
+
+
+
+<video controls src="run.mp4"></video><p>The video above is the last part. Whole recording: <a href="run-part1.mp4">part 1</a> <a href="run-part2.mp4">part 2</a></p>
+<h2>Expectations</h2>
+<div class="scroll"><table><tr><th>#</th><th>Expectation</th><th>Result</th><th>Expected</th><th>Screen showed</th></tr><tr><td>0</td><td>The screen shows &quot;No calls&quot;</td><td class="passed">passed</td><td>No calls</td><td>No calls</td></tr><tr><td>1</td><td>The notification &quot;Alice is calling&quot; shows</td><td class="failed">failed</td><td>Check the notification &quot;Alice is calling&quot; shows</td><td>the app has no notifications showing: on Android 13+ it needs the notification permission (grant_permissions: true), and Do Not Disturb hides them</td></tr><tr><td>2</td><td>The screen shows &quot;In call with Alice&quot;</td><td class="not-checked">not checked</td><td></td><td></td></tr><tr><td>3</td><td>The app&#x27;s log has a line matching &quot;state: In call with Alice&quot; (tag SampleCalls)</td><td class="not-checked">not checked</td><td></td><td></td></tr><tr><td>4</td><td>The phone is locked</td><td class="not-checked">not checked</td><td></td><td></td></tr><tr><td>5</td><td>The notification &quot;Are you coming?&quot; shows</td><td class="not-checked">not checked</td><td></td><td></td></tr><tr><td>6</td><td>The app&#x27;s log has a line matching &quot;reply=On my way&quot; (tag SampleCalls)</td><td class="not-checked">not checked</td><td></td><td></td></tr><tr><td>7</td><td>The notification &quot;Replied: On my way&quot; shows</td><td class="not-checked">not checked</td><td></td><td></td></tr><tr><td>8</td><td>The phone is unlocked</td><td class="not-checked">not checked</td><td></td><td></td></tr><tr><td>9</td><td>The screen shows &quot;Renaming Family&quot;</td><td class="not-checked">not checked</td><td></td><td></td></tr><tr><td>10</td><td>The screen shows &quot;No calls&quot;</td><td class="not-checked">not checked</td><td></td><td></td></tr><tr><td>11</td><td>The screen shows &quot;Sample Calls&quot;</td><td class="not-checked">not checked</td><td></td><td></td></tr><tr><td>12</td><td>The app&#x27;s log has no line matching &quot;FATAL EXCEPTION&quot;</td><td class="not-checked">not checked</td><td></td><td></td></tr></table></div>
+<p>Device log: <a href="logcat.txt">logcat.txt</a></p>
+<h2>Steps</h2>
+<ol><li class="ok"><div><b>✓ 1. Step 1: Check the screen shows &quot;No calls&quot;</b><p>Found [3] TextView &quot;No calls&quot;.</p><p class="d">expected &#x27;No calls&#x27;, found &#x27;No calls&#x27;</p><p class="m">[3] TextView &quot;No calls&quot;</p><p class="m">0.48s · check</p></div><img src="step-01.jpg" alt="Screen before step 1"></li><li class="ok"><div><b>✓ 2. Step 2: Tap &quot;Ring me&quot;</b><p>Found [4] Button &quot;Ring me&quot; clickable.</p><p class="m">[4] Button &quot;Ring me&quot; clickable</p><p class="m">0.42s · tap</p></div><img src="step-02.jpg" alt="Screen before step 2"></li><li class="ok"><div><b>✓ 3. Step 3: Press Home</b><p>Step 3: Press Home</p><p class="m">0.23s · device</p></div><img src="step-03.jpg" alt="Screen before step 3"></li><li class="failed"><div><b>✗ 4. Step 4: Check the notification &quot;Alice is calling&quot; shows</b><p>Step 4: Check the notification &quot;Alice is calling&quot; shows</p><p class="d">the app has no notifications showing: on Android 13+ it needs the notification permission (grant_permissions: true), and Do Not Disturb hides them</p><p class="m">21.56s · check</p></div><img src="step-04.jpg" alt="Screen before step 4"></li></ol>
+</main></body></html>
