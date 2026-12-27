@@ -1,0 +1,19 @@
+[1] TextView "Sample Calls"
+[2] ScrollView scrollable
+[3] EditText desc='Search contacts' clickable long-press editable
+[4] TextView "Family" clickable long-press
+[5] TextView "Alice" clickable
+[6] TextView "Bob" clickable
+[7] TextView "Carol" clickable
+[8] TextView "Dave" clickable
+[9] TextView "Erin" clickable
+[10] TextView "Frank" clickable
+[11] TextView "Grace" clickable
+[12] TextView "Heidi" clickable
+[13] TextView "Ivan" clickable
+[14] TextView "Judy" clickable
+[15] TextView "Mallory" clickable
+[16] TextView "Niaj" clickable
+[17] TextView "Olivia" clickable
+[18] TextView "Peggy" clickable
+[19] TextView "Rupert" clickable
