@@ -1,0 +1,39 @@
+# Tapnaut's device steps on an iPhone simulator: notifications (a local one, and a push sent with
+# simctl), the app in the background and its process ended, the lock screen, and a long press.
+name: sample-device-steps-ios
+app: dev.tapnaut.sampleshop
+dismiss: [Allow]
+steps:
+  - tap: Remind me
+    timeout: 30
+  - tap: Allow                                # the notification permission prompt
+    optional: true
+    timeout: 10
+  - home: true
+  - notification: {check: Your tee is waiting in the cart}
+    timeout: 30
+  - notification: {open: Your tee is waiting in the cart}
+    timeout: 20
+  - check: "Opened from the notification: Reminder"
+    timeout: 15
+  - push: {payload: {aps: {alert: {title: Order shipped, body: Your tee is on its way}}}}
+  - notification: {check: Order shipped}
+    timeout: 30
+  - check_log_absent: {text: Terminating app due to uncaught exception}
+  - lock: true
+  - check_locked: true
+  - unlock: true
+  - check_locked: false
+  - launch_app: true
+  - tap: Classic tee
+    timeout: 15
+  - tap: M
+  - tap: Add to cart
+  - tap: {id: cart}
+  - long_press: Classic tee · M
+  - tap: Remove
+  - check: Your cart is empty
+  - kill_app: true
+  - launch_app: true
+  - check: Sample Shop
+    timeout: 20
