@@ -1,0 +1,10 @@
+[1] XCUIElementTypeCollectionView "COLLECTIONS Wallpaper" id=posterboard-posteruuid-EAAF177A-D886-48A8-9BB5-7EA3209E9CC4 scrollable
+[2] XCUIElementTypeCell "Add New Lock Screen Wallpaper" id=posterboard-affordance-cell-add-button clickable
+[3] XCUIElementTypeCell "COLLECTIONS Wallpaper" id=posterboard-posteruuid-EAAF177A-D886-48A8-9BB5-7EA3209E9CC4 clickable
+[4] XCUIElementTypeButton "Focus" id=posterboard-focus-configuration-button clickable
+[5] XCUIElementTypeStaticText "Focus"
+[6] XCUIElementTypeOther "Vertical scroll bar, 2 pages" desc='0%'
+[7] XCUIElementTypePageIndicator "page 1 of 2" id=posterboard-page-control clickable
+[8] XCUIElementTypeButton "Customize" id=posterboard-customize-button clickable
+[9] XCUIElementTypeStaticText "Customize"
+[10] XCUIElementTypeButton "add" id=posterboard-add-button clickable
