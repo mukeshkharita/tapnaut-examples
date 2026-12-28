@@ -1,0 +1,5 @@
+[1] ListView id=overview_panel scrollable
+[2] Button "Clear all" id=clear_all clickable
+[3] FrameLayout desc='Sample Calls' clickable
+[4] View id=icon clickable long-press
+[5] View desc='Home'
