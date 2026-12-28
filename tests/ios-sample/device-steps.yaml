@@ -1,6 +1,6 @@
 # Tapnaut's device steps on an iPhone simulator: notifications (a local one, and a push sent with
-# Reports, videos included: the run's Actions artifact.
 # simctl), the app in the background and its process ended, the lock screen, and a long press.
+# Reports, videos included: the run's Actions artifact.
 name: sample-device-steps-ios
 app: dev.tapnaut.sampleshop
 dismiss: [Allow]
