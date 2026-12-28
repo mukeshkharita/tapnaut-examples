@@ -1,0 +1,9 @@
+[1] h1 "Sample Calls web"
+[2] p "Ready" id=status
+[3] input "Bob" desc='Your name' id=name editable focused
+[4] input desc='Message' id=message editable
+[5] button "Send" id=send clickable
+[6] p "No messages" id=latest
+[7] button "Call Alice" id=call clickable
+[8] button clickable
+[9] button "Clear chat" id=clear clickable
