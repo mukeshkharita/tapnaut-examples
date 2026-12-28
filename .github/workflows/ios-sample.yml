@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false   # runs take half an hour: a newer one waits instead of cancelling
 # GitHub sometimes has no Intel macOS runner free ("The job was not acquired by Runner of type
 # hosted"): the job is then cancelled without running anything. Re-run it from the Actions tab;
-# the arm64 pool has the same queues at busy times (December 2026: often midday and evening UTC).
+# the arm64 pool has the same queues at busy times (December 2026: often midday and evening UTC); re-run it later.
 
 jobs:
   test:
