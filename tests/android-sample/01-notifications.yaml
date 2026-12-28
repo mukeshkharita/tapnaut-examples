@@ -1,4 +1,5 @@
 # Notifications through Tapnaut's helper: a call (Answer), a message (inline reply), and gone.
+# Reports, videos included: the run's Actions artifact.
 name: android-notifications
 app: dev.tapnaut.samplecalls
 grant_permissions: true
