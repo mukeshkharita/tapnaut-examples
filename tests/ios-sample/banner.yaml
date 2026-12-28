@@ -1,5 +1,6 @@
 # A notification banner over the running app, read and opened without opening Notification Center.
-# (iOS 26 names SpringBoard " "; Tapnaut reads it through WebDriverAgent's session, as the app is in front.)
+# (iOS 26 names SpringBoard " "; Tapnaut reads it through WebDriverAgent's session, as the app is in
+# front, and opens the notification from Notification Center, where it stays after the banner goes.)
 name: sample-banner-ios
 app: dev.tapnaut.sampleshop
 steps:
