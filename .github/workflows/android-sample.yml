@@ -2,7 +2,8 @@ name: Android · Sample Calls
 
 # Tapnaut's device steps (notifications, lock screen, long press, app lifecycle, network, log
 # checks) on an Android emulator, with the small Sample Calls app built from android/sample-calls.
-# Tapnaut and its on-device helper are built from the source package in ci/.
+# Tapnaut and its on-device helper are built from the source package in ci/. Reports: the run's
+# Actions artifact (30 days).
 on:
   push:
     branches: [main]
@@ -72,38 +73,10 @@ jobs:
           name: android-sample-reports-${{ github.run_number }}
           path: runs/
           if-no-files-found: warn
-
-      - name: Keep the reports for the publish job
-        if: always()
-        run: echo "done"
+          retention-days: 30
 
       - name: Result
         if: always()
         run: |
           echo "Tapnaut exit code: ${TAPNAUT_EXIT:-unknown}"
           [ "${TAPNAUT_EXIT:-1}" = "0" ]
-
-  publish:
-    needs: test
-    if: always()
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write   # the reports branch
-    steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
-      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
-        with:
-          name: android-sample-reports-${{ github.run_number }}
-          path: runs
-        continue-on-error: true
-      - name: Publish to the reports branch
-        run: |
-          set -euo pipefail
-          [ -d runs ] || { echo "No reports."; exit 0; }
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git fetch --depth=1 origin reports && git worktree add -B reports /tmp/pub FETCH_HEAD
-          DEST="/tmp/pub/android-sample/${{ github.run_number }}"
-          mkdir -p "$DEST" && cp -r runs/. "$DEST/"
-          cd /tmp/pub && git add -A && git commit -qm "Android sample reports, run ${{ github.run_number }}" && git push -q origin reports
-

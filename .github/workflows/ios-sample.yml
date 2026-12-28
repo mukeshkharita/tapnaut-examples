@@ -2,7 +2,7 @@ name: iOS · Sample Shop
 
 # Builds the small Sample Shop iOS app (ios/sample-shop) and tests it with Tapnaut on a GitHub
 # macOS runner (free for public repositories): scripted tests and a crawler exploration. A few
-# minutes per run, so it runs on every change. Reports: reports branch, ios-sample/<run number>/.
+# minutes per run, so it runs on every change. Reports: the run's Actions artifact (30 days).
 on:
   workflow_dispatch:
   push:
@@ -66,38 +66,4 @@ jobs:
           name: ios-sample-reports
           path: runs/
           if-no-files-found: warn
-
-  publish:
-    needs: test
-    if: always()
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write   # push the reports branch
-    steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
-      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
-        with:
-          name: ios-sample-reports
-          path: /tmp/runs
-        continue-on-error: true
-      - name: Publish to the reports branch
-        run: |
-          set -euo pipefail
-          [ -d /tmp/runs ] || { echo "no reports"; exit 0; }
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for attempt in 1 2 3; do
-            rm -rf /tmp/pub; git worktree prune
-            if git ls-remote --exit-code --heads origin reports >/dev/null; then
-              git fetch --depth=1 origin reports
-              git worktree add -B reports /tmp/pub FETCH_HEAD
-            else
-              git worktree add --orphan -b reports /tmp/pub
-            fi
-            mkdir -p "/tmp/pub/ios-sample/${{ github.run_number }}"
-            cp -r /tmp/runs/. "/tmp/pub/ios-sample/${{ github.run_number }}/"
-            (cd /tmp/pub && git add -A && git commit -qm "iOS Sample Shop reports, run ${{ github.run_number }}" \
-              && git push origin reports) && exit 0
-            sleep $((attempt * 5))
-          done
-          exit 1
+          retention-days: 30

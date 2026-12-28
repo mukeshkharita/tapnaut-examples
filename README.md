@@ -2,14 +2,15 @@
 
 Real apps tested with [Tapnaut](https://mukeshkharita.github.io/tapnaut/), the agentic testing
 tool for mobile apps, on GitHub's own machines. Everything here is public: the workflows, the
-tests, and the reports of every run.
+tests, and the reports of every run (each run's **Artifacts**, on its page under Actions, kept for
+30 days: screenshots of every step, the element list on each screen, videos, the exploration report).
 
 ## iOS: Sample Shop on an iPhone simulator
 
 [`ios/sample-shop`](ios/sample-shop) is a small SwiftUI app (search, a product page with sizes, a
 cart with a total, an order). [`.github/workflows/ios-sample.yml`](.github/workflows/ios-sample.yml)
 builds it in a minute or two and runs [`tests/ios-sample`](tests/ios-sample) plus a crawler
-exploration on every change. Reports: `reports` branch, `ios-sample/<run number>/`.
+exploration on every change.
 
 ## iOS: Wikipedia on an iPhone simulator
 
@@ -23,9 +24,7 @@ macOS runner:
    screens, search for "Taj Mahal", open the article, check its text,
 4. explores the app with the crawler (`tapnaut explore --explorer crawl`, no AI).
 
-No AI, no API keys, no secrets. Reports (screenshots of every step, the element list on each
-screen, videos, the exploration report) are published to the
-[`reports`](../../tree/reports) branch under `ios/<run number>/`.
+No AI, no API keys, no secrets. Reports: the run's artifact, as above.
 
 Started by hand for now: **Actions → iOS · Wikipedia → Run workflow**, or locally on a Mac with Xcode:
 `bash ci/run-ios.sh`.
