@@ -8,11 +8,16 @@ steps:
   - check: Carol
   - check_absent: Bob
   - swipe: up
-  - type: {into: car, text: zzz}      # typing adds to what's there: "carzzz"
+  - type: {into: car, text: zzz, append: true}   # adds to what's there: "carzzz"
   - press_enter: true
   - hide_keyboard: true
   - swipe: down
   - check: No contacts found
+  - swipe: up
+  - type: {into: carzzz, text: zo}    # replaces it: "zo"
+  - hide_keyboard: true
+  - swipe: down
+  - check: Zoe
   - stop_app: true
   - launch_app: true
   - swipe: down
