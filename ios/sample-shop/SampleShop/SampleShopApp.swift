@@ -8,10 +8,20 @@ import UserNotifications
 struct SampleShopApp: App {
     @UIApplicationDelegateAdaptor(Notifications.self) private var notifications
     @StateObject private var cart = Cart()
+    @State private var linkFrom: String?
 
     var body: some Scene {
         WindowGroup {
             ShopView().environmentObject(cart).environmentObject(notifications)
+                // sampleshop://device?from=... opens the Device screen (Tapnaut's open_link step).
+                .onOpenURL { url in
+                    guard url.host == "device" else { return }
+                    let items = URLComponents(url: url, resolvingAgainstBaseURL: false)?.queryItems ?? []
+                    linkFrom = items.first(where: { $0.name == "from" })?.value ?? "yes"
+                }
+                .sheet(isPresented: Binding(get: { linkFrom != nil }, set: { if !$0 { linkFrom = nil } })) {
+                    NavigationStack { DeviceView(from: linkFrom ?? "") }
+                }
         }
     }
 }

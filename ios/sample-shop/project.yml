@@ -15,6 +15,12 @@ targets:
         # Plain HTTP only to the tests' backend on this computer (127.0.0.1).
         NSAppTransportSecurity:
           NSAllowsLocalNetworking: true
+        # The Device screen: opened by sampleshop://device, shows the location and camera permission.
+        CFBundleURLTypes:
+          - CFBundleURLName: dev.tapnaut.sampleshop
+            CFBundleURLSchemes: [sampleshop]
+        NSLocationWhenInUseUsageDescription: Shows where the phone is, for Tapnaut's location step.
+        NSCameraUsageDescription: Shows whether the camera is allowed, for Tapnaut's permissions step.
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.tapnaut.sampleshop

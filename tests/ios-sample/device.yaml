@@ -1,0 +1,25 @@
+# Deep links, permissions, a fake location and phone settings: the Device screen shows what the app sees.
+name: sample-device-ios
+app: dev.tapnaut.sampleshop
+steps:
+  - open_link: sampleshop://device?from=tapnaut
+  - check: "Opened by link: tapnaut"
+    timeout: 15
+  - permissions: {camera: allow, location: allow}
+  - location: {lat: 48.8584, lon: 2.2945}
+  - check: "Location: 48.8584, 2.2945"
+    timeout: 30
+  - check: "Camera: allowed"
+  - permissions: {camera: deny}            # iOS may end the app when a permission is taken away
+  - open_link: sampleshop://device?from=denied
+  - check: "Camera: denied"
+    timeout: 15
+  - settings: {appearance: dark, font_scale: 1.3}
+  - check: "Dark mode: on"
+  - check: "Text size: xxxLarge"           # 1.3 is iOS's extra-extra-extra-large
+  - settings: {orientation: landscape}
+  - check: "Orientation: landscape"
+  - settings: {locale: fr-FR}              # the app starts again in French
+  - open_link: sampleshop://device?from=french
+  - check: "Language: fr-FR"
+    timeout: 15

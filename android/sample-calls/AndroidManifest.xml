@@ -5,13 +5,17 @@
      long press, and log lines. Built with build.sh (no Gradle). -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="dev.tapnaut.samplecalls"
-    android:versionCode="2"
-    android:versionName="2.0">
+    android:versionCode="3"
+    android:versionName="3.0">
     <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- For the Device screen: a permission to allow or deny, and the (fake) location. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <!-- Cleartext only for the test backend on the computer running the tests (10.0.2.2). -->
     <application android:label="Sample Calls" android:allowBackup="false" android:usesCleartextTraffic="true">
         <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTop"
@@ -22,6 +26,15 @@
             </intent-filter>
         </activity>
         <activity android:name=".ContactActivity" android:exported="false" />
+        <!-- Opened by the deep link samplecalls://device?from=... -->
+        <activity android:name=".DeviceActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="samplecalls" android:host="device" />
+            </intent-filter>
+        </activity>
         <activity android:name=".CallActivity" android:exported="false" android:showWhenLocked="true"
             android:turnScreenOn="true" android:launchMode="singleTop" />
         <receiver android:name=".Actions" android:exported="false" />
