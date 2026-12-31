@@ -63,7 +63,9 @@ public class MainActivity extends Activity {
             @Override public void onClick(View v) { later(new Runnable() { @Override public void run() { ring(me, false); } }); }
         }));
         root.addView(Ui.button(this, "Ring me full screen", new View.OnClickListener() {
-            @Override public void onClick(View v) { later(new Runnable() { @Override public void run() { ring(me, true); } }); }
+            // 6 s, not 2: the test locks the phone first, and a call that rings while the screen is
+            // still on shows as a banner, not full screen (#78: a busy emulator took longer than 2 s).
+            @Override public void onClick(View v) { main.postDelayed(new Runnable() { @Override public void run() { ring(me, true); } }, 6000); }
         }));
         root.addView(Ui.button(this, "Message me", new View.OnClickListener() {
             @Override public void onClick(View v) { later(new Runnable() { @Override public void run() { message(me); } }); }
