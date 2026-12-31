@@ -11,6 +11,9 @@ final class Ui {
 
     static TextView text(Context c, String s, float size) {
         TextView t = new TextView(c);
+        // The theme's primary text colour: the default grey measured about 4.2:1 against the
+        // background (check_accessibility, Android run #33), under the 4.5:1 text should have.
+        t.setTextAppearance(android.R.style.TextAppearance_DeviceDefault_Medium);
         t.setText(s);
         t.setTextSize(size);
         t.setPadding(0, 12, 0, 12);
