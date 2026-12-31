@@ -1,0 +1,18 @@
+# repeat, retry and if blocks, and the visual and accessibility checks.
+name: android-blocks-and-checks
+app: dev.tapnaut.samplecalls
+steps:
+  - if: {visible: Rate this app, timeout: 2, then: [{tap: Not now}]}   # never shown here: skipped
+  - repeat: {times: 4, steps: [{swipe: down}]}       # Zoe is at the bottom of the contacts
+  - retry:
+      times: 2
+      steps:
+        - tap: Zoe
+          timeout: 10
+        - check: "Contact: Zoe"
+  - back: true
+  - open_link: samplecalls://device?from=checks
+  - check_accessibility: true                        # touch targets, labels, contrast
+  - check_visual: device                             # no baseline yet on a fresh runner: saved
+  - open_link: samplecalls://device?from=checks
+  - check_visual: device                             # the same screen again: must match

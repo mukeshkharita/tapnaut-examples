@@ -84,7 +84,7 @@ public class MainActivity extends Activity {
         }));
 
         // Backend
-        final EditText server = new EditText(this);
+        server = new EditText(this);
         server.setHint("Server");
         server.setText("http://10.0.2.2:18765");
         root.addView(server);
@@ -132,7 +132,18 @@ public class MainActivity extends Activity {
         state(intent);
     }
 
+    private EditText server;
+
     private void state(Intent intent) {
+        // samplecalls://main?server=http://10.0.2.2:18766 points Sync at another server on the
+        // computer running the tests (a mock server); nothing else, so a link can't send the
+        // app's requests elsewhere.
+        android.net.Uri link = intent == null ? null : intent.getData();
+        String to = link == null ? null : link.getQueryParameter("server");
+        if (to != null && to.matches("http://(10\\.0\\.2\\.2|127\\.0\\.0\\.1|localhost)(:\\d+)?")) {
+            server.setText(to);
+            Log.i(TAG, "server: " + to);
+        }
         String s = intent == null ? null : intent.getStringExtra("state");
         if (s != null) {
             status.setText(s);
