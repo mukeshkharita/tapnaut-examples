@@ -2,10 +2,10 @@
 name: sample-device-ios
 app: dev.tapnaut.sampleshop
 steps:
+  - permissions: {camera: allow, location: allow}   # before the screen that uses them asks
   - open_link: sampleshop://device?from=tapnaut
   - check: "Opened by link: tapnaut"
     timeout: 15
-  - permissions: {camera: allow, location: allow}
   - location: {lat: 48.8584, lon: 2.2945}
   - check: "Location: 48.8584, 2.2945"
     timeout: 30
