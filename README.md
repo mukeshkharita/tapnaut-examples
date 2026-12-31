@@ -27,6 +27,7 @@ sees (how it was opened, its permissions, location, dark mode, text size, langua
 | [`10-device`](tests/android-sample/10-device.yaml) | **New:** deep links, permissions, fake location, dark mode, text size, rotation, language, clipboard, performance |
 | [`11-mock`](tests/android-sample/11-mock.yaml) | **New:** fake backend answers (an error, other JSON) through a mock server |
 | [`12-blocks-and-checks`](tests/android-sample/12-blocks-and-checks.yaml) | **New:** `repeat`, `retry` and `if` blocks; visual and accessibility checks |
+| [`13-more-steps`](tests/android-sample/13-more-steps.yaml) | **New:** `stress` (background, rotation, relaunch), `filmstrip`, `pinch`, `check_ux` |
 
 [`tests/android-flaky`](tests/android-flaky) shows `--retries`: a test that fails once, then passes,
 reported as flaky.

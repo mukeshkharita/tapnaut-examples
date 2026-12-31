@@ -1,0 +1,10 @@
+# stress (background, rotation, relaunch), a filmstrip, pinch, and usability checks.
+name: android-more-steps
+app: dev.tapnaut.samplecalls
+steps:
+  - stress: true                       # the app must come back each time, and not crash
+  - check: Sync
+  - filmstrip: {frames: 4, every: 0.3} # four pictures of the moving video, in the report
+  - pinch: 1.5
+  - open_link: samplecalls://device?from=ux
+  - check_ux: {rules: [cut_off_text, dead_end, thumb_reach]}
