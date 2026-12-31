@@ -26,14 +26,16 @@ public class DeviceActivity extends Activity implements LocationListener {
         root.setOrientation(LinearLayout.VERTICAL);
         root.setPadding(48, 96, 48, 48);
         root.addView(Ui.text(this, "Device", 24));
+        orientation = add(root);  // first: in landscape the screen is short
         link = add(root);
         camera = add(root);
         location = add(root);
         dark = add(root);
         size = add(root);
         language = add(root);
-        orientation = add(root);
-        setContentView(root);
+        android.widget.ScrollView scroll = new android.widget.ScrollView(this);
+        scroll.addView(root);
+        setContentView(scroll);
         Uri data = getIntent().getData();
         String from = data == null ? null : data.getQueryParameter("from");
         link.setText("Opened by link: " + (from == null ? "no" : from));
