@@ -19,3 +19,6 @@ steps:
   - check: "Orientation: landscape"
   - settings: {locale: fr-FR}
   - check: "Language: fr-FR"
+  - clipboard: "Tapnaut 123"
+  - check_clipboard: tapnaut 123
+  - check_performance: {start_ms: 30000, memory_mb: 2000}   # generous: this is about the numbers being read

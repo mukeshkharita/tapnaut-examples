@@ -19,6 +19,8 @@ steps:
   - check: "Text size: xxxLarge"           # 1.3 is iOS's extra-extra-extra-large
   - settings: {orientation: landscape}
   - check: "Orientation: landscape"
+  - clipboard: "Tapnaut 123"
+  - check_clipboard: tapnaut 123
   - settings: {locale: fr-FR}              # the app starts again in French
   - open_link: sampleshop://device?from=french
   - check: "Language: fr-FR"
