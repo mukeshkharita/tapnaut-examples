@@ -49,13 +49,15 @@ struct DeviceView: View {
             // Read again every second: permissions and settings change from outside the app.
             TimelineView(.periodic(from: .now, by: 1)) { _ in
                 List {
+                    // First: with the largest text the list is two pages, and the last line was
+                    // out of sight (iOS run #57).
+                    Text("Orientation: \(geo.size.width > geo.size.height ? "landscape" : "portrait")")
                     Text("Opened by link: \(from)")
                     Text("Camera: \(camera)")
                     Text(place.text)
                     Text("Dark mode: \(scheme == .dark ? "on" : "off")")
                     Text("Text size: \(String(describing: size))")
                     Text("Language: \(Locale.preferredLanguages.first ?? "?")")
-                    Text("Orientation: \(geo.size.width > geo.size.height ? "landscape" : "portrait")")
                 }
                 .navigationTitle("Device")
             }
