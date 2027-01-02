@@ -14,6 +14,8 @@ import android.net.NetworkCapabilities;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.os.PowerManager;
+import android.os.SystemClock;
 import android.text.Editable;
 import android.text.TextWatcher;
 import android.util.Log;
@@ -63,9 +65,9 @@ public class MainActivity extends Activity {
             @Override public void onClick(View v) { later(new Runnable() { @Override public void run() { ring(me, false); } }); }
         }));
         root.addView(Ui.button(this, "Ring me full screen", new View.OnClickListener() {
-            // 6 s, not 2: the test locks the phone first, and a call that rings while the screen is
-            // still on shows as a banner, not full screen (#78: a busy emulator took longer than 2 s).
-            @Override public void onClick(View v) { main.postDelayed(new Runnable() { @Override public void run() { ring(me, true); } }, 6000); }
+            // The test locks the phone after this tap. A call that rings while the screen is still on shows
+            // as a banner, not full screen (#78), so wait for the screen to go off, not a fixed time.
+            @Override public void onClick(View v) { ringOnceScreenIsOff(SystemClock.elapsedRealtime() + 30000); }
         }));
         root.addView(Ui.button(this, "Message me", new View.OnClickListener() {
             @Override public void onClick(View v) { later(new Runnable() { @Override public void run() { message(me); } }); }
@@ -217,6 +219,22 @@ public class MainActivity extends Activity {
                 main.post(new Runnable() { @Override public void run() { sync.setText(shown); } });
             }
         }).start();
+    }
+
+    /** Rings full screen a second after the screen goes off (or at the deadline, if it stays on). */
+    private void ringOnceScreenIsOff(final long deadline) {
+        final boolean on = getSystemService(PowerManager.class).isInteractive();
+        final boolean wait = on && SystemClock.elapsedRealtime() < deadline;
+        main.postDelayed(new Runnable() {
+            @Override public void run() {
+                if (wait) {
+                    ringOnceScreenIsOff(deadline);
+                } else {
+                    Log.i(TAG, "screen " + (on ? "still on" : "off") + ": ringing now");
+                    ring(MainActivity.this, true);
+                }
+            }
+        }, wait ? 250 : 1000);
     }
 
     private void later(Runnable r) {
