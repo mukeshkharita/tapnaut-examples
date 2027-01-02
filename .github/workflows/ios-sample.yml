@@ -12,6 +12,9 @@ on:
       features:
         description: "Only these checks of ci/check_features.py (or: none). Empty: everything"
         default: ""
+      runner:
+        description: "The GitHub runner: another one when macos-15 has no free machine, e.g. macos-26"
+        default: macos-15
   push:
     branches: [main]
     paths: ["ios/sample-shop/**", "tests/ios-sample/**", "tests/media/**", "ci/**", ".github/workflows/ios-sample.yml"]
@@ -20,7 +23,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: ios-sample
+  group: ios-sample-${{ inputs.runner || 'macos-15' }}
   cancel-in-progress: false   # runs take half an hour: a newer one waits instead of cancelling
 # GitHub sometimes has no Intel macOS runner free ("The job was not acquired by Runner of type
 # hosted"): the job is then cancelled without running anything. Re-run it from the Actions tab;
@@ -30,7 +33,7 @@ jobs:
   test:
     # Apple Silicon. The Intel pool (macos-15-intel), used while arm64 was out of capacity early in
     # December 2026, became several times slower and sometimes had no runner at all.
-    runs-on: macos-15
+    runs-on: ${{ inputs.runner || 'macos-15' }}
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
