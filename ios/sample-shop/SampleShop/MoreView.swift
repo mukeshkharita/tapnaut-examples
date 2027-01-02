@@ -19,7 +19,7 @@ struct MoreView: View {
     /// The test photo is found by its unusual size: the simulator renames the files it imports.
     private var testPhoto: String {
         let status = PHPhotoLibrary.authorizationStatus(for: .readWrite)
-        guard status == .authorized else { return "not allowed" }
+        guard status == .authorized else { return "not allowed (\(status.rawValue))" }
         let options = PHFetchOptions()
         options.predicate = NSPredicate(format: "pixelWidth == 321 AND pixelHeight == 123")
         return PHAsset.fetchAssets(with: .image, options: options).count > 0 ? "found" : "none"
@@ -35,6 +35,7 @@ struct MoreView: View {
             }
             .navigationTitle("More")
         }
+        .onAppear { PHPhotoLibrary.requestAuthorization(for: .readWrite) { _ in } }
     }
 }
 

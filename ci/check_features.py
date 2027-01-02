@@ -32,6 +32,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--platform", choices=list(APPS), required=True)
 ap.add_argument("--device", required=True)
 ap.add_argument("--second", help="another device, for --parallel")
+ap.add_argument("--only", default="", help="only these checks, e.g. 'live inspect'")
 ap.add_argument("--out", default="runs/features")
 args = ap.parse_args()
 A = APPS[args.platform]
@@ -132,7 +133,9 @@ def live():
         except urllib.error.HTTPError as e:
             assert e.code == 403
         state = lambda: json.loads(call(url, "/state"))  # noqa: E731
-        until("the test to start", lambda: state()["status"] == "running" and len(state()["captions"]) > 1)
+        began = time.time()
+        until("the test to start", lambda: state()["status"] == "running" and len(state()["captions"]) > 1, 300)
+        print(f"first step after {time.time() - began:.0f} s")
         until("a picture of the phone", lambda: len(call(url, "/frame")) > 1000)
         assert "pause first" in json.loads(call(url, "/act", {"kind": "swipe_down"}))["error"]
         call(url, "/pause", {})
@@ -169,7 +172,7 @@ def inspect():
         assert not done.get("error"), done
         until(A["then"], lambda: A["then"] in call(url, "/state").decode())
         print(done["steps"])
-        assert "tap" in done["steps"]
+        assert "- tap:" in done["steps"], "the tap wasn't recorded"
     finally:
         p.send_signal(signal.SIGINT)
         try:
@@ -230,6 +233,8 @@ if args.platform == "android":
     checks.append(mcp)  # the MCP server drives Android devices
 if args.second:
     checks.append(parallel)
+if args.only:
+    checks = [c for c in checks if c.__name__ in args.only.split()]
 failed = []
 for check in checks:
     print(f"::group::{check.__name__}", flush=True)

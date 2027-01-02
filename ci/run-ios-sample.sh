@@ -2,6 +2,7 @@
 # Builds the Sample Shop iOS app (ios/sample-shop) for the simulator, then tests it with Tapnaut:
 # the scripted tests in tests/ios-sample, and an exploration with the crawler (no AI).
 # Usage: ci/run-ios-sample.sh   (results in runs/; a failed notification test adds notifications.txt)
+# ONLY="photo.yaml blocks-and-checks.yaml" FEATURES="live inspect" runs just those (either may be "none").
 set -uo pipefail
 mkdir -p runs
 source ci/ios-common.sh
@@ -27,15 +28,25 @@ end
 log "Tapnaut"; install_tapnaut; end
 
 code=0
-python3 ci/sample_backend.py 18765 > runs/backend.log 2>&1 &   # for the backend tests
+# For the backend tests. Only on this computer's own address: on all of them, its first answers on a
+# runner took over a minute.
+python3 ci/sample_backend.py 18765 127.0.0.1 > runs/backend.log 2>&1 &
+for _ in $(seq 60); do curl -fsS -m 2 http://127.0.0.1:18765/health 2>/dev/null && break; sleep 1; done; echo
+tests=tests/ios-sample
+if [ -n "${ONLY:-}" ]; then
+  tests=/tmp/only/ios-sample; mkdir -p $tests; ln -sfn "$PWD/tests/media" /tmp/only/media
+  for t in $ONLY; do [ "$t" = none ] || cp "tests/ios-sample/$t" $tests/; done
+fi
 log "Scripted tests"
-tapnaut run tests/ios-sample --platform ios --device "$UDID" --app-file "$APP" --video always \
+[ "${ONLY:-}" = none ] || tapnaut run $tests --platform ios --device "$UDID" --app-file "$APP" --video always \
   --out runs --junit runs/junit.xml || code=1
 end
 
 log "The commands test files can't cover"
-python3 ci/check_features.py --platform ios --device "$UDID" || code=1
+python3 ci/check_features.py --platform ios --device "$UDID" ${FEATURES:+--only "$FEATURES"} || code=1
 end
+
+if [ -n "${ONLY:-}${FEATURES:-}" ]; then exit $code; fi
 
 log "Explore with the crawler (no AI)"
 tapnaut explore dev.tapnaut.sampleshop --platform ios --device "$UDID" --explorer crawl --max-steps 40 \
