@@ -11,13 +11,6 @@ adb shell settings put system screen_off_timeout 1800000
 sleep 20
 code=0
 
-echo "::group::TEMPORARY: the lock-screen test 15 times (#78)"
-for i in $(seq 15); do
-  tapnaut run tests/android-sample/02-lock-screen.yaml --app-file sample-calls.apk --out runs/lock-$i > runs/lock-$i.txt 2>&1; echo "lock run $i exit $?"; grep -E "✗|PASSED|FAILED" runs/lock-$i.txt
-done
-adb logcat -d -s SampleCalls | grep -E "screen (off|still on)|full-screen call shown" || true
-echo "::endgroup::"
-
 echo "::group::Every feature (tests/android-sample), with --relay"
 tapnaut run tests/android-sample --app-file sample-calls.apk --relay --video always --out runs \
   --junit runs/junit.xml || code=1
