@@ -2,10 +2,12 @@
 name: sample-photo-ios
 app: dev.tapnaut.sampleshop
 steps:
-  - permissions: {photos: allow}       # before the app asks, so iOS shows no question
   - add_media: [../media/tapnaut-photo.png]
   - open_link: sampleshop://more
   - tap: Use photos
     timeout: 30
+  - check: {pattern: would like full access to your Photo Library}   # iOS asks, whatever was allowed before
+    timeout: 20
+  - permissions: {photos: allow}       # answers the question
   - check: "Test photo: found"
     timeout: 20

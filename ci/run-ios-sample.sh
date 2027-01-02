@@ -41,6 +41,10 @@ log "Scripted tests"
 [ "${ONLY:-}" = none ] || tapnaut run $tests --platform ios --device "$UDID" --app-file "$APP" --video always \
   --out runs --junit runs/junit.xml || code=1
 end
+# The elements on a failed test's last screen, for the log.
+for f in $(grep -l '"status": "failed"' runs/*/report.json 2>/dev/null); do
+  n=$(ls "$(dirname "$f")"/step-*.txt | tail -1); log "$n"; head -c 5000 "$n"; end
+done
 
 log "The commands test files can't cover"
 python3 ci/check_features.py --platform ios --device "$UDID" ${FEATURES:+--only "$FEATURES"} || code=1
