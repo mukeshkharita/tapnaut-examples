@@ -23,7 +23,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: ios-sample-${{ inputs.runner || 'macos-15' }}
+  group: ios-sample-${{ inputs.runner || 'macos-15' }}-${{ inputs.only }}
   cancel-in-progress: false   # runs take half an hour: a newer one waits instead of cancelling
 # GitHub sometimes has no Intel macOS runner free ("The job was not acquired by Runner of type
 # hosted"): the job is then cancelled without running anything. Re-run it from the Actions tab;
