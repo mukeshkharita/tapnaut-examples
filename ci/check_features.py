@@ -174,6 +174,11 @@ def inspect():
         print(done["steps"])
         assert "- tap:" in done["steps"], "the tap wasn't recorded"
     finally:
+        try:  # for the log: what the page showed last
+            last = json.loads(call(url, "/state"))
+            print("on the page:", [(e["label"], e["resource_id"], e["bounds"]) for e in last["elements"]][:25])
+        except Exception as e:  # noqa: BLE001
+            print("on the page:", e)
         p.send_signal(signal.SIGINT)
         try:
             p.wait(timeout=20)

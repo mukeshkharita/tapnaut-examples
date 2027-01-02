@@ -7,5 +7,6 @@ steps:
   - open_link: sampleshop://more
   - wait: 2
   - permissions: {photos: allow}       # answers iOS's question, if it still asks
+  - open_link: sampleshop://more       # with no question, allowing it again ended the app
   - check: "Test photo: found"
     timeout: 20
