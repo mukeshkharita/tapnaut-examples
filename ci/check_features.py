@@ -106,6 +106,15 @@ def repair():
     assert fixed.exists(), "no repaired copy"
     print(fixed.read_text())
     tapnaut("run", "repair/renamed.repaired.yaml", "--no-video", *ON)
+    if args.platform == "ios":  # TEMPORARY: is the first tap after the launch sometimes lost?
+        lost = 0
+        for i in range(5):
+            r = subprocess.run(["tapnaut", "run", "repair/renamed.repaired.yaml", "--no-video", "--out", f"first-tap-{i}", *ON],
+                               cwd=WORK, env=ENV, text=True, timeout=600, capture_output=True)
+            rep = json.loads(next(WORK.glob(f"first-tap-{i}/*/report.json")).read_text())
+            print("first tap", i, r.returncode, [(s.get("summary", "")[:30], s.get("seconds"), s.get("observe_seconds")) for s in rep.get("steps", [])], flush=True)
+            lost += r.returncode != 0
+        assert not lost, f"{lost} of 5 lost"
 
 
 def bugs():

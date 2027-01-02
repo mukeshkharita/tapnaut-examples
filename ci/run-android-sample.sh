@@ -13,6 +13,16 @@ sleep 20
 adb logcat -G 16M; adb logcat -b events -G 16M   # kept for the diagnostics below
 code=0
 
+echo "::group::TEMPORARY: the notifications test 12 times"
+for i in $(seq 12); do
+  tapnaut run tests/android-sample/01-notifications.yaml --app-file sample-calls.apk --out runs/notif-$i > runs/notif-$i.txt 2>&1 || {
+    grep -E "✗" runs/notif-$i.txt; cat runs/notif-$i/*/notifications.txt | head -c 4000
+    adb logcat -b events -d | grep -E "notification_.*samplecalls|am_.*samplecalls" | tail -60
+    adb logcat -d | grep -E "SampleCalls|samplecalls.*(clear|CLEAR|stop)|NotificationService" | tail -40; }
+  echo "notifications run $i: $(grep -cE '^PASSED' runs/notif-$i.txt) passed"
+done
+echo "::endgroup::"
+
 echo "::group::Every feature (tests/android-sample), with --relay"
 tapnaut run tests/android-sample --app-file sample-calls.apk --relay --video always --out runs \
   --junit runs/junit.xml || code=1
