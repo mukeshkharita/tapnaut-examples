@@ -1,0 +1,33 @@
+# Fake backend answers and network conditions: the app syncs through the test's mock server.
+name: sample-mock-ios
+app: dev.tapnaut.sampleshop
+mock_server: {port: 18766, upstream: 'http://127.0.0.1:18765'}
+setup:
+  - request: {method: PUT, url: 'http://127.0.0.1:18765/message', json: {text: from the backend}}
+steps:
+  - open_link: sampleshop://main?server=http://127.0.0.1:18766   # Sync now goes through the mock
+  - swipe: down
+  - tap: Sync
+  - check: "Message: from the backend"          # no rule: passed to the real backend
+    timeout: 15
+  - mock: {url: /message, status: 503, body: down for maintenance}
+  - tap: Sync
+  - check: "Server error 503"
+    timeout: 15
+  - mock: {url: /message, json: {text: faked once}, times: 1}
+  - tap: Sync
+  - check: "Message: faked once"
+    timeout: 15
+  - mock: {clear: true}
+  - network: off                                # the app's calls through the mock server fail
+  - tap: Sync
+  - check: "Can't reach the server"
+    timeout: 20
+  - network: on
+  - network: {delay: 2000}
+  - tap: Sync
+  - check: "Message: from the backend"
+    timeout: 20
+  - network: normal
+teardown:
+  - request: {method: DELETE, url: 'http://127.0.0.1:18765/message'}

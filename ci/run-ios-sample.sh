@@ -33,6 +33,10 @@ tapnaut run tests/ios-sample --platform ios --device "$UDID" --app-file "$APP" -
   --out runs --junit runs/junit.xml || code=1
 end
 
+log "The commands test files can't cover"
+python3 ci/check_features.py --platform ios --device "$UDID" || code=1
+end
+
 log "Explore with the crawler (no AI)"
 tapnaut explore dev.tapnaut.sampleshop --platform ios --device "$UDID" --explorer crawl --max-steps 40 \
   --minutes 10 --save-tests runs/found-tests --fail-on none --out runs || code=1

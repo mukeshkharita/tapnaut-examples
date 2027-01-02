@@ -8,22 +8,47 @@ import UserNotifications
 struct SampleShopApp: App {
     @UIApplicationDelegateAdaptor(Notifications.self) private var notifications
     @StateObject private var cart = Cart()
-    @State private var linkFrom: String?
+    @State private var link: Link?
 
     var body: some Scene {
         WindowGroup {
             ShopView().environmentObject(cart).environmentObject(notifications)
-                // sampleshop://device?from=... opens the Device screen (Tapnaut's open_link step).
+                // sampleshop://device?from=... opens the Device screen (Tapnaut's open_link step), and
+                // sampleshop://more and sampleshop://game the other test screens;
+                // sampleshop://main?server=http://127.0.0.1:PORT sets the server to sync with.
                 .onOpenURL { url in
-                    guard url.host == "device" else { return }
                     let items = URLComponents(url: url, resolvingAgainstBaseURL: false)?.queryItems ?? []
-                    linkFrom = items.first(where: { $0.name == "from" })?.value ?? "yes"
+                    func value(_ name: String) -> String? { items.first(where: { $0.name == name })?.value }
+                    switch url.host {
+                    case "device": link = .device(from: value("from") ?? "yes")
+                    case "more": link = .more
+                    case "game": link = .game
+                    case "main":
+                        if let server = value("server") { Backend.server = server }
+                        link = nil
+                    default: break
+                    }
                 }
-                .sheet(isPresented: Binding(get: { linkFrom != nil }, set: { if !$0 { linkFrom = nil } })) {
-                    NavigationStack { DeviceView(from: linkFrom ?? "") }
+                .sheet(isPresented: Binding(get: { link != nil }, set: { if !$0 { link = nil } })) {
+                    switch link {
+                    case .device(let from): NavigationStack { DeviceView(from: from) }
+                    case .more: NavigationStack { MoreView() }
+                    case .game: GameView()
+                    case nil: EmptyView()
+                    }
                 }
         }
     }
+}
+
+/// The screens opened by links.
+enum Link: Equatable {
+    case device(from: String), more, game
+}
+
+/// The tests' backend (ci/sample_backend.py), or a test's mock server in front of it.
+enum Backend {
+    static var server = "http://127.0.0.1:18765"
 }
 
 /// "Remind me" posts a local notification; opening the app from it shows a line on the shop screen.
@@ -88,10 +113,13 @@ struct ShopView: View {
     @State private var videoPaused = false
     @State private var synced = "Not synced"
 
-    /// GET the tests' backend (ci/sample_backend.py) and show its message.
+    /// GET the backend's message and show it.
     private func sync() {
         synced = "Syncing"
-        let url = URL(string: "http://127.0.0.1:18765/message")!
+        guard let url = URL(string: Backend.server + "/message") else {
+            synced = "Not a server address"
+            return
+        }
         URLSession.shared.dataTask(with: url) { data, response, _ in
             var shown = "Can't reach the server"
             if let code = (response as? HTTPURLResponse)?.statusCode {

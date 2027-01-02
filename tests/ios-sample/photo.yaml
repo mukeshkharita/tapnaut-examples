@@ -1,0 +1,9 @@
+# A photo put in the gallery from a test.
+name: sample-photo-ios
+app: dev.tapnaut.sampleshop
+steps:
+  - permissions: {photos: allow}
+  - add_media: [../media/tapnaut-photo.png]
+  - open_link: sampleshop://more
+  - check: "Test photo: found"
+    timeout: 20

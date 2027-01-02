@@ -28,9 +28,15 @@ sees (how it was opened, its permissions, location, dark mode, text size, langua
 | [`11-mock`](tests/android-sample/11-mock.yaml) | **New:** fake backend answers (an error, other JSON) through a mock server |
 | [`12-blocks-and-checks`](tests/android-sample/12-blocks-and-checks.yaml) | **New:** `repeat`, `retry` and `if` blocks; visual and accessibility checks |
 | [`13-more-steps`](tests/android-sample/13-more-steps.yaml) | **New:** `stress` (background, rotation, relaunch), `filmstrip`, `pinch`, `check_ux` |
+| [`14-photo`](tests/android-sample/14-photo.yaml) | **New:** a photo put in the gallery (`add_media`) |
+| [`15-game`](tests/android-sample/15-game.yaml) | **New:** text only the picture shows (`ocr`), and a pinch the app answers to |
 
 [`tests/android-flaky`](tests/android-flaky) shows `--retries`: a test that fails once, then passes,
 reported as flaky.
+
+[`ci/check_features.py`](ci/check_features.py) checks the commands that test files can't cover, here and
+on iOS: `--shard`, `--repair`, `tapnaut bug`, `--live`, `tapnaut inspect`, and on Android the MCP tools and
+`--parallel` on two emulators.
 
 The steps marked **New** are on Tapnaut's main branch and ship in 0.4.
 
@@ -38,8 +44,8 @@ The steps marked **New** are on Tapnaut's main branch and ship in 0.4.
 
 [`ios/sample-shop`](ios/sample-shop) is a small SwiftUI app (search, a product page with sizes, a
 cart with a total, an order). [`.github/workflows/ios-sample.yml`](.github/workflows/ios-sample.yml)
-builds it in a minute or two and runs [`tests/ios-sample`](tests/ios-sample) plus a crawler
-exploration on every change.
+builds it in a minute or two and runs [`tests/ios-sample`](tests/ios-sample) (Face ID, photos, fake backend
+answers and OCR among them), `ci/check_features.py` and a crawler exploration on every change.
 
 ## iOS: Wikipedia on an iPhone simulator
 
@@ -58,8 +64,8 @@ No AI, no API keys, no secrets. Reports: the run's artifact, as above.
 Started by hand for now: **Actions → iOS · Wikipedia → Run workflow**, or locally on a Mac with Xcode:
 `bash ci/run-ios.sh`.
 
-`ci/tapnaut-*.tar.gz` is the Tapnaut package being tested (the same code as on
-[PyPI](https://pypi.org/project/tapnaut/)), so a fix can be tried here before it's released.
+`ci/tapnaut-*.tar.gz` is the Tapnaut package being tested (built from its main
+branch, so it can be ahead of [PyPI](https://pypi.org/project/tapnaut/)), so a fix can be tried here before it's released.
 
 ## Licence
 

@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["ios/sample-shop/**", "tests/ios-sample/**", "ci/**", ".github/workflows/ios-sample.yml"]
+    paths: ["ios/sample-shop/**", "tests/ios-sample/**", "tests/media/**", "ci/**", ".github/workflows/ios-sample.yml"]
 
 permissions:
   contents: read

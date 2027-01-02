@@ -1,0 +1,22 @@
+# repeat, retry and if blocks, and the visual and accessibility checks.
+name: sample-blocks-and-checks-ios
+app: dev.tapnaut.sampleshop
+steps:
+  - if: {visible: Rate this app, timeout: 2, then: [{tap: Not now}]}   # never shown here: skipped
+  - repeat: {times: 2, steps: [{swipe: down}, {swipe: up}]}
+  - retry:
+      times: 2
+      steps:
+        - tap: Classic tee
+          timeout: 10
+        - check: Add to cart
+  - back: true
+  - permissions: {camera: allow, location: allow}
+  - location: {lat: 48.8584, lon: 2.2945}
+  - open_link: sampleshop://device?from=checks
+  - check: "Location: 48.8584, 2.2945"
+    timeout: 30
+  - check_accessibility: true                        # touch targets, labels, contrast
+  - check_visual: device                             # no baseline yet on a fresh runner: saved
+  - open_link: sampleshop://device?from=checks
+  - check_visual: device                             # the same screen again: must match

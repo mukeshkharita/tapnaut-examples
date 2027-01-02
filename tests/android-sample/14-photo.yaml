@@ -1,0 +1,10 @@
+# A photo put in the gallery from a test: the Device screen shows the newest photo's name.
+name: android-photo
+app: dev.tapnaut.samplecalls
+steps:
+  - permissions: {photos: allow}
+  - add_media: [../media/tapnaut-photo.png]
+  - open_link: samplecalls://device?from=photo
+  - swipe: down
+  - check: "Newest photo: tapnaut-photo.png"
+    timeout: 20

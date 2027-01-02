@@ -1,0 +1,20 @@
+# Face ID: a face that matches, then one that doesn't.
+name: sample-face-id-ios
+app: dev.tapnaut.sampleshop
+steps:
+  - biometric: enroll
+  - open_link: sampleshop://more
+  - tap: Unlock with Face ID
+  - tap: {pattern: '^(Allow|OK)$'}              # iOS asks once whether the app may use Face ID
+    optional: true
+    timeout: 5
+  - wait: 1                                     # the Face ID animation has no text to wait for
+  - biometric: match
+  - check: Orders unlocked
+    timeout: 15
+  - tap: Unlock with Face ID
+  - wait: 1
+  - biometric: no_match
+  - tap: Cancel                                 # iOS: Face Not Recognized, Try Again or Cancel
+    timeout: 15
+  - check: {pattern: '^Not unlocked'}

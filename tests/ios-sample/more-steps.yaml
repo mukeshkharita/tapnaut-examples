@@ -1,0 +1,12 @@
+# stress (background, rotation, relaunch), a filmstrip, performance limits and usability checks.
+name: sample-more-steps-ios
+app: dev.tapnaut.sampleshop
+steps:
+  - stress: true                       # the app must come back each time, and not crash
+  - check: Sample Shop
+  - swipe: down
+  - filmstrip: {frames: 4, every: 0.3} # four pictures of the moving video, in the report
+  - check_performance: {start_ms: 60000, memory_mb: 2000}   # generous: this is about the numbers being read
+  - open_link: sampleshop://device?from=ux
+  - check: "Opened by link: ux"
+  - check_ux: {rules: [cut_off_text, dead_end, thumb_reach]}

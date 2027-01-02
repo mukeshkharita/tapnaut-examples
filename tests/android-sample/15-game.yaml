@@ -1,0 +1,11 @@
+# Text only the picture shows (ocr), and a pinch the app answers to. Everything on this screen is drawn.
+name: android-game
+app: dev.tapnaut.samplecalls
+ocr: true
+steps:
+  - open_link: samplecalls://game
+  - check: READY
+  - tap: PLAY
+  - check: LEVEL 1
+  - pinch: 2
+  - check: ZOOMED

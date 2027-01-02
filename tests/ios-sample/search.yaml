@@ -1,4 +1,4 @@
-# Search: a matching term shows the tee, another shows nothing.
+# Search: a term that matches nothing, then one that matches, typed over the first.
 name: sample-search-ios
 app: dev.tapnaut.sampleshop
 steps:
@@ -6,3 +6,6 @@ steps:
     timeout: 30
   - check: No products found
   - check_absent: Classic tee
+  - type: {text: shirt, into: Search products}   # replaces what the field holds
+  - check: Classic tee
+  - check_absent: No products found
