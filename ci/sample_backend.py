@@ -1,6 +1,6 @@
 """A tiny backend for the sample apps' tests, and the Sample Calls web app.
 
-    python3 ci/sample_backend.py [port]        # default 18765, on all addresses
+    python3 ci/sample_backend.py [port [address]]        # default 18765, on all addresses
 
 API (JSON):
     GET    /message          {"text": ...}: the latest message (the apps' Sync button reads it)
@@ -117,6 +117,7 @@ class Handler(BaseHTTPRequestHandler):
 
 if __name__ == "__main__":
     port = int(sys.argv[1]) if len(sys.argv) > 1 else 18765
-    server = ThreadingHTTPServer(("0.0.0.0", port), Handler)  # fails loudly if the port is taken
+    address = sys.argv[2] if len(sys.argv) > 2 else "0.0.0.0"
+    server = ThreadingHTTPServer((address, port), Handler)  # fails loudly if the port is taken
     print(f"Sample backend on port {port}", flush=True)
     server.serve_forever()

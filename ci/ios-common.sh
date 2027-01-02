@@ -35,7 +35,7 @@ print(best[1] if best else "")
 
 # Installs Tapnaut from ci/ and builds its simulator helper (skipped when already built).
 install_tapnaut() {
-  python3 -m venv /tmp/tn && /tmp/tn/bin/pip install -q --cache-dir "$HOME/.cache/pip-tapnaut" ci/tapnaut-*.tar.gz
+  python3 -m venv /tmp/tn && /tmp/tn/bin/pip install -q --cache-dir "$HOME/.cache/pip-tapnaut" "$(ls ci/tapnaut-*.tar.gz)[ocr]" || exit 2
   export PATH="/tmp/tn/bin:$PATH"
   tapnaut --version
   xcrun simctl bootstatus "$UDID" -b

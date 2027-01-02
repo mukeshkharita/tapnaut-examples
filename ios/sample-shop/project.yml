@@ -21,6 +21,8 @@ targets:
             CFBundleURLSchemes: [sampleshop]
         NSLocationWhenInUseUsageDescription: Shows where the phone is, for Tapnaut's location step.
         NSCameraUsageDescription: Shows whether the camera is allowed, for Tapnaut's permissions step.
+        NSFaceIDUsageDescription: Unlocks your orders, for Tapnaut's biometric step.
+        NSPhotoLibraryUsageDescription: Shows whether the test photo is there, for Tapnaut's add_media step.
         # Landscape too, for Tapnaut's settings: {orientation: landscape}.
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
     settings:

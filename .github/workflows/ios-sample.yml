@@ -5,15 +5,25 @@ name: iOS · Sample Shop
 # minutes per run, so it runs on every change. Reports: the run's Actions artifact (30 days).
 on:
   workflow_dispatch:
+    inputs:
+      only:
+        description: "Only these files of tests/ios-sample (or: none). Empty: everything"
+        default: ""
+      features:
+        description: "Only these checks of ci/check_features.py (or: none). Empty: everything"
+        default: ""
+      runner:
+        description: "The GitHub runner: another one when macos-15 has no free machine, e.g. macos-26"
+        default: macos-15
   push:
     branches: [main]
-    paths: ["ios/sample-shop/**", "tests/ios-sample/**", "ci/**", ".github/workflows/ios-sample.yml"]
+    paths: ["ios/sample-shop/**", "tests/ios-sample/**", "tests/media/**", "ci/**", ".github/workflows/ios-sample.yml"]
 
 permissions:
   contents: read
 
 concurrency:
-  group: ios-sample
+  group: ios-sample-${{ inputs.runner || 'macos-15' }}-${{ inputs.only }}
   cancel-in-progress: false   # runs take half an hour: a newer one waits instead of cancelling
 # GitHub sometimes has no Intel macOS runner free ("The job was not acquired by Runner of type
 # hosted"): the job is then cancelled without running anything. Re-run it from the Actions tab;
@@ -23,12 +33,16 @@ jobs:
   test:
     # Apple Silicon. The Intel pool (macos-15-intel), used while arm64 was out of capacity early in
     # December 2026, became several times slower and sometimes had no runner at all.
-    runs-on: macos-15
+    runs-on: ${{ inputs.runner || 'macos-15' }}
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           persist-credentials: false
+      # The runner's own Python is newer than Tapnaut supports; the OCR engine has no build for it yet.
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.13"
       - name: Key for the WebDriverAgent cache
         id: wda
         run: |
@@ -53,6 +67,9 @@ jobs:
           key: ss-build-${{ runner.arch }}-${{ hashFiles('ios/sample-shop/**') }}
           restore-keys: ss-build-${{ runner.arch }}-
       - name: Build Sample Shop and test it with Tapnaut
+        env:
+          ONLY: ${{ inputs.only }}
+          FEATURES: ${{ inputs.features }}
         run: bash ci/run-ios-sample.sh
       - uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
         if: always() && steps.cache.outputs.cache-hit != 'true'

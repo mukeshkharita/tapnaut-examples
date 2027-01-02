@@ -17,7 +17,7 @@ import android.widget.TextView;
 /** The phone as the app sees it: the link that opened this screen, a permission, the location,
  *  dark mode, text size, language and orientation. Opened by samplecalls://device?from=... */
 public class DeviceActivity extends Activity implements LocationListener {
-    private TextView link, camera, location, dark, size, language, orientation;
+    private TextView link, camera, location, dark, size, language, orientation, photo;
 
     @Override
     protected void onCreate(Bundle saved) {
@@ -33,6 +33,7 @@ public class DeviceActivity extends Activity implements LocationListener {
         dark = add(root);
         size = add(root);
         language = add(root);
+        photo = add(root);
         android.widget.ScrollView scroll = new android.widget.ScrollView(this);
         scroll.addView(root);
         setContentView(scroll);
@@ -60,6 +61,7 @@ public class DeviceActivity extends Activity implements LocationListener {
         language.setText("Language: " + c.getLocales().get(0).toLanguageTag());
         orientation.setText("Orientation: "
                 + (c.orientation == Configuration.ORIENTATION_LANDSCAPE ? "landscape" : "portrait"));
+        photo.setText("Newest photo: " + newestPhoto());
         if (checkSelfPermission(Manifest.permission.ACCESS_FINE_LOCATION) != PackageManager.PERMISSION_GRANTED) {
             location.setText("Location: not allowed");
             return;
@@ -68,6 +70,19 @@ public class DeviceActivity extends Activity implements LocationListener {
         Location last = lm.getLastKnownLocation(LocationManager.GPS_PROVIDER);
         show(last);
         lm.requestLocationUpdates(LocationManager.GPS_PROVIDER, 0, 0, this);
+    }
+
+    /** The file name of the newest picture in the gallery, for the add_media step. */
+    private String newestPhoto() {
+        String permission = android.os.Build.VERSION.SDK_INT >= 33
+                ? "android.permission.READ_MEDIA_IMAGES" : Manifest.permission.READ_EXTERNAL_STORAGE;
+        if (checkSelfPermission(permission) != PackageManager.PERMISSION_GRANTED) return "not allowed";
+        try (android.database.Cursor c = getContentResolver().query(
+                android.provider.MediaStore.Images.Media.EXTERNAL_CONTENT_URI,
+                new String[] {android.provider.MediaStore.Images.Media.DISPLAY_NAME}, null, null,
+                android.provider.MediaStore.Images.Media.DATE_ADDED + " DESC")) {
+            return c != null && c.moveToFirst() ? c.getString(0) : "none";
+        }
     }
 
     @Override
