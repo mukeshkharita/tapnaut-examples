@@ -156,6 +156,10 @@ def live():
 
 def inspect():
     write_message("features")
+    # inspect brings the app to the front as it is; the check before this one left it on another screen.
+    stop = {"ios": ["xcrun", "simctl", "terminate", args.device, A["app"]],
+            "android": ["adb", "-s", args.device, "shell", "am", "force-stop", A["app"]]}[args.platform]
+    subprocess.run(stop, timeout=60)
     p, url = started(["inspect", A["app"], "--no-browser", *ON], "inspect.txt")
     try:
         def find():

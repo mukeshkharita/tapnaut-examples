@@ -31,11 +31,11 @@ struct MoreView: View {
             List {
                 Button("Unlock with Face ID") { unlock() }
                 Text(unlocked)
+                Button("Use photos") { PHPhotoLibrary.requestAuthorization(for: .readWrite) { _ in } }
                 Text("Test photo: \(testPhoto)")
             }
             .navigationTitle("More")
         }
-        .onAppear { PHPhotoLibrary.requestAuthorization(for: .readWrite) { _ in } }
     }
 }
 

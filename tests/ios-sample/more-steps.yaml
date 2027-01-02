@@ -9,4 +9,5 @@ steps:
   - check_performance: {start_ms: 60000, memory_mb: 2000}   # generous: this is about the numbers being read
   - open_link: sampleshop://device?from=ux
   - check: "Opened by link: ux"
+    timeout: 30
   - check_ux: {rules: [cut_off_text, dead_end, thumb_reach]}
